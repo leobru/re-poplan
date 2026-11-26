@@ -103,14 +103,7 @@ with tempfile.TemporaryDirectory(prefix='poplan-native-') as directory:
         assert result.returncode == 0 and normalize(result.stdout) == expression_expected, result
         for name, text, wanted in fixtures:
             result = run(binary, ['--image', str(root / 'build/poplan.bin')], text, root, environment)
-            # The instruction-only runner omits catalog explanations in this
-            # fixture; historical POPLAN supplies them. Compare the remaining
-            # diagnostic codes, values, source context and recovery exactly.
-            reference_wanted = wanted
-            if name in ('native-recovery', 'native-control-recovery', 'native-functions-recovery', 'native-booleans-recovery', 'native-numeric-functions-recovery', 'native-type-predicates-recovery') and 'POPLAN_INTERPRET_ONLY' in environment:
-                for explanation in ('АРГУМЕНТ + НЕ ЧИСЛО', 'НЕТ РАЗДЕЛИТЕЛЯ', 'ДЕКЛАРАЦИЯ НЕ СЛОВА', 'ДЛИНА ЦЕЛОГО>12', 'ПРИСВАИВАНИЕ ЗАЩИЩЕННОЙ ПЕРЕМЕННОЙ', 'Х<У,Х НЕ ЧИСЛО', 'Х<У,У НЕ ЧИСЛО', 'Х>У,У НЕ ЧИСЛО', 'ОШИБКА В ИМПЕРАТИВЕ', 'INТОF(Х),Х НЕ ВЕЩЕСТВЕННОЕ', 'SIGN(Х) Х НЕ ЧИСЛО'):
-                    reference_wanted = reference_wanted.replace(explanation + '\n', '')
-            assert result.returncode == 0 and normalize(result.stdout) == reference_wanted, (name, result)
+            assert result.returncode == 0 and normalize(result.stdout) == wanted, (name, result)
     if historical:
         result = run(root / 'tools/run-dispak.sh', ['--bootstrap', str(root / 'poplan.b6')], expressions, root)
         assert result.returncode == 0 and normalize(result.stdout) == expression_expected, result

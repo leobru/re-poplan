@@ -43,10 +43,10 @@ revision as the saved run; it does not execute or revalidate the binary.
 - Missing MI/MO arguments, empty/unknown/non-word commands, extra TO arguments,
   and invalid CLOSE arguments report `12046`. CLOSE of the returned TO or CI
   function is also rejected. A non-list argument reports `12020`.
-- These twelve diagnostic experiments recover and execute `2+2=>`. Native C++
-  agrees with historical POPLAN, but raw C++ omits the descriptive diagnostic
-  line. The runner checks that exact difference; it does not strip it during
-  normalization or accept arbitrary mismatches.
+- These twelve diagnostic experiments recover and execute `2+2=>`. Hybrid,
+  instruction-only C++ and historical POPLAN print the same descriptive
+  diagnostic line. Both C++ modes take it from the Unicode catalog through
+  the `03106` host service. (Instruction-only C++ used to omit the line.)
 - Invalid NUMBERREAD input reports `05010` and recovers identically in all
   three modes. End-of-input during CARRYON, NUMBERREAD, or an unfinished
   constructor produces clean input suspension, not a missing-END diagnostic.

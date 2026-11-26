@@ -89,8 +89,9 @@ The address-preserving machine layer now translates:
 - `03014..03071` normal diagnostic packaging, unpacking, and first formatter
   call;
 - `03072..03100` first formatter-call restoration and heading setup;
-- `03106..03121` zone-`01200` diagnostic-catalog selection, suppression, and
-  native explanatory-text output;
+- `03106..03121` diagnostic-catalog selection, suppression, and explanatory
+  text: a host service that prints the Unicode catalog in every execution
+  mode, without the zone-`01200` read;
 - `03206..03234` ordinary-call setup and captured-slot preparation;
 - `03235..03260` environment binding and restoration;
 - `03261..03264` function entry;
@@ -476,8 +477,10 @@ change routine tracing. Focused full-state differentials cover all 64 incoming
 six-bit mode values across seven representative entries.
 
 The diagnostic-path expansion translates `03101..03152`, `07622..07645`,
-and `10002..10017` around the existing native message catalog at `03106`.
-That catalog entry and the guarded `07773` fast path remain unchanged.
+and `10002..10017` around the message catalog at `03106`. `03106` is a host
+service like `Э71`: `Machine::step()` runs it even when translated routines
+are disabled, so instruction-only execution prints the same Unicode text.
+The guarded `07773` fast path remains unchanged.
 The extraction loop at `07633..07640` stays in C++ across enabled `03275`
 calls; stack setup calls and known-return continuations are similarly fused.
 Evaluator, character-sequence, computed, and error transfers remain independent

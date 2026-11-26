@@ -171,9 +171,10 @@ files. Mounts cannot be combined with `--native` or `--io-demo`.
 Hybrid POPMESS semantically handles `MI`, `MO`, their `MIП`/`MOП` character
 conversion variants (Cyrillic П), console `TI`/`CI`/`TO`/`LPO`, and `CLOSE`.
 Constructors retain historical permissive arguments and descriptor reuse.
-Unmounted transfers and seek operations fail explicitly. The existing raw
-error-catalog request on `42/01200` retains its narrow compatibility exception;
-instruction-only diagnostics still omit some descriptive catalog lines.
+Unmounted transfers and seek operations fail explicitly. Diagnostic text
+(historically the catalog in zone `01200` of volume `2148`) is a Unicode table
+in `src/poplan.cpp`. The host prints it at `03106` in hybrid and
+instruction-only execution alike; nothing reads `42/01200`.
 DIMON files, other historical devices, and record-oriented `MIR`/`MOR`
 are not covered by this semantic port. See
 [POPMESS verification](docs/reports/popmess.md).

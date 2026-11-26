@@ -362,8 +362,17 @@ void flush_console_output(Machine &machine, std::ostream &output,
                           bool unicode = false,
                           bool terminate_record = false)
 {
+    const auto &host_text = machine.console_host_text();
+    std::size_t next_host_text = 0;
+    const auto put_host_text = [&](std::size_t position) {
+        while (next_host_text != host_text.size()
+               && host_text[next_host_text].position <= position) {
+            output << host_text[next_host_text++].text;
+        }
+    };
     const auto flush_range = [&](std::size_t begin, std::size_t end) {
         for (std::size_t index = begin; index < end; ++index) {
+            put_host_text(index);
             const std::uint8_t byte = machine.console_output()[index];
             if (byte == gost_newline || byte == 0175) {
                 output.put('\n');
@@ -384,6 +393,7 @@ void flush_console_output(Machine &machine, std::ostream &output,
         }
     }
     flush_range(begin, machine.console_output().size());
+    put_host_text(machine.console_output().size());
     machine.clear_console_output();
     output.flush();
 }
@@ -498,6 +508,7 @@ int run_image_shell(Machine &machine, std::istream &input,
                       << std::setw(5) << machine.program_counter() << '\n';
         }
         if (!machine.console_output().empty()
+            || !machine.console_host_text().empty()
             || !machine.console_output_record_ends().empty()) {
             flush_console_output(machine, output, true, true);
         }

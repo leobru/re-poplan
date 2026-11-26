@@ -51,7 +51,8 @@ historical execution. Every byte split checks output, native operation counts,
 allocation scheduling, dictionary identity, bindings and classes. Final raw
 binding checkpoints remain part of the reader test. As in earlier recovery
 fixtures, instruction-only comparison omits its missing catalog explanation
-lines; native and historical diagnostics agree including those explanations.
+lines; native and historical diagnostics agree including those explanations. (Resolved later: instruction-only execution
+now prints the catalog text too; see [the diagnostic path](diagnostic-path.md).)
 
 Bare NOT as a function value, aliases to it, and mutable resident bindings remain
 unsupported and fail explicitly. This milestone does not add general Boolean

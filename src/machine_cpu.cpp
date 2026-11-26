@@ -236,13 +236,6 @@ void Machine::emulate_e70(std::uint16_t control_address)
     }
 
     const auto &mount = disk_mounts_[unit];
-    // The instruction-only diagnostic formatter historically requests the
-    // unavailable system catalog on 42/01200 with return link 03112. Retain
-    // that existing non-transfer compatibility path (and its documented missing
-    // description), not a successful user-device read. Explicit mounts override it.
-    if (mount.path.empty() && unit == 042 && zone == 01200 && read_operation
-        && !seek_operation && control_address == 020657 && registers_[015] == 03112)
-        return;
     if (mount.path.empty() && unit != poplib_unit) {
         std::ostringstream message;
         message << "E70: logical unit " << std::oct << unit << " is not mounted";
@@ -342,6 +335,16 @@ ExecutionStatus Machine::step()
             ++translated_routine_count_;
             return ExecutionStatus::input_required;
         }
+    }
+
+    if (program_counter_ == 03106 && !right_half_) {
+        // The catalog text is host data, not an image transfer: instruction-
+        // only execution takes the same service instead of reading zone
+        // 01200 of volume 2148 through E70.
+        program_counter_ = p03106_print_error_text();
+        instruction_modifier_ = 0;
+        ++instruction_count_;
+        return ExecutionStatus::running;
     }
 
     const std::uint16_t old_pc = program_counter_;

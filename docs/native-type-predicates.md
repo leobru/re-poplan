@@ -36,7 +36,8 @@ conditions, nested numeric calls and long predicate spellings. The recovery
 fixture checks arithmetic/type errors within arguments, SETPOP and subsequent
 execution. Both fixtures run under native, guarded image-free native, hybrid,
 instruction-only and historical POPLAN. As in earlier fixtures, instruction-only
-recovery comparison omits its missing catalog explanation lines.
+recovery comparison omits its missing catalog explanation lines. (Resolved later: instruction-only execution
+now prints the catalog text too; see [the diagnostic path](diagnostic-path.md).)
 
 Every byte split and repeated empty feed checks output, operation counts,
 allocation outcomes and dictionary state. The fixtures execute 210 and 15 native

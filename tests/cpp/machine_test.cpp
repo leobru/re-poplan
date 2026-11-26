@@ -10127,78 +10127,97 @@ int main(int argc, char **argv)
                 && sequence_continue.accumulator() == Word48(),
             "16331 releases the four-word save area and restores accumulator");
 
-    // 03106 normally loads the ordered message catalog from disk zone 01200,
-    // searches it through 16254, and prints the selected packed sequence.
-    // The semantic entry carries the same catalog natively.
-    auto error_text_storage = std::make_unique<Machine>();
-    Machine &error_text = *error_text_storage;
-    install_character_output(error_text);
-    error_text.memory(03203) = Word48();
-    error_text.memory(03205) = Word48();
-    error_text.memory(03200) = Word48(0777);
-    error_text.memory(03174) = Word48(04020);
-    error_text.reg(015) = 03106;
-    error_text.reg(017) = 06000;
-    error_text.start(03106);
-    require(error_text.step() == poplan::ExecutionStatus::running
-                && error_text.program_counter() == 03122
-                && error_text.translated_routine_count() == 1,
-            "03106 diagnostic text is selected by semantic dispatch");
-    const std::vector<std::uint8_t> delimiter_error =
-        poplan::encode_gost_text("НЕТ РАЗДЕЛИТЕЛЯ");
-    require(error_text.accumulator() == Word48(delimiter_error.size())
-                && error_text.reg(015) == 03122
-                && error_text.reg(017) == 06000,
-            "03106 returns the message length and balances r17");
-    require(error_text.memory(03200) == Word48()
-                && error_text.memory(025412)
-                    == Word48(delimiter_error.size()),
-            "03106 preserves the catalog scratch and output count effects");
-    require(stored_text(error_text, 020440, delimiter_error.size())
-                == std::string(delimiter_error.begin(), delimiter_error.end()),
-            "03106 emits the zone-1200 text for diagnostic 04020");
+    // 03106 is a host service: the catalog text comes from the Unicode table
+    // in C++, not from zone 01200 of volume 2148, and it runs identically
+    // with and without translated routines.
+    struct ErrorTextCase {
+        std::string_view label;
+        Word48 second_flag;
+        std::uint16_t code;
+        std::uint16_t continuation;
+        std::string_view text;
+    };
+    const ErrorTextCase error_text_cases[] = {
+        {"03106 prints diagnostic 04020", Word48(), 04020, 03122,
+         "НЕТ РАЗДЕЛИТЕЛЯ"},
+        {"03106 selects the first duplicated 14130 entry", Word48(), 014130,
+         03122, "НЕВЕРНЫЕ АРГУМЕНТЫ У СНАRWО"},
+        {"03106 continues at 03124 for an unknown code", Word48(), 07777,
+         03124, ""},
+        {"03106 suppresses explanatory text when its second flag is set",
+         Word48(1), 04020, 03124, ""},
+    };
+    for (const ErrorTextCase &test : error_text_cases) {
+        const std::string label(test.label);
+        std::unique_ptr<Machine> modes[2];
+        for (const bool semantic : {true, false}) {
+            auto m = std::make_unique<Machine>();
+            m->set_translated_routines_enabled(semantic);
+            m->reg(015) = 03106;
+            m->reg(017) = 06000;
+            m->memory(03203) = Word48();
+            m->memory(03205) = test.second_flag;
+            m->memory(03200) = Word48(0777);
+            m->memory(03174) = Word48(test.code);
+            m->memory(016305) = Word48(012345);
+            m->start(03106);
+            require(m->step() == poplan::ExecutionStatus::running
+                        && m->program_counter() == test.continuation
+                        && !m->right_half(),
+                    label + (semantic ? " (semantic)" : " (instruction-only)"));
+            require(m->translated_routine_count() == (semantic ? 1U : 0U),
+                    label + " counts a translated dispatch only when enabled");
+            require(m->console_output().empty(),
+                    label + " writes no GOST terminal bytes");
+            if (test.text.empty()) {
+                require(m->console_host_text().empty(),
+                        label + " prints no explanatory text");
+            } else {
+                require(m->console_host_text().size() == 1
+                            && m->console_host_text()[0].position == 0
+                            && m->console_host_text()[0].text == test.text,
+                        label + " prints the Unicode catalog text");
+                require(m->reg(015) == 03122
+                            && m->memory(03200) == Word48(),
+                        label + " keeps the 03122 link and catalog scratch");
+            }
+            modes[semantic ? 0 : 1] = std::move(m);
+        }
+        require(modes[0]->accumulator() == modes[1]->accumulator()
+                    && modes[0]->remainder() == modes[1]->remainder()
+                    && modes[0]->alu_mode() == modes[1]->alu_mode(),
+                label + " is the same in both modes");
+        for (std::size_t index = 0; index != 020; ++index) {
+            require(modes[0]->reg(index) == modes[1]->reg(index),
+                    label + " leaves the same registers in both modes");
+        }
+        for (std::size_t address = 0;
+             address != Machine::core_words; ++address) {
+            require(modes[0]->memory(static_cast<std::uint16_t>(address))
+                        == modes[1]->memory(
+                            static_cast<std::uint16_t>(address)),
+                    label + " leaves the same memory in both modes");
+        }
+        if (test.code == 07777) {
+            require(modes[0]->accumulator() == Word48(012345),
+                    label + " returns the unsuccessful lookup word");
+        }
+    }
 
-    auto suppressed_error_storage = std::make_unique<Machine>();
-    Machine &suppressed_error = *suppressed_error_storage;
-    install_character_output(suppressed_error);
-    suppressed_error.memory(03203) = Word48();
-    suppressed_error.memory(03205) = Word48(1);
-    suppressed_error.memory(03174) = Word48(04020);
-    suppressed_error.start(03106);
-    require(suppressed_error.step() == poplan::ExecutionStatus::running
-                && suppressed_error.program_counter() == 03124
-                && suppressed_error.memory(025412) == Word48(),
-            "03106 suppresses explanatory text when its second flag is set");
-
-    auto unknown_error_storage = std::make_unique<Machine>();
-    Machine &unknown_error = *unknown_error_storage;
-    install_character_output(unknown_error);
-    unknown_error.memory(03203) = Word48();
-    unknown_error.memory(03205) = Word48();
-    unknown_error.memory(016305) = Word48(012345);
-    unknown_error.memory(03174) = Word48(07777);
-    unknown_error.start(03106);
-    require(unknown_error.step() == poplan::ExecutionStatus::running
-                && unknown_error.program_counter() == 03124
-                && unknown_error.accumulator() == Word48(012345)
-                && unknown_error.memory(025412) == Word48(),
-            "03106 retains the original missing-message continuation");
-
-    auto duplicate_error_storage = std::make_unique<Machine>();
-    Machine &duplicate_error = *duplicate_error_storage;
-    install_character_output(duplicate_error);
-    duplicate_error.memory(03203) = Word48();
-    duplicate_error.memory(03205) = Word48();
-    duplicate_error.memory(03174) = Word48(014130);
-    duplicate_error.start(03106);
-    require(duplicate_error.step() == poplan::ExecutionStatus::running
-                && duplicate_error.program_counter() == 03122,
-            "03106 accepts the duplicated 14130 catalog code");
-    const std::vector<std::uint8_t> first_duplicate =
-        poplan::encode_gost_text("НЕВЕРНЫЕ АРГУМЕНТЫ У СНАRWО");
-    require(stored_text(duplicate_error, 020440, first_duplicate.size())
-                == std::string(first_duplicate.begin(), first_duplicate.end()),
-            "03106 selects the first descriptor for a duplicated code");
+    {
+        // Pending terminal bytes would put the host text out of order.
+        auto pending = std::make_unique<Machine>();
+        pending->memory(03174) = Word48(04020);
+        pending->memory(025412) = Word48(3);
+        pending->start(03106);
+        bool rejected = false;
+        try {
+            pending->step();
+        } catch (const poplan::MachineError &) {
+            rejected = true;
+        }
+        require(rejected, "03106 rejects a non-empty terminal buffer");
+    }
 
     // 03261 and the zero-environment path through 03235 are a matched
     // entry/return pair in the original evaluator.
@@ -10837,7 +10856,8 @@ int main(int argc, char **argv)
         06500, 06502, 010235, 010236, 010237, 010240, 010241, 010242,
         010243, 010251, 07514, 07515, 07523, 07527, 07530, 07534, 07542,
         012304, 012314, 012320, 012377, 012417, 012420, 012424,
-        012433, 012435, 012437, 012441, 012443, 012444, 012512};
+        012433, 012435, 012437, 012441, 012443, 012444, 012512,
+        03106};
     std::vector<bool> frontier_seen(frontier_entries.size(), false);
     bool full_buffer_checked = false;
     auto replay = std::make_unique<Machine>();
@@ -10853,7 +10873,8 @@ int main(int argc, char **argv)
         "VARS LPTEST;POPMESS([LPO])->LPTEST;\n"
         "LPTEST(65);LPTEST(10);LPTEST(94);99=>\n"
         "LPTEST(\"A\");\n"
-        "POPMESS([]);\nPOPMESS([ABC]);\nPOPMESS([1]);\nPOPMESS([TO ABC]);\n");
+        "POPMESS([]);\nPOPMESS([ABC]);\nPOPMESS([1]);\nPOPMESS([TO ABC]);\n"
+        "CHARWORD(0)=>\n");
     bool frontier_finished = false;
     for (unsigned steps = 0; steps != 1000000; ++steps) {
         for (std::size_t index = 0; index != frontier_entries.size(); ++index) {
@@ -10900,6 +10921,21 @@ int main(int argc, char **argv)
         }
     }
     require(frontier_finished, "frontier instruction-only replay completes");
+    {
+        // The instruction-only replay prints catalog text for every report;
+        // duplicated code 14130 selects its first entry.
+        std::string output;
+        for (const auto &text : replay->console_host_text()) output += text.text;
+        for (const std::string_view text : {
+                 std::string_view("НЕПР.АРГ.РОРМЕSS"),
+                 std::string_view("НЕВЕРНЫЕ АРГУМЕНТЫ У СНАRWО")}) {
+            require(output.find(text) != std::string::npos,
+                    "frontier replay prints catalog text " + std::string(text));
+        }
+        require(output.find("СНАRWОRD(Х,У),У=<0 ИЛИ НЕ ЦЕЛОЕ")
+                    == std::string::npos,
+                "frontier replay does not select the second 14130 entry");
+    }
     require(full_buffer_checked, "LPO full-buffer path checked");
     for (std::size_t i = 0; i != frontier_entries.size(); ++i) {
         if (frontier_entries[i] == 010251) continue; // Controlled EOF fixture below.

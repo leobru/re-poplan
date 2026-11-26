@@ -99,15 +99,7 @@ def verdict(results, case):
     if 'historical' in results and native != results['historical']['output']:
         return 'historical mismatch'
     if native != results['raw']['output']:
-        if case.get('diagnostic_mismatch'):
-            message = ('АРГ.НD,ТL,NULL НЕ СПИСОК' if case['diagnostic'] == '12020'
-                       else 'НЕПР.АРГ.РОРМЕSS') + '\n'
-            if (message in native and native.replace(message, '', 1) == results['raw']['output']
-                    and 'ОШИБКА ' + case['diagnostic'] in native and '** 4\n' in native):
-                return 'known diagnostic mismatch'
         return 'raw mismatch'
-    if case.get('diagnostic_mismatch'):
-        return 'unexpected agreement (review experiment)'
     if 'expected' in case and native != case['expected']:
         return 'unexpected output'
     if case.get('diagnostic') and ('ОШИБКА ' + case['diagnostic'] not in native or '** 4\n' not in native):
@@ -128,8 +120,6 @@ def main():
     parser.add_argument('--timeout', type=float, default=180)
     args = parser.parse_args()
     cases = json.loads((ROOT / 'tests/inputs/coverage-expansion.json').read_text())
-    if args.regression:
-        cases = [case for case in cases if not case.get('diagnostic_mismatch')]
     sources = []
     if not args.regression:
         for path in [ROOT / 'quine.pop2', *sorted(ROOT.glob('zone*.pop2')),
@@ -163,7 +153,7 @@ def main():
             results = run_case(directory, name, source, args.executable.resolve(),
                                args.historical, not args.regression, args.timeout)
         status = verdict(results, case or {})
-        failed |= status not in ('pass', 'known diagnostic mismatch')
+        failed |= status != 'pass'
         rows.append(f'| {name} | {status} |')
         print(name + ': ' + status, flush=True)
         if not args.regression:
@@ -229,8 +219,7 @@ def main():
         for address in (0o12324, 0o12404):
             lines.append(f'- `{address:05o}` reached by probes: ' +
                          ('yes' if (address, 'L') in expanded else 'no'))
-    lines += ['', 'Known diagnostic mismatches are experiments, not passing regressions.',
-              'EOF-only probes establish clean input suspension, not a missing-END diagnostic.',
+    lines += ['', 'EOF-only probes establish clean input suspension, not a missing-END diagnostic.',
               'No output consumer or CLOSE on a disk-output constructor is invoked.',
               'JUMPOUT/device operation 100 and disk-output transfers remain excluded.', '']
     report = args.report

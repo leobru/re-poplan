@@ -59,14 +59,14 @@ class ExpansionTests(unittest.TestCase):
         result['raw']['exit'] = 1
         self.assertEqual(expansion.verdict(result, {}), 'failed execution')
 
-    def test_known_difference_is_exact_and_not_a_pass(self):
+    def test_missing_description_is_a_raw_mismatch(self):
         native = 'ОШИБКА 12046\nНЕПР.АРГ.РОРМЕSS\n** 4\n'
         result = {'native': {'exit': 0, 'output': native},
                   'raw': {'exit': 0, 'output': native.replace('НЕПР.АРГ.РОРМЕSS\n', '')}}
-        case = {'diagnostic_mismatch': True, 'diagnostic': '12046'}
-        self.assertEqual(expansion.verdict(result, case), 'known diagnostic mismatch')
-        result['raw']['output'] += 'unexpected\n'
+        case = {'diagnostic': '12046'}
         self.assertEqual(expansion.verdict(result, case), 'raw mismatch')
+        result['raw']['output'] = native
+        self.assertEqual(expansion.verdict(result, case), 'pass')
 
 
 if __name__ == '__main__':

@@ -33,13 +33,7 @@ def verify(binary, directory, historical, case="devices"):
         (directory / (mode + '.out')).write_text(result.stdout)
         (directory / (mode + '.trace')).write_text(result.stderr)
         assert result.returncode == 0, result.stderr[-2000:]
-        comparison = expected
-        if mode == 'raw' and case == 'errors':
-            # Established raw catalog limitation, not a transfer discrepancy.
-            for description in ('АРГ.ПОТРЕБИТЕЛЯ ЛИТЕР НЕ ЦЕЛОЕ',
-                                'ЗАПИСЬ В ЗАКРЫТЫЙ ФАЙЛ', 'ЧТЕНИЕ ЗАКРЫТОГО ФАЙЛА'):
-                comparison = comparison.replace(description + '\n', '')
-        assert coverage.normalizer.normalize(result.stdout) == comparison, result.stdout
+        assert coverage.normalizer.normalize(result.stdout) == expected, result.stdout
         disks.append(disk.read_bytes())
     assert disks[0] == disks[1] and disks[0] != blank, 'disk contents must agree and change'
     blob = (ROOT / 'build/poplan.bin').read_bytes()

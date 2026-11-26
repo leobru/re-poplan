@@ -76,10 +76,22 @@ public:
     {
         return console_output_record_ends_;
     }
+    // UTF-8 text produced by the host itself (the diagnostic catalog), each
+    // entry placed before console_output()[position].
+    struct HostText { std::size_t position; std::string text; };
+    const std::vector<HostText> &console_host_text() const
+    {
+        return console_host_text_;
+    }
+    void append_console_host_text(std::string_view text)
+    {
+        console_host_text_.push_back({console_output_.size(), std::string(text)});
+    }
     void clear_console_output()
     {
         console_output_.clear();
         console_output_record_ends_.clear();
+        console_host_text_.clear();
     }
 
     // In-memory emulation of extracode 071. The control word/program is read
@@ -692,6 +704,8 @@ public:
     std::uint16_t p03051_unpack_error();
     std::uint16_t p03057_begin_error_format();
     std::uint16_t p03072_resume_error_format();
+    // The diagnostic catalog is a host service: it runs at 03106 even when
+    // translated routines are disabled, like the E71 console emulation.
     std::uint16_t p03106_print_error_text();
 
     // Literal translations of the diagnostic formatter initialization and
@@ -1660,6 +1674,7 @@ private:
     std::deque<std::vector<std::uint8_t>> console_input_;
     std::vector<std::uint8_t> console_output_;
     std::vector<std::size_t> console_output_record_ends_;
+    std::vector<HostText> console_host_text_;
     struct DiskMount { std::string path; bool writable = false; };
     std::array<DiskMount, 0100> disk_mounts_{};
     std::string poplib_path_{"poplib.bin"};

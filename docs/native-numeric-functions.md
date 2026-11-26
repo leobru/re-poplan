@@ -33,7 +33,8 @@ output, operation counts, allocation outcomes, dictionary identities and binding
 state, with repeated empty feeds to detect replay. Recovery tests cover integer
 and UNDEF type errors, SETPOP, nested arithmetic errors, and subsequent execution.
 As with earlier recovery fixtures, the instruction-only comparison omits its
-missing catalog explanation lines; native and historical output include them.
+missing catalog explanation lines; native and historical output include them. (Resolved later: instruction-only execution
+now prints the catalog text too; see [the diagnostic path](diagnostic-path.md).)
 
 `native-numeric-functions` executes 118 native operations and
 `native-numeric-functions-recovery` executes 25. Earlier measurements are
