@@ -49,6 +49,12 @@ while preserving the fixed image format and entry addresses. See the
 [optimized-image report](docs/reports/size-optimized.md) for execution commands,
 the reclaimed addresses and original-versus-optimized DISPAK comparisons.
 
+The separate closure experiment builds with `make packed-image` and runs its
+historical comparisons with `make packed-image-test`. It corrects Man-or-Boy
+K=0..10 using packed BESM activations. See the [implementation and limits](docs/reports/packed-image.md)
+before using it: collection, active SETPOP recovery and closure attributes are
+explicitly unsupported in this prototype.
+
 Run the historical `zone*.pop2` sources and combine their coverage with the
 quine map:
 

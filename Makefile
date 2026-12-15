@@ -119,6 +119,19 @@ size-optimized-test: cpp size-optimized
 	$(CPP_BUILD_DIR)/poplan_core_tests --optimized-image $(IMAGE) $(BUILD_DIR)/poplan-size.bin $(BUILD_DIR)/poplan-size.checks
 	python3 tests/size-optimized.py --executable $(CPP_BUILD_DIR)/poplan --image $(BUILD_DIR)/poplan-size.bin --output artifacts/size-optimized --historical
 
+.PHONY: closure-packing-test
+closure-packing-test: cpp
+	python3 tests/closure-packing.py --executable $(CPP_BUILD_DIR)/poplan_native_guard --output artifacts/packed-closures
+
+.PHONY: packed-image packed-image-test
+packed-image: $(BUILD_DIR)/poplan-packed.bin $(BUILD_DIR)/poplan-packed.map.json $(BUILD_DIR)/poplan-packed.symbols
+
+$(BUILD_DIR)/poplan-packed.bin $(BUILD_DIR)/poplan-packed.map.json $(BUILD_DIR)/poplan-packed.symbols &: $(IMAGE) tools/packed-image.py tools/make-poplib.py
+	python3 tools/packed-image.py $(IMAGE) $(BUILD_DIR)/poplan-packed.bin
+
+packed-image-test: cpp packed-image
+	python3 tests/packed-image.py --executable $(CPP_BUILD_DIR)/poplan --probe $(CPP_BUILD_DIR)/poplan_core_tests --historical
+
 # Independent modern interpreter; this target does not depend on image extraction.
 .PHONY: standalone standalone-test standalone-sanitize
 standalone:

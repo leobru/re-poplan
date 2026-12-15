@@ -1,5 +1,14 @@
 # Faithful C++ POPLAN Port
 
+## Experimental BESM closure image (2026-12-15)
+
+The [packed-activation image](reports/packed-image.md) implements runtime closure
+creation and shared environments as BESM instructions. Canonical K=0..10 passes
+in DISPAK and instruction-only C++. This optional image preserves the reference
+backends; GC, active SETPOP recovery and closure attributes remain explicit
+experimental stops. Earlier native-operation and machine-step measurements are
+unchanged.
+
 ## Original implementation review (2026-12-14)
 
 [The implementation guide](original-implementation.md) records a fresh

@@ -5,6 +5,18 @@ rebinding. Historical behavior remains the baseline, selectable independently
 from relaxed activation limits. Exact native exhaustion matching is deferred.
 This experiment changes neither the machine backend nor BESM arithmetic.
 
+The [packed BESM activation investigation](reports/packed-closure-port.md)
+models a port using shared environment records and linked binding views. Its
+conservative K=10 active-storage estimate is 8,191 words with full BESM values;
+retaining the allocator's exact-size control buckets raises the arena budget
+to 10,291 words. This is a representation model, not an implemented
+machine-image correction.
+
+The subsequent [experimental BESM image](reports/packed-image.md) now implements
+packed ordinary activations and runtime instance creation. K=0..10 passes in
+DISPAK and instruction-only C++; collection and other incomplete paths stop
+explicitly. This is separate from the native backend's selectable experiment.
+
 ## Interface and storage
 
 ```

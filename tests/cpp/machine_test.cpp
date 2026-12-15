@@ -15,6 +15,7 @@
 #include <iterator>
 #include <locale>
 #include <memory>
+#include <map>
 #include <random>
 #include <sstream>
 #include <string>
@@ -1710,6 +1711,61 @@ void test_native_exhaustion(const char *root)
     }
 }
 
+void probe_packed_image(const char *image_path, const char *source_path,
+                        const char *symbols_path)
+{
+    using poplan::ExecutionStatus;
+    using poplan::Machine;
+    auto machine = std::make_unique<Machine>();
+    auto &m = *machine;
+    std::ifstream image(image_path, std::ios::binary), source(source_path), symbols(symbols_path);
+    require(bool(image) && bool(source) && bool(symbols), "packed probe inputs open");
+    std::map<std::string, unsigned> labels;
+    std::string address, name;
+    while (symbols >> address >> name) labels.emplace(name, std::stoul(address, nullptr, 8));
+    m.load_image(image);
+    const unsigned heap_floor = m.memory(017).address();
+    std::vector<poplan::Word48> code;
+    for (unsigned a = 033064; a < labels.at("code_end"); ++a) code.push_back(m.memory(a));
+    m.boot_static_image();
+    m.set_translated_routines_enabled(false);
+    unsigned max_stack = 066000, min_pop = 070000, max_depth = 0, max_used = 0;
+    std::string line;
+    bool completed = false;
+    for (unsigned step = 0; step < 200000000; ++step) {
+        if (m.reg(017) >= 066000 && m.reg(017) < 070000)
+            max_stack = std::max(max_stack, unsigned(m.reg(017)));
+        if (m.reg(006) >= 066000 && m.reg(006) <= 070000)
+            min_pop = std::min(min_pop, unsigned(m.reg(006)));
+        if (!m.right_half() && (m.program_counter() == labels.at("enter_complete")
+                               || m.program_counter() == labels.at("make_complete")
+                               || m.program_counter() == labels.at("leave_new"))) {
+            max_depth = std::max(max_depth, unsigned(m.memory(labels.at("d_DEPTH")).raw()));
+            unsigned free = 0, count = 0;
+            for (unsigned p = m.memory(05502).address(); p; p = m.memory(p).address()) {
+                free += (m.memory(p).raw() >> 24) & 077777;
+                require(++count <= Machine::core_words, "packed common list has no cycle");
+            }
+            max_used = std::max(max_used, unsigned(066000 - heap_floor) - free);
+        }
+        const auto status = m.step();
+        if (status == ExecutionStatus::halted) { completed = true; break; }
+        if (status == ExecutionStatus::input_required) {
+            if (!std::getline(source, line)) { completed = true; break; }
+            m.queue_console_input(poplan::encode_gost_text(line));
+        }
+    }
+    require(completed, "packed probe completed within instruction budget");
+    require(m.translated_routine_count() == 0, "packed image executed only BESM instructions");
+    for (unsigned i = 0; i < code.size(); ++i)
+        require(m.memory(033064 + i) == code[i], "packed runtime did not overwrite its code");
+    std::cout << "steps=" << m.instruction_count() << "\ntranslated=" << m.translated_routine_count()
+              << "\nr17_max=" << max_stack << "\nr6_min=" << min_pop
+              << "\nheap_common_used_peak=" << max_used << "\ndepth_peak=" << max_depth << '\n';
+    for (const auto label : {"d_CALLS", "d_CLOSURES", "d_ENVIRONMENTS", "d_ENVIRONMENT_WORDS", "d_CURRENT", "d_DEPTH"})
+        std::cout << label << '=' << m.memory(labels.at(label)).raw() << '\n';
+}
+
 void test_optimized_image(const char *reference_path, const char *optimized_path,
                           const char *checks_path)
 {
@@ -1812,6 +1868,10 @@ int main(int argc, char **argv)
 
     if (argc == 5 && std::string(argv[1]) == "--optimized-image") {
         test_optimized_image(argv[2], argv[3], argv[4]);
+        return 0;
+    }
+    if (argc == 5 && std::string(argv[1]) == "--packed-image") {
+        probe_packed_image(argv[2], argv[3], argv[4]);
         return 0;
     }
 
