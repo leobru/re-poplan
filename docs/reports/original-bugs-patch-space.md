@@ -4,6 +4,13 @@ Inspected 2026-12-14. This concerns the historical BESM-6 interpreter, rather
 than missing functionality or defects in its C++ ports. Addresses and word
 values are octal; counts and byte sizes are decimal.
 
+Subsequent implementation: the [289-word dynamic-extent closure patch](minimal-closure-patch.md)
+now fits within the 460-word candidate area below. It passes K=0..10 under
+DISPAK after moving one stack-partition boundary. The broader
+[736-word packed-frame experiment](packed-image.md) also passes and keeps the
+original partition. Both have explicit development limits; the original-image
+findings and measurements below describe the earlier unpatched audit.
+
 ## Confirmed language defect
 
 **Nested-function instances do not retain the appropriate defining activation.**

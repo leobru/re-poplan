@@ -17,6 +17,12 @@ packed ordinary activations and runtime instance creation. K=0..10 passes in
 DISPAK and instruction-only C++; collection and other incomplete paths stop
 explicitly. This is separate from the native backend's selectable experiment.
 
+The [smaller dynamic-extent BESM patch](reports/minimal-closure-patch.md) retains
+the original frames and uses one-word activation records and closure headers.
+Its 289 added words suffice for K=0..10 when one memory-partition word is
+changed; the original watchpoint remains enabled. It deliberately excludes
+escaping closures and multiple active binding families.
+
 ## Interface and storage
 
 ```

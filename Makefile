@@ -132,6 +132,15 @@ $(BUILD_DIR)/poplan-packed.bin $(BUILD_DIR)/poplan-packed.map.json $(BUILD_DIR)/
 packed-image-test: cpp packed-image
 	python3 tests/packed-image.py --executable $(CPP_BUILD_DIR)/poplan --probe $(CPP_BUILD_DIR)/poplan_core_tests --historical
 
+.PHONY: stack-closure-image stack-closure-test
+stack-closure-image: $(BUILD_DIR)/poplan-stack-closures.bin $(BUILD_DIR)/poplan-stack-closures.map.json $(BUILD_DIR)/poplan-stack-closures.symbols
+
+$(BUILD_DIR)/poplan-stack-closures.bin $(BUILD_DIR)/poplan-stack-closures.map.json $(BUILD_DIR)/poplan-stack-closures.symbols &: $(IMAGE) tools/stack-closure-image.py tools/packed-image.py tools/make-poplib.py
+	python3 tools/stack-closure-image.py $(IMAGE) $(BUILD_DIR)/poplan-stack-closures.bin
+
+stack-closure-test: cpp stack-closure-image
+	python3 tests/stack-closure-image.py --executable $(CPP_BUILD_DIR)/poplan --probe $(CPP_BUILD_DIR)/poplan_core_tests --historical
+
 # Independent modern interpreter; this target does not depend on image extraction.
 .PHONY: standalone standalone-test standalone-sanitize
 standalone:

@@ -1,5 +1,14 @@
 # Faithful C++ POPLAN Port
 
+## Smaller BESM closure image (2026-12-15)
+
+The [289-word dynamic-extent patch](reports/minimal-closure-patch.md) retains the
+original binding-save/restore loops. K=0..10 passes under DISPAK and raw C++.
+It moves only the hardware-stack base, retaining the original watchpoint and
+POP-stack base. A control with the original partition passes K=5 and exhausts
+at K=6. This bounded experiment supports one active binding family and rejects
+retired closures, GC, active SETPOP and new-instance attributes explicitly.
+
 ## Experimental BESM closure image (2026-12-15)
 
 The [packed-activation image](reports/packed-image.md) implements runtime closure

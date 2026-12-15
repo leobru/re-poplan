@@ -55,6 +55,11 @@ K=0..10 using packed BESM activations. See the [implementation and limits](docs/
 before using it: collection, active SETPOP recovery and closure attributes are
 explicitly unsupported in this prototype.
 
+A smaller dynamic-extent experiment builds with `make stack-closure-image`;
+`make stack-closure-test` checks it under DISPAK and raw C++. It uses 289 added
+words, retains the original binding frames and moves one stack-partition
+boundary. See the [measured patch and restrictions](docs/reports/minimal-closure-patch.md).
+
 Run the historical `zone*.pop2` sources and combine their coverage with the
 quine map:
 
