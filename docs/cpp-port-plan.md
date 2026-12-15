@@ -1,5 +1,16 @@
 # Faithful C++ POPLAN Port
 
+## Original implementation review (2026-12-14)
+
+[The implementation guide](original-implementation.md) records a fresh
+instruction-only review of the original compiler and calling convention. It
+distinguishes function metadata from defining-activation environments, decodes a
+five-node/six-word arithmetic function, and identifies `17337..17342` as the
+two segmented work-stack pop/push pairs. Symbol names were added at their
+existing addresses; execution semantics and historical coverage counts are
+unchanged. The example's outputs were compared with historical and hybrid
+execution. Evidence is retained under `artifacts/structure-review/`.
+
 ## Independent modern interpreter (2026-10-13)
 
 `standalone/` now builds its own `poplan-native` executable, with tagged int64 and

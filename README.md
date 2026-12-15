@@ -43,6 +43,12 @@ Generated files are written under `build/`:
 Individual targets are available as `make image`, `make trace`,
 `make listing`, `make calls`, and `make dictionary`.
 
+Build the separate size-optimized BESM image with `make size-optimized` and
+validate it with `make size-optimized-test`. It reclaims 33 words for patches
+while preserving the fixed image format and entry addresses. See the
+[optimized-image report](docs/reports/size-optimized.md) for execution commands,
+the reclaimed addresses and original-versus-optimized DISPAK comparisons.
+
 Run the historical `zone*.pop2` sources and combine their coverage with the
 quine map:
 
@@ -306,6 +312,9 @@ loader, which reads the main image and transfers to `01000`.
 
 - [ANALYSIS.md](ANALYSIS.md): memory layout, bootstrap flow, known semantics,
   and prioritized reverse-engineering work.
+- [Original implementation guide](docs/original-implementation.md): compiler
+  pipeline, decoded generated function, metadata and binding tables, segmented
+  work stacks, memory ownership, and the closure-rebinding mechanism.
 - [subroutines-from-trace.md](subroutines-from-trace.md): semantic routine
   catalog grounded in interactive traces.
 - [docs/original-structure.md](docs/original-structure.md): tagged objects,

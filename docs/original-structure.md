@@ -6,6 +6,29 @@ the compiler with an independently designed POP-2 frontend.
 
 All addresses and words are octal.
 
+## Structural review (2026-12-14)
+
+[The implementation guide](original-implementation.md) connects the individual
+routine descriptions below into the reader/compiler/execution pipeline. New
+instruction-only checkpoints establish a complete small-function example,
+the five-word compiled-function metadata layout, and the two segmented work
+stacks at `17353` and `17355`.
+
+Two terminology distinctions matter when reading the older descriptions:
+`02750` dispatches callable values; it is not the source parser. The descriptor
+field called an environment points to function metadata and binding/constant
+tables; for compiled ordinary functions it is not a defining-activation snapshot.
+`03206` installs bindings on entry, while `03235` exports results and restores
+them on return. Its established `BIND_ENVIRONMENT` symbol is retained.
+
+The table-read/write helpers `17337..17342` are now identified as work-stack
+pop/push operations. Their symbol names and the canonical routine inventory
+reflect that finding. No machine execution semantics were changed.
+
+Dictionary offset `+1`, previously described here as a class word, is the
+word's mutable MEANING component. Its initial `650` contents mean UNDEF;
+properties are at `+2` and the current VALOF binding is at `+3`.
+
 ## Tagged Function Objects
 
 `EVAL_DISPATCH` at `02750` establishes the function representation:
@@ -88,7 +111,7 @@ than replacing `NEWARR` with a host primitive.
 The static dictionary is a sequence of four-word records:
 
 1. packed name;
-2. class word, normally tagged `650`;
+2. mutable word component (MEANING), initially UNDEF (`650`);
 3. properties or associated data;
 4. value, often a tagged `660` function containing its original entry point.
 

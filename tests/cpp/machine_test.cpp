@@ -15,6 +15,7 @@
 #include <iterator>
 #include <locale>
 #include <memory>
+#include <random>
 #include <sstream>
 #include <string>
 #include <string_view>
@@ -1709,6 +1710,97 @@ void test_native_exhaustion(const char *root)
     }
 }
 
+void test_optimized_image(const char *reference_path, const char *optimized_path,
+                          const char *checks_path)
+{
+    using poplan::ExecutionStatus;
+    using poplan::Machine;
+    using poplan::Word48;
+    auto reference = std::make_unique<Machine>();
+    auto optimized = std::make_unique<Machine>();
+    std::ifstream first(reference_path, std::ios::binary);
+    std::ifstream second(optimized_path, std::ios::binary);
+    require(bool(first) && bool(second), "optimization input images open");
+    reference->load_image(first);
+    optimized->load_image(second);
+    reference->set_translated_routines_enabled(false);
+    optimized->set_translated_routines_enabled(false);
+    std::vector<bool> code_changed(Machine::core_words);
+    for (unsigned a = 0; a < Machine::core_words; ++a)
+        code_changed[a] = reference->memory(a) != optimized->memory(a);
+    std::mt19937_64 random(20261214);
+    // Keep arbitrary operand data away from either version's instruction words.
+    for (unsigned a = 040000; a < 062000; ++a) {
+        const Word48 value(random());
+        reference->memory(a) = optimized->memory(a) = value;
+    }
+    reference->memory(0) = optimized->memory(0) = Word48();
+    std::ifstream checks(checks_path);
+    require(bool(checks), "optimization state-check manifest opens");
+    std::string location, kind;
+    unsigned half = 0, steps = 0, cases = 0, blocks = 0;
+    while (checks >> location >> half >> steps >> kind) {
+        const unsigned entry = std::stoul(location, nullptr, 8);
+        ++blocks;
+        for (unsigned mode = 0; mode < 64; ++mode) {
+            for (unsigned trial = 0; trial < 4; ++trial) {
+                auto raw = std::make_unique<Machine>(*reference);
+                auto packed = std::make_unique<Machine>(*optimized);
+                const Word48 acc(random()), rmr(random());
+                raw->accumulator() = packed->accumulator() = acc;
+                raw->remainder() = packed->remainder() = rmr;
+                raw->alu_mode() = packed->alu_mode() = mode;
+                for (unsigned r = 0; r < 020; ++r) {
+                    const unsigned value = 050000 + (random() & 0777);
+                    raw->reg(r) = packed->reg(r) = value;
+                }
+                raw->reg(015) = packed->reg(015) = 070777;
+                raw->reg(017) = packed->reg(017) = 066200;
+                for (unsigned a = 066100; a < 066240; ++a) {
+                    const Word48 value((random() & ~std::uint64_t{077777}) | 070777);
+                    raw->memory(a) = packed->memory(a) = value;
+                }
+                raw->start(entry, half != 0);
+                packed->start(entry, half != 0);
+                for (unsigned tick = 0; tick < steps; ++tick)
+                    require(raw->step() == ExecutionStatus::running,
+                            "original optimization block runs without suspension");
+                unsigned ticks = 0;
+                do {
+                    require(packed->step() == ExecutionStatus::running,
+                            "optimized block runs without suspension");
+                    ++ticks;
+                } while ((packed->program_counter() != raw->program_counter()
+                          || packed->right_half() != raw->right_half()) && ticks < 200);
+                const std::string label = kind + " " + location + " mode="
+                    + std::to_string(mode) + " trial=" + std::to_string(trial);
+                require(ticks < 200, label + " reaches the same continuation");
+                require(raw->accumulator() == packed->accumulator(), label + " ACC");
+                require(raw->remainder() == packed->remainder(), label + " RMR");
+                require(raw->alu_mode() == packed->alu_mode(), label + " ALU mode");
+                for (unsigned r = 0; r < 020; ++r)
+                    require(raw->reg(r) == packed->reg(r), label + " register " + std::to_string(r));
+                for (unsigned a = 0; a < Machine::core_words; ++a) {
+                    // Only the original image differences are exempt. A write
+                    // into either version's code must still agree afterwards.
+                    const bool untouched_code = code_changed[a]
+                        && raw->memory(a) == reference->memory(a)
+                        && packed->memory(a) == optimized->memory(a);
+                    if (!untouched_code && raw->memory(a) != packed->memory(a))
+                        require(false, label + " memory " + std::to_string(a));
+                }
+                require(raw->translated_routine_count() == 0
+                            && packed->translated_routine_count() == 0,
+                        label + " uses only instruction execution");
+                ++cases;
+            }
+        }
+    }
+    require(checks.eof() && blocks > 0, "optimization checks are complete and nonempty");
+    std::cout << blocks << " optimized blocks, " << cases
+              << " full-state comparisons passed (all ALU modes; instruction-only)\n";
+}
+
 } // namespace
 
 int main(int argc, char **argv)
@@ -1717,6 +1809,11 @@ int main(int argc, char **argv)
     using poplan::Machine;
     using poplan::MachineError;
     using poplan::Word48;
+
+    if (argc == 5 && std::string(argv[1]) == "--optimized-image") {
+        test_optimized_image(argv[2], argv[3], argv[4]);
+        return 0;
+    }
 
     if (argc == 3 && std::string(argv[2]) == "--native-closures") { test_native_closures(argv[1]); return 0; }
     if (argc == 3 && std::string(argv[2]) == "--native-exhaustion-state") { test_native_exhaustion(argv[1]); return 0; }

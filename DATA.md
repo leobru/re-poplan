@@ -133,7 +133,8 @@ The rest of the stack word must remain intact when copying a value.
 The word handle points at a dictionary record whose established four words are:
 
 1. Packed name.
-2. Class word (normally `6500000000000000` in the initial dictionary).
+2. Mutable word component, returned by MEANING (initially UNDEF,
+   `6500000000000000`; this is not an immutable class tag).
 3. Property word.
 4. Associated value, often a function object.
 

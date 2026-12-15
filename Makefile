@@ -109,6 +109,16 @@ $(BUILD_DIR):
 clean:
 	rm -rf $(BUILD_DIR)
 
+.PHONY: size-optimized size-optimized-test
+size-optimized: $(BUILD_DIR)/poplan-size.bin $(BUILD_DIR)/poplan-size.map.json $(BUILD_DIR)/poplan-size.checks
+
+$(BUILD_DIR)/poplan-size.bin $(BUILD_DIR)/poplan-size.map.json $(BUILD_DIR)/poplan-size.checks &: $(IMAGE) $(LISTING) poplan.sym tools/peephole.py tools/optimize-image.py
+	python3 tools/optimize-image.py $(IMAGE) $(BUILD_DIR)/poplan-size.bin --listing $(LISTING) --symbols poplan.sym
+
+size-optimized-test: cpp size-optimized
+	$(CPP_BUILD_DIR)/poplan_core_tests --optimized-image $(IMAGE) $(BUILD_DIR)/poplan-size.bin $(BUILD_DIR)/poplan-size.checks
+	python3 tests/size-optimized.py --executable $(CPP_BUILD_DIR)/poplan --image $(BUILD_DIR)/poplan-size.bin --output artifacts/size-optimized --historical
+
 # Independent modern interpreter; this target does not depend on image extraction.
 .PHONY: standalone standalone-test standalone-sanitize
 standalone:
