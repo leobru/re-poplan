@@ -174,8 +174,11 @@ one partition boundary.
   print `STACK CLOSURE UNSUPPORTED` and terminate. Records and headers are not
   freed; making them visible to the collector requires more work. Other
   historical inspection, callback and runtime-compilation paths remain unaudited.
-- The optimizer is disabled globally. A local optimizer exemption might preserve
-  optimization elsewhere, but has not been implemented or counted as a saving.
+- The builder disables the optimizer globally. The documented source calls
+  `СЛУЖ(0,5,2)` and `СЛУЖ(1,5,2)` can instead bracket A's definition; this
+  arrangement also passes K=10 with the closure patch and enlarged stack.
+  Disabling optimization alone does not fix the original interpreter. See the
+  [optimizer investigation](original-optimizer.md) for checkpoints and controls.
 - This builder requires the exact original image hash and writes a separate
   output. It has not been combined with the size-optimized image.
 

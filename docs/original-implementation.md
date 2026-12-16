@@ -300,6 +300,11 @@ must not be mistaken for recovered original executable code.
 
 ## Evidence, limits, and next useful work
 
+The subsequent [optimizer investigation](reports/original-optimizer.md) verifies
+the documented source-level switch and a concrete stack/call rewrite. It also
+checks that disabling optimization alone does not correct closure rebinding.
+The complete optimizer rewrite catalogue remains open.
+
 Fresh evidence is retained under `artifacts/structure-review/`:
 `probe.pop2`, the three normalized-equivalent execution outputs, and
 `checkpoints.txt` containing IR, metadata, generated words and execution states.
