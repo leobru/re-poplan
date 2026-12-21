@@ -503,7 +503,57 @@ def linked_units(data, halves):
     units = [UNITS[0]]+units+[UNITS[-1]]
     owners = {a: name for name, _, first, end, _ in units
               if 0o1000 <= first < 0o33064 for a in range(first, end)}
-    return units, owners, entry_sets
+    return merge_based_units(data, halves, units, entry_sets)
+
+
+def merge_based_units(data, halves, units, entry_sets):
+    """Keep the two historically verified local-base clusters together."""
+    ranges = [(0o7514, 0o10052), (0o25421, 0o33064)]
+    boundaries = {u[2] for u in units} | {u[3] for u in units}
+    if any(a not in boundaries or b not in boundaries for a, b in ranges):
+        raise ValueError('reviewed local-base merge boundaries changed')
+    merged, combined = [], set()
+    for unit in units:
+        name, filename, first, end, purpose = unit
+        span = next(((a, b) for a, b in ranges if a <= first < b), None)
+        if span is None:
+            merged.append(unit)
+            continue
+        a, b = span
+        if first != a:
+            continue
+        parts = [u for u in units if a <= u[2] < b]
+        if (parts[-1][3] != b or any(u[3] > b for u in parts) or
+                any(left[3] != right[2] for left, right in zip(parts, parts[1:]))):
+            raise ValueError(f'{name}: reviewed merge no longer follows module boundaries')
+        purpose = '; '.join(dict.fromkeys(u[4] for u in parts))
+        merged.append((name, filename, first, b, purpose))
+        combined.add(name)
+    owners = {a: name for name, _, first, end, _ in merged
+              if 0o1000 <= first < 0o33064 for a in range(first, end)}
+    based = based_branches(data, halves, merged)
+    required = defaultdict(set)
+    for slot, op in halves.items():
+        if slot//2 not in owners:
+            continue
+        raw = data[slot//2] >> 24 if slot % 2 == 0 else data[slot//2] & 0xffffff
+        line = instruction(raw, op, slot % 2, based.get(slot))
+        for symbol in re.findall(r'A([0-7]{5})', line):
+            target = int(symbol, 8)
+            if target in owners and owners[target] != owners[slot//2]:
+                required[owners[target]].add(target)
+    for address in MONITOR_REFERENCES:
+        required[owners[address]].add(address)
+    exported = {}
+    for name, _, first, _, _ in merged:
+        names = required[name]
+        # Preserve the interfaces of every module outside the two merges.
+        if name not in combined:
+            names = names | entry_sets.get(name, set())
+        exported[name] = names - {first}
+        if len(exported[name]) > 19:
+            raise ValueError(f'{name}: merged layout needs {len(exported[name])} entries')
+    return merged, owners, exported
 
 
 def system_macros(lines):

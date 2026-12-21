@@ -307,8 +307,8 @@
       "name": "PRUN1",
       "file": "../runtime1.be",
       "first": "07514",
-      "end": "10000",
-      "words": 180,
+      "end": "10052",
+      "words": 222,
       "exports": [
         "A07533",
         "A07557",
@@ -318,37 +318,17 @@
         "A07673",
         "A07717",
         "A07727",
-        "A07742",
-        "A07777"
-      ],
-      "purpose": "Resident routines 07514..07777"
-    },
-    {
-      "name": "PRUN2",
-      "file": "../runtime2.be",
-      "first": "10000",
-      "end": "10051",
-      "words": 41,
-      "exports": [
+        "A07777",
+        "A10000",
         "A10001",
         "A10002",
         "A10003",
         "A10010",
-        "A10020",
         "A10030",
         "A10040",
         "A10050"
       ],
-      "purpose": "Resident routines 10000..10777"
-    },
-    {
-      "name": "RUN202",
-      "file": "../runtime2-02.be",
-      "first": "10051",
-      "end": "10052",
-      "words": 1,
-      "exports": [],
-      "purpose": "Resident routines 10000..10777"
+      "purpose": "Resident routines 07514..07777; Resident routines 10000..10777"
     },
     {
       "name": "RUN203",
@@ -722,8 +702,8 @@
       "name": "PCMP3",
       "file": "../compiler3.be",
       "first": "25421",
-      "end": "30000",
-      "words": 1263,
+      "end": "33064",
+      "words": 2851,
       "exports": [
         "A25427",
         "A25532",
@@ -736,26 +716,9 @@
         "A26046",
         "A26054",
         "A26122",
-        "A26126",
-        "A27720",
-        "A27721",
-        "A27763"
+        "A26126"
       ],
-      "purpose": "Compiler continuation cluster; Remaining resident image, part 1"
-    },
-    {
-      "name": "PDATA2",
-      "file": "../resident2.be",
-      "first": "30000",
-      "end": "33064",
-      "words": 1588,
-      "exports": [
-        "A30046",
-        "A30103",
-        "A32535",
-        "A32553"
-      ],
-      "purpose": "Remaining resident image, part 2; Remaining resident image, part 3"
+      "purpose": "Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
     },
     {
       "name": "PBRIDG",

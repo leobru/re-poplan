@@ -1,7 +1,7 @@
 # Модульные исходные тексты ПОПЛАН 2.1 на БЕМШ
 
 Эти исходные тексты восстановлены из дизассемблированного образа ПОПЛАНа
-на томе `2148`. Комплект из 34 модулей ассемблируется историческим `*BEMSH` в
+на томе `2148`. Комплект из 31 модуля ассемблируется историческим `*BEMSH` в
 МС Дубна. Полученные стандартные массивы составляют библиотеку `*PERSO`;
 из их содержимого также восстанавливается побайтово исходный образ. В обе
 библиотеки добавляется пустой модуль Madlen
@@ -65,7 +65,7 @@ python3 tools/bemsh-poplan.py run
 Монитор по умолчанию выбирает пустой модуль `PROGRAM`, который импортирует
 `PSTART`. Карта `*MAIN` не требуется; `PROGRAM` не занимает слов, поэтому
 `PSTART` сохраняет адрес `01000`. В начале списка внешних ссылок `PSTART`
-перечислены все 31 остальных резидентных модулей в порядке размещения.
+перечислены все 28 остальных резидентных модулей в порядке размещения.
 Монитор обрабатывает очередь внешних ссылок в ширину; полный список удерживает
 исходное размещение при циклических вызовах и ссылках на данные.
 
@@ -148,9 +148,15 @@ make bemsh-recover
 исходники не регенерирует, поэтому внесённые вручную комментарии и исправления
 не пропадают.
 
+В рабочий комплект внесены два проверенных объединения:
+`PRUN1 + PRUN2 + RUN202` → `PRUN1` (`07514..10051`, 17 входов),
+`PCMP3 + PDATA2` → `PCMP3` (`25421..33063`, 12 входов).
+Они сохраняют адреса и машинные слова. Генератор воспроизводит те же границы;
+[исследование объединений](../docs/reports/bemsh-module-merges.md) хранит основания проверки.
+
 ## Состав модулей
 
-Границы в таблице восьмеричные, обе включены. Помимо этих 34 модулей БЕМШ,
+Границы в таблице восьмеричные, обе включены. Помимо 31 модуля БЕМШ,
 в `*PERSO` входит нулевой модуль `PROGRAM`, собираемый историческим `*ASSEM`
 из трёх строк Madlen. Восстановленный образ его не содержит, поскольку
 он не занимает памяти.
@@ -170,9 +176,7 @@ make bemsh-recover
 | PCODE | [codegen.be](codegen.be) | `05007..06342` | Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
 | PREAD | [reader.be](reader.be) | `06343..06670` | Item reader and character/runtime helpers |
 | READ02 | [reader-02.be](reader-02.be) | `06671..07513` | Item reader and character/runtime helpers |
-| PRUN1 | [runtime1.be](runtime1.be) | `07514..07777` | Resident routines 07514..07777 |
-| PRUN2 | [runtime2.be](runtime2.be) | `10000..10050` | Resident routines 10000..10777 |
-| RUN202 | [runtime2-02.be](runtime2-02.be) | `10051..10051` | Resident routines 10000..10777 |
+| PRUN1 | [runtime1.be](runtime1.be) | `07514..10051` | Resident routines 07514..07777; Resident routines 10000..10777 |
 | RUN203 | [runtime2-03.be](runtime2-03.be) | `10052..11777` | Resident routines 10000..10777; Resident routines 11000..11777 |
 | PFILE | [files.be](files.be) | `12000..12044` | POPMESS and adjacent resident functions |
 | FILE02 | [files-02.be](files-02.be) | `12045..12777` | POPMESS and adjacent resident functions |
@@ -188,8 +192,7 @@ make bemsh-recover
 | SUPV02 | [supervisor-02.be](supervisor-02.be) | `20715..21257` | Supervisor, activation and console services |
 | PCHAR | [characters.be](characters.be) | `21260..23777` | Character conversion, tables and buffers; Resident helper code and associated data |
 | PLIB | [library.be](library.be) | `24000..25420` | Library loading and associated storage |
-| PCMP3 | [compiler3.be](compiler3.be) | `25421..27777` | Compiler continuation cluster; Remaining resident image, part 1 |
-| PDATA2 | [resident2.be](resident2.be) | `30000..33063` | Remaining resident image, part 2; Remaining resident image, part 3 |
+| PCMP3 | [compiler3.be](compiler3.be) | `25421..33063` | Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
 | PTAIL | [snapshot.be](snapshot.be) | `33064..35777` | Trailing saved image (archive only) |
 
 Системные имена Madlen `READ*`, `MONCARD*`, `STOP*` в адаптере сохраняют

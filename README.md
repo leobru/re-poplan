@@ -43,7 +43,7 @@ Generated files are written under `build/`:
 Individual targets are available as `make image`, `make trace`,
 `make listing`, `make calls`, and `make dictionary`.
 
-The recovered [BEMSH sources](bemsh/README.md) are split into 34 modules and
+The recovered [BEMSH sources](bemsh/README.md) are split into 31 modules and
 assemble under historical Monitor Dubna, producing a native `*PERSO` library
 and a byte-identical reconstruction of the full 92,160-byte image:
 

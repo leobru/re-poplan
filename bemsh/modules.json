@@ -23,7 +23,7 @@
       "end": "01200",
       "origin": "01000",
       "words": 128,
-      "symbols": 108,
+      "symbols": 106,
       "archive": false,
       "exports": [
         "A01002",
@@ -164,7 +164,7 @@
       "end": "03275",
       "origin": "02750",
       "words": 213,
-      "symbols": 98,
+      "symbols": 100,
       "archive": false,
       "exports": [
         "A02764",
@@ -239,7 +239,7 @@
       "end": "05007",
       "origin": "04214",
       "words": 379,
-      "symbols": 203,
+      "symbols": 204,
       "archive": false,
       "exports": [
         "A04322",
@@ -271,7 +271,7 @@
       "end": "06343",
       "origin": "05007",
       "words": 732,
-      "symbols": 233,
+      "symbols": 237,
       "archive": false,
       "exports": [
         "A05010",
@@ -302,7 +302,7 @@
       "end": "06671",
       "origin": "06343",
       "words": 214,
-      "symbols": 110,
+      "symbols": 113,
       "archive": false,
       "exports": [
         "A06407",
@@ -324,7 +324,7 @@
       "end": "07514",
       "origin": "06671",
       "words": 403,
-      "symbols": 166,
+      "symbols": 167,
       "archive": false,
       "exports": [
         "A06733",
@@ -351,10 +351,10 @@
       "name": "PRUN1",
       "file": "runtime1.be",
       "first": "07514",
-      "end": "10000",
+      "end": "10052",
       "origin": "07514",
-      "words": 180,
-      "symbols": 76,
+      "words": 222,
+      "symbols": 105,
       "archive": false,
       "exports": [
         "A07533",
@@ -365,43 +365,17 @@
         "A07673",
         "A07717",
         "A07727",
-        "A07742",
-        "A07777"
-      ],
-      "purpose": "Resident routines 07514..07777"
-    },
-    {
-      "name": "PRUN2",
-      "file": "runtime2.be",
-      "first": "10000",
-      "end": "10051",
-      "origin": "10000",
-      "words": 41,
-      "symbols": 41,
-      "archive": false,
-      "exports": [
+        "A07777",
+        "A10000",
         "A10001",
         "A10002",
         "A10003",
         "A10010",
-        "A10020",
         "A10030",
         "A10040",
         "A10050"
       ],
-      "purpose": "Resident routines 10000..10777"
-    },
-    {
-      "name": "RUN202",
-      "file": "runtime2-02.be",
-      "first": "10051",
-      "end": "10052",
-      "origin": "10051",
-      "words": 1,
-      "symbols": 2,
-      "archive": false,
-      "exports": [],
-      "purpose": "Resident routines 10000..10777"
+      "purpose": "Resident routines 07514..07777; Resident routines 10000..10777"
     },
     {
       "name": "RUN203",
@@ -410,7 +384,7 @@
       "end": "12000",
       "origin": "10052",
       "words": 982,
-      "symbols": 292,
+      "symbols": 299,
       "archive": false,
       "exports": [
         "A10140",
@@ -438,7 +412,7 @@
       "end": "12045",
       "origin": "12000",
       "words": 37,
-      "symbols": 34,
+      "symbols": 36,
       "archive": false,
       "exports": [
         "A12002",
@@ -469,7 +443,7 @@
       "end": "13000",
       "origin": "12045",
       "words": 475,
-      "symbols": 170,
+      "symbols": 171,
       "archive": false,
       "exports": [
         "A12050",
@@ -501,7 +475,7 @@
       "end": "14000",
       "origin": "13000",
       "words": 512,
-      "symbols": 190,
+      "symbols": 194,
       "archive": false,
       "exports": [
         "A13007",
@@ -616,7 +590,7 @@
       "end": "17000",
       "origin": "15000",
       "words": 1024,
-      "symbols": 340,
+      "symbols": 342,
       "archive": false,
       "exports": [
         "A15031",
@@ -672,7 +646,7 @@
       "end": "17566",
       "origin": "17077",
       "words": 311,
-      "symbols": 156,
+      "symbols": 157,
       "archive": false,
       "exports": [
         "A17120",
@@ -758,7 +732,7 @@
       "end": "21260",
       "origin": "20715",
       "words": 227,
-      "symbols": 93,
+      "symbols": 94,
       "archive": false,
       "exports": [
         "A21036",
@@ -820,10 +794,10 @@
       "name": "PCMP3",
       "file": "compiler3.be",
       "first": "25421",
-      "end": "30000",
+      "end": "33064",
       "origin": "25421",
-      "words": 1263,
-      "symbols": 370,
+      "words": 2851,
+      "symbols": 592,
       "archive": false,
       "exports": [
         "A25427",
@@ -837,29 +811,9 @@
         "A26046",
         "A26054",
         "A26122",
-        "A26126",
-        "A27720",
-        "A27721",
-        "A27763"
+        "A26126"
       ],
-      "purpose": "Compiler continuation cluster; Remaining resident image, part 1"
-    },
-    {
-      "name": "PDATA2",
-      "file": "resident2.be",
-      "first": "30000",
-      "end": "33064",
-      "origin": "30000",
-      "words": 1588,
-      "symbols": 256,
-      "archive": false,
-      "exports": [
-        "A30046",
-        "A30103",
-        "A32535",
-        "A32553"
-      ],
-      "purpose": "Remaining resident image, part 2; Remaining resident image, part 3"
+      "purpose": "Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
     },
     {
       "name": "PTAIL",
