@@ -81,6 +81,62 @@ make coverage-corpus
 
 ## Historical execution and tracing
 
+### Recovered BEMSH modules
+
+`bemsh/*.be` are checked-in, editable recovered sources; see
+`bemsh/README.md` and `docs/reports/bemsh-rebuild.md` for their address map.
+
+```sh
+make bemsh
+make bemsh-test
+make bemsh-code-audit
+python3 tools/bemsh-poplan.py run quine.pop2
+```
+
+`make bemsh` assembles those sources through historical Monitor `*BEMSH`,
+appends each object with `*TO PERSO:670000`, and verifies all 15,360 words.
+Build output belongs in `build/bemsh/`; execution logs belong in `artifacts/`.
+`make bemsh-recover` explicitly regenerates and overwrites the source files
+from the image/listing. Ordinary builds must not regenerate them.
+Put labels directly on instructions/data. Do not manufacture absolute labels
+using the location counter in `ЭКВ`. Do not emit redundant
+`КОНК В'02200000'` before labels: BEMSH word-aligns labels and supplies the
+same padding automatically. Local references use native BEMSH/Monitor
+relocation; full-word verification reads the actual loader trace. Frozen
+`PMON`/`PTAIL` snapshots are data, outside the executable load chain.
+Use `ВНЕШН МОДУЛЬ.МЕТКА` and `ВХОДН` for inter-module code/data references;
+do not substitute absolute `ЭКВ` definitions. BEMSH's Monitor converter permits
+19 explicit entries plus the module name. Split modules to honor that limit.
+Import a module's first word through its implicit entry (`ВНЕШН PINIT.`),
+without a redundant explicit export. The Monitor catalog also has a total
+name limit; catalog/standard-array errors must fail the build.
+The main module lists every resident module before its symbol imports, keeping
+Monitor's breadth-first load queue in the required address order. Validate
+export names/offsets against PERSO and all loaded words against the reference.
+
+Use a separate Monitor job per module to stay within its input-drum space.
+Do not call `FICMEMORY` before `*BEMSH`: it conflicts with BEMSH's input-buffer
+setup and causes `NONTEXT CARD`. The runtime `FICMEMORY:64000` call remains
+valid. The archive modules `PMON`/`PTAIL` participate in full-file verification
+but must never load over the live Monitor or POPLAN's free space.
+
+`make bemsh-code-audit` independently follows descriptor entries and complete
+self-based stack-frame prologues, then checks actual source `КОНД` words in
+both variants against established code. See `docs/reports/bemsh-code-recovery.md`.
+Do not leave known executable words as constants or decode arbitrary data just
+because it has valid opcodes. Analyze entries independently: shared traversal
+can lose the index-register context needed for computed branches.
+
+`make bemsh-dubna-test` builds and tests `bemsh/dubna/`, the source variant
+with Monitor startup, card input and `STOP*` return. Its `.be` files supply
+the two interface changes directly; do not add image/object patching to this
+build. `PBRIDG` has fixed entries `33064`, `33065`, `33066`; the remainder of
+the resident image retains its addresses. `MONCARD*` must remain a linker
+symbol. Both BEMSH libraries also contain the zero-length Madlen
+`src/bemsh-program.madlen` module: PROGRAM imports PSTART without reserving
+words. Build/load audits and launchers must use default `*EXECUTE` without
+`*MAIN PSTART`; verify PROGRAM and PSTART both load at 01000.
+
 Use historical POPLAN through `dispak` as the behavioral reference, but always
 invoke it through `tools/run-dispak.sh`. Never run bare `dispak` in this
 repository: the wrapper supplies an isolated writable home and avoids
@@ -92,6 +148,30 @@ tools/run-dispak.sh --bootstrap -t -t poplan.b6 < input_file > output 2> trace
 ```
 
 Obtain permission for execution outside the sandbox when required.
+
+For historical Monitor Dubna execution, build and use the reconstructed PERSO:
+
+```sh
+make dubna-library
+tools/run-poplan-dubna.sh tests/inputs/primitives.pop2
+tools/run-poplan-dubna.sh --tele tests/inputs/primitives.pop2
+make dubna-test dubna-tele-test
+```
+
+The launcher calls this same private-HOME wrapper with a real Monitor deck,
+without `--bootstrap`. TELE starts at the terminal; use
+`[CI].POPMESS.COMPILE;` to compile the cards. Refer to the prefetched card through
+the shared `MONCARD*` common array, never a fixed address. Startup and card-format
+validation currently use the verified volume 2048. See
+`docs/reports/dubna-launch.md`; keep test logs in
+`artifacts/dubna-tests/`, and library products under the Make target's
+`build/dubna/` directory.
+
+The separate experimental `make dubna-stack-closures-test` target builds
+`build/dubna-stack-closures/poplan.perso.bin` with the established closure patch
+and enlarged stack. Select it explicitly with the launcher's `--library` option.
+Its Man-or-Boy results do not establish full closure/GC support; retain the
+restrictions documented in `docs/reports/minimal-closure-patch.md`.
 
 For `poplan.expect`, use `tools/run-dispak.sh -l`, convert Cyrillic interaction
 to Latin, answer yes to playing first, play `0 0 0` and `1 1 1`, then

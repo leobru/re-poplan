@@ -1,0 +1,201 @@
+C     MONITOR-80 3.7 / POPLAN 2.1 bridge. Madlen registers are DECIMAL:
+C     13 = BESM M15 (link), 14 = M16, 15 = M17 (hardware stack).
+C     PLSTART is entered by PROGRAM; the frozen low resident is not loaded.
+C     MONCARD* is the prefetched ISO card, shared with Monitor READ*.
+C     The monitor and POP stacks alternate; no POP callback runs in READ*.
+C     READ* returns 80 card columns, three padding bytes and LF. Trim the
+C     trailing spaces in those 80 columns and return one LF, even if empty.
+ PLSTART:,ENTRY,
+ START:,UTC,CSTACK
+ ,XTA,
+
+ ,UTC,MONSP
+ ,ATX,
+ 13,VJM,5230B
+ 14,VTM,CARD
+ ,ITA,14
+ ,UTC,TAG
+ ,AOX,
+
+ ,UTC,CARDVAL
+ ,ATX,
+ ,UTC,1563B
+ ,ATX,
+ ,UTC,20377B
+ ,XTA,
+ ,U1A,TELE
+ ,UTC,CARDVAL
+ ,XTA,
+ ,UTC,1513B
+ ,ATX,
+ TELE:,BSS,
+ ,UTC,1513B
+ ,XTA,
+ ,UTC,20666B
+ ,ATX,
+ ,UTC,CARDVAL
+ ,XTA,
+ ,UTC,MASK
+ ,AAX,
+
+ ,ASN,64-24
+ ,UTC,12553B
+ ,ATX,
+ ,UJ,1002B
+ PLREAD:,ENTRY,
+ CARD:,BSS,
+@SAVE_REGISTERS@
+ ,UTC,PTR
+ ,XTA,
+ ,U1A,HAVE
+ ,UTC,MONCARD*
+ ,XTA,
+ ,UTC,ENDFILE
+ ,AEX,
+
+ ,UZA,EOF
+ ,UTC,MONCARD*
+ ,XTA,
+ ,UTC,NEWNAME
+ ,AEX,
+
+ ,UZA,EOF
+ ,UTC,MONSP
+ ,XTA,
+ ,ATI,15
+ 12,VTM,BUFFER
+ ,ITA,12
+ ,CALL,READ*
+ ,ITA,15
+ ,UTC,MONSP
+ ,ATX,
+C     Column 80 is byte 1 of BUFFER+13 (shift 32). Search backwards for
+C     the last non-space, stopping at column 1 before leaving the buffer.
+ 14,VTM,BUFFER+13
+ 12,VTM,32
+ 11,VTM,80
+ TRIM:14,XTA,
+ 12,ASN,64
+ ,UTC,BYTE
+ ,AAX,
+ ,UTC,SPACE
+ ,AEX,
+ ,U1A,TRIMEND
+ 11,UTM,-1
+ 11,VZM,TRIMEND
+ 12,UTM,8
+ ,ITA,12
+ ,UTC,C48
+ ,AEX,
+ ,U1A,TRIM
+ 14,UTM,-1
+ 12,VTM,0
+ ,UJ,TRIM
+ TRIMEND:,ITA,11
+ ,UTC,LEFT
+ ,ATX,
+ 14,VTM,BUFFER
+ ,ITA,14
+ ,UTC,PTR
+ ,ATX,
+ ,UTC,C40
+ ,XTA,
+
+ ,UTC,SHIFT
+ ,ATX,
+ HAVE:,BSS,
+ ,UTC,LEFT
+ ,XTA,
+ ,UZA,LINEEND
+ ,ATI,11
+ 11,UTM,-1
+ ,ITA,11
+ ,UTC,LEFT
+ ,ATX,
+ ,UTC,PTR
+ ,XTA,
+ ,ATI,14
+ ,UTC,SHIFT
+ ,XTA,
+ ,ATI,12
+ 14,XTA,
+ 12,ASN,64
+ ,UTC,BYTE
+ ,AAX,
+
+ ,UTC,CHAR
+ ,ATX,
+ ,UTC,NL
+ ,AEX,
+
+ ,UZA,NEWLINE
+ 12,UTM,-8
+ 12,VZM,ZEROSH
+ ,ITA,12
+ ,UTC,MASK
+ ,AAX,
+
+ ,UTC,MINUS8
+ ,AEX,
+
+ ,UZA,NEXTWORD
+ ZEROSH:,ITA,12
+ ,UTC,SHIFT
+ ,ATX,
+ ,UJ,RETURN
+ NEXTWORD:14,UTM,1
+ ,ITA,14
+ ,UTC,PTR
+ ,ATX,
+ ,UTC,C40
+ ,XTA,
+
+ ,UTC,SHIFT
+ ,ATX,
+ ,UJ,RETURN
+ LINEEND:,UTC,NL
+ ,XTA,
+ ,UTC,CHAR
+ ,ATX,
+ NEWLINE:,XTA,
+ ,UTC,PTR
+ ,ATX,
+ ,UJ,RETURN
+ EOF:,UTC,ENDCHAR
+ ,XTA,
+
+ ,UTC,CHAR
+ ,ATX,
+ RETURN:,BSS,
+@RESTORE_REGISTERS@
+ ,NTR,3
+ ,UTC,CHAR
+ ,XTA,
+ ,UJ,7473B
+ PLXEXIT:,ENTRY,
+ PLEXIT:,BSS,
+ ,UTC,CSTACK
+ ,XTA,
+ ,ATI,15
+ ,CALL,STOP*
+ ENDFILE:,ISO,6H*END F
+ NEWNAME:,ISO,6H*NAME
+ ENDCHAR:,LOG,136
+ CSTACK:,LOG,73000
+ TAG:,OCT,6600000000000000
+ MASK:,LOG,77777
+ BYTE:,LOG,377
+ MINUS8:,LOG,77770
+ NL:,LOG,12
+ C40:,LOG,50
+ C48:,LOG,60
+ SPACE:,LOG,40
+ MONSP:,BSS,1
+ CARDVAL:,BSS,1
+ PTR:,BSS,1
+ SHIFT:,BSS,1
+ CHAR:,BSS,1
+ LEFT:,BSS,1
+ REGS:,BSS,15
+ BUFFER:,BSS,25
+ ,END,

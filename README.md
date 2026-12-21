@@ -43,6 +43,38 @@ Generated files are written under `build/`:
 Individual targets are available as `make image`, `make trace`,
 `make listing`, `make calls`, and `make dictionary`.
 
+The recovered [BEMSH sources](bemsh/README.md) are split into 41 modules and
+assemble under historical Monitor Dubna, producing a native `*PERSO` library
+and a byte-identical reconstruction of the full 92,160-byte image:
+
+```sh
+make bemsh
+make bemsh-test
+python3 tools/bemsh-poplan.py run quine.pop2
+```
+
+Both BEMSH libraries include a zero-length Madlen
+[PROGRAM](src/bemsh-program.madlen) importing `PSTART`; `*EXECUTE` loads
+them directly without a `*MAIN` card.
+
+This requires the installed Monitor volume `2048` as well as `2148`.
+The [verification report](docs/reports/bemsh-rebuild.md) records the assembly,
+load audit and historical execution comparisons. `make bemsh-code-audit` checks
+that established executable words are written as instructions in both source
+variants; see the [code recovery report](docs/reports/bemsh-code-recovery.md).
+
+For card input, TELE and a normal return to Monitor, the
+[Dubna BEMSH source variant](bemsh/dubna/README.md) includes its own startup,
+exit and card supplier. It assembles directly into a ready-to-run library:
+
+```sh
+make bemsh-dubna-test
+tools/run-poplan-dubna.sh --library build/bemsh-dubna/poplan.perso.bin \
+  tests/inputs/primitives.pop2
+```
+
+No image or object patches are applied. Add `--tele` for terminal interaction.
+
 Build the separate size-optimized BESM image with `make size-optimized` and
 validate it with `make size-optimized-test`. It reclaims 33 words for patches
 while preserving the fixed image format and entry addresses. See the
@@ -59,6 +91,40 @@ A smaller dynamic-extent experiment builds with `make stack-closure-image`;
 `make stack-closure-test` checks it under DISPAK and raw C++. It uses 289 added
 words, retains the original binding frames and moves one stack-partition
 boundary. See the [measured patch and restrictions](docs/reports/minimal-closure-patch.md).
+
+Run POPLAN through historical Monitor Dubna using the reconstructed
+`PROGRAM`/`*PERSO` library (requires the verified MONITOR-80 3.7 volume `2048`):
+
+```sh
+make dubna-library
+tools/run-poplan-dubna.sh tests/inputs/primitives.pop2
+tools/run-poplan-dubna.sh --tele tests/inputs/primitives.pop2
+make dubna-test dubna-tele-test
+```
+
+Batch mode reads the source as cards and prints on the АЦПУ. With `--tele`,
+compilation starts at the terminal; enter `[CI].POPMESS.COMPILE;` to compile
+the cards, then `^` to leave. The card adapter removes trailing spaces and
+returns one newline for each card, including blank cards.
+`--listing FILE` saves the printer output;
+TELE sessions save it separately by default. Session decks and logs are kept
+in `artifacts/`. See [the monitor adapter report](docs/reports/dubna-launch.md)
+for the reconstructed ABI, edition differences and card-input rules.
+
+The separate experimental Dubna library includes the closure correction and
+enlarged stack for Man-or-Boy (`K=10` returns `-67`):
+
+```sh
+make dubna-stack-closures-test
+tools/run-poplan-dubna.sh \
+  --library build/dubna-stack-closures/poplan.perso.bin \
+  tests/inputs/man-or-boy.pop2
+```
+
+It supports closures used while their defining activation is alive, with one
+active binding family. GC, active SETPOP and closure-attribute access retain
+the experiment's explicit unsupported stop. See the
+[Dubna experiment details](docs/reports/dubna-launch.md#experimental-closures-under-monitor-dubna).
 
 Run the historical `zone*.pop2` sources and combine their coverage with the
 quine map:

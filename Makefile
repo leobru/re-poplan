@@ -1,4 +1,5 @@
 SHELL := /bin/sh
+.DEFAULT_GOAL := all
 
 BUILD_DIR := build
 IMAGE := $(BUILD_DIR)/poplan.bin
@@ -19,6 +20,32 @@ ZONE_COVERAGES := $(patsubst %.pop2,$(BUILD_DIR)/%.cov,$(ZONE_INPUTS))
 COVERAGE_CORPUS := docs/reports/coverage-corpus.md
 
 .PHONY: all image trace listing calls dictionary coverage-corpus cpp cpp-test cpp-run cpp-trivial cpp-quine cpp-zone1224 test clean
+
+.PHONY: bemsh bemsh-recover bemsh-test
+bemsh: $(BUILD_DIR)/bemsh/verification.json $(BUILD_DIR)/bemsh/poplan.bin $(BUILD_DIR)/bemsh/poplan.perso.bin
+
+$(BUILD_DIR)/bemsh/verification.json $(BUILD_DIR)/bemsh/poplan.bin $(BUILD_DIR)/bemsh/poplan.perso.bin &: $(IMAGE) bemsh/modules.json $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
+	python3 tools/bemsh-poplan.py build --image $(IMAGE) --directory $(BUILD_DIR)/bemsh
+
+bemsh-recover: $(IMAGE) $(LISTING)
+	python3 tools/bemsh-poplan.py recover --image $(IMAGE) --listing $(LISTING)
+
+bemsh-test: bemsh
+	python3 tools/bemsh-poplan.py test --directory $(BUILD_DIR)/bemsh
+
+.PHONY: bemsh-code-audit
+bemsh-code-audit: $(IMAGE) $(LISTING)
+	python3 tools/audit-bemsh-code.py --check --report docs/reports/bemsh-code-audit.md
+
+.PHONY: bemsh-dubna bemsh-dubna-test
+bemsh-dubna: $(BUILD_DIR)/bemsh-dubna/poplan.perso.bin $(BUILD_DIR)/bemsh-dubna/poplan.perso.json
+
+$(BUILD_DIR)/bemsh-dubna/poplan.perso.bin $(BUILD_DIR)/bemsh-dubna/poplan.perso.json &: $(IMAGE) bemsh/dubna/modules.json $(wildcard bemsh/dubna/*.be) $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
+	python3 tools/bemsh-poplan.py build-dubna --directory $(BUILD_DIR)/bemsh-dubna
+
+bemsh-dubna-test: bemsh-dubna
+	python3 tests/dubna.py --mode batch --output artifacts/bemsh-dubna-tests --library $(BUILD_DIR)/bemsh-dubna/poplan.perso.bin
+	python3 tests/dubna.py --mode tele --output artifacts/bemsh-dubna-tests --library $(BUILD_DIR)/bemsh-dubna/poplan.perso.bin
 
 all: listing calls dictionary
 
@@ -140,6 +167,27 @@ $(BUILD_DIR)/poplan-stack-closures.bin $(BUILD_DIR)/poplan-stack-closures.map.js
 
 stack-closure-test: cpp stack-closure-image
 	python3 tests/stack-closure-image.py --executable $(CPP_BUILD_DIR)/poplan --probe $(CPP_BUILD_DIR)/poplan_core_tests --historical
+
+.PHONY: dubna-library dubna-test dubna-tele-test
+dubna-library: $(BUILD_DIR)/dubna/poplan.perso.bin $(BUILD_DIR)/dubna/poplan.perso.json
+
+$(BUILD_DIR)/dubna/poplan.perso.bin $(BUILD_DIR)/dubna/poplan.perso.json &: $(IMAGE) tools/poplan-dubna.py src/dubna-runtime.madlen tools/run-dispak.sh
+	python3 tools/poplan-dubna.py build --image $(IMAGE) --directory $(BUILD_DIR)/dubna
+
+dubna-test: dubna-library
+	python3 tests/dubna.py --mode batch --library $(BUILD_DIR)/dubna/poplan.perso.bin
+
+dubna-tele-test: dubna-library
+	python3 tests/dubna.py --mode tele --library $(BUILD_DIR)/dubna/poplan.perso.bin
+
+.PHONY: dubna-stack-closures-library dubna-stack-closures-test
+dubna-stack-closures-library: $(BUILD_DIR)/dubna-stack-closures/poplan.perso.bin $(BUILD_DIR)/dubna-stack-closures/poplan.perso.json
+
+$(BUILD_DIR)/dubna-stack-closures/poplan.perso.bin $(BUILD_DIR)/dubna-stack-closures/poplan.perso.json &: $(BUILD_DIR)/poplan-stack-closures.bin tools/poplan-dubna.py src/dubna-runtime.madlen tools/run-dispak.sh
+	python3 tools/poplan-dubna.py build --stack-closures --image $(BUILD_DIR)/poplan-stack-closures.bin --directory $(BUILD_DIR)/dubna-stack-closures
+
+dubna-stack-closures-test: dubna-library dubna-stack-closures-library
+	python3 tests/dubna.py --mode closures --library $(BUILD_DIR)/dubna-stack-closures/poplan.perso.bin --reference-library $(BUILD_DIR)/dubna/poplan.perso.bin
 
 # Independent modern interpreter; this target does not depend on image extraction.
 .PHONY: standalone standalone-test standalone-sanitize

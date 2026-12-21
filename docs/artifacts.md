@@ -26,6 +26,36 @@ make image
 
 Expected size: 92,160 bytes.
 
+## BEMSH Modules And Monitor Library
+
+The editable recovered sources are tracked under [bemsh/](../bemsh/README.md).
+`make bemsh` assembles all 41 through historical Monitor `*BEMSH` and creates
+`build/bemsh/poplan.perso.bin`, the byte-identical reconstructed `poplan.bin`,
+per-module decks/listings, and `verification.json`. All build artifacts can be
+recreated by that Make target. Both BEMSH targets also assemble the shared
+[src/bemsh-program.madlen](../src/bemsh-program.madlen) as a zero-length
+`PROGRAM` importing `PSTART`. The saved `assemble-PROGRAM.*` files and
+verification records confirm the default entry without a `*MAIN` card.
+`make bemsh-recover` explicitly overwrites the
+tracked sources from the image and annotated listing; it is not part of an
+ordinary build.
+
+`make bemsh-test` saves historical comparisons and a load audit under
+`artifacts/bemsh-tests/`. Ad-hoc terminal runs use `artifacts/bemsh/run-*/`.
+The durable [rebuild report](reports/bemsh-rebuild.md) stays outside `build/`.
+
+`make bemsh-code-audit` regenerates independent entry listings and `audit.json`
+under `build/bemsh-code-audit/`, and the durable status matrix
+[reports/bemsh-code-audit.md](reports/bemsh-code-audit.md). The
+[recovery report](reports/bemsh-code-recovery.md) records the code/data corrections
+and their evidence. The audit checks actual `КОНД` lines in both source variants.
+
+`make bemsh-dubna` assembles the [Monitor source variant](../bemsh/dubna/README.md)
+into `build/bemsh-dubna/poplan.perso.bin` with its launcher manifest
+`poplan.perso.json`. Startup, exit and card input are assembled from source;
+there is no image/object patch stage. `make bemsh-dubna-test` saves batch and
+TELE results in `artifacts/bemsh-dubna-tests/`.
+
 ## Interactive Trace
 
 Source:

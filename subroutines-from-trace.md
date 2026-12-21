@@ -571,3 +571,14 @@ Partial binding installation at `03217..03231` preserves pre-failure mutations.
 Eight failure-state checkpoints and three exact recovery cases are documented
 in [exhaustion evidence](docs/native-exhaustion.md). No hybrid dispatch change.
 Exact address-bearing diagnostics and full session accounting remain open.
+
+## Recovered BEMSH code/data audit (2026-12-20)
+
+[Independent static-entry analysis](docs/reports/bemsh-code-recovery.md) recovered
+3,196 executable words previously emitted as `КОНД` in the BEMSH sources.
+Evidence includes ordinary function descriptors, complete self-based frame
+prologues, semantic entry boundaries and image-matching raw execution.
+The [entry matrix](docs/reports/bemsh-code-audit.md) records 187 independently
+analyzed roots. These static discoveries do not imply new observed call counts
+or additional C++ semantic dispatch coverage. Both BEMSH variants now spell
+the established code as instructions; their machine words remain unchanged.

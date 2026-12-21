@@ -1,5 +1,54 @@
 # Faithful C++ POPLAN Port
 
+## Recovered BEMSH modules (2026-12-20)
+
+[The recovered source tree](../bemsh/README.md) now contains 41 BEMSH modules.
+`make bemsh` assembles them with historical Monitor Dubna `*BEMSH`, writes
+the native `*PERSO` library and verifies a byte-identical 15,360-word image.
+`make bemsh-test` compares 16 executions against original bootstrap POPLAN;
+its load audit verifies all 13,364 resident words at their original addresses.
+The [report](reports/bemsh-rebuild.md) separates the live Monitor's fault-context
+line from the identical POP diagnostics in the two exhaustion cases.
+This independent historical source build leaves all C++ implementations,
+reference images and earlier measurements unchanged.
+
+The [Monitor BEMSH variant](../bemsh/dubna/README.md), built with
+`make bemsh-dubna`, now supplies its startup, exit and card supplier directly
+in `.be` files. Its native `*PERSO` requires no image/object patches and passes
+the existing batch and TELE checks. Both BEMSH libraries include a zero-length
+Madlen `PROGRAM` importing `PSTART`, so plain `*EXECUTE` selects the entry
+without a `*MAIN` card. `PROGRAM` and `PSTART` both load at `01000`; the
+separate Madlen bridge libraries keep their existing entry.
+All inter-module code/data symbols now use native `ВНЕШН`/`ВХОДН` bindings.
+The source groups were split to respect BEMSH's 19 explicit-entry limit.
+`PSTART` queues the complete module order before symbol imports, preserving
+the layout required by packed data. Compiled exports and all loaded words
+are checked against the source manifest and reference image respectively.
+
+The [static code audit](reports/bemsh-code-recovery.md) recovered 3,196 words
+previously represented as `КОНД`, including function/updater bodies and resident
+helpers with self-based procedure frames. `make bemsh-code-audit` checks both
+source variants using independent entry disassembly. This corrects recovered
+source classification; C++ semantic dispatch coverage and its earlier measured
+counts are unchanged.
+
+## Historical Monitor Dubna launcher (2026-12-19)
+
+`make dubna-library` assembles actual `PROGRAM` and `POPLAN` object modules
+into a private PERSO using the installed historical Madlen/Monitor toolchain.
+`tools/run-poplan-dubna.sh` loads them through `*EXECUTE`; the new BESM bridge
+uses the real Monitor `READ*` and detects TELE through the passport-dependent
+console status. [The report](reports/dubna-launch.md) records the load audit,
+card/terminal tests, edition differences and remaining historical uncertainty.
+The card supplier trims trailing spaces before returning each line; the
+complete zone1224 examples now run from cards as well as from the terminal.
+The opt-in `dubna-stack-closures-library` also loads the established 289-word
+closure experiment with the `44000` stack base. Man-or-Boy K=0..10 passes through
+real Monitor batch execution; K=10 returns -67 and nested CI compilation returns
+to TELE. Its original development restrictions remain in force.
+This is a separate historical execution path. Existing C++ implementations,
+reference images and earlier instruction/operation measurements are unchanged.
+
 ## Smaller BESM closure image (2026-12-15)
 
 The [289-word dynamic-extent patch](reports/minimal-closure-patch.md) retains the
