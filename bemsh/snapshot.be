@@ -1,6 +1,8 @@
 * POPLAN 33064..35777: Trailing saved image (archive only)
 * Labels mark the original words; module placement is fixed.
 PTAIL СТАРТ '33064'
+ М
+ Б
 A33064 КОНД В'0000000000000000'
  КОНД В'0000000000000000'
  КОНД В'0000000000000000'

@@ -41,7 +41,7 @@ def source_constants(directory):
                 continue
             fields = line.split()
             op = fields[0] if line[0].isspace() else fields[1]
-            if op in {'СТАРТ', 'ЭКВ', 'ВНЕШН', 'ВНЕШД', 'ВХОДН', 'ФИНИШ'}:
+            if op in {'СТАРТ', 'ЭКВ', 'ВНЕШН', 'ВНЕШД', 'ВХОДН', 'ФИНИШ', 'М', 'Б', 'ВНЕШ', 'ЭКВИВ', 'УПОТР', 'ОТМЕН'}:
                 continue
             if not line[0].isspace():
                 address, half = address+half, 0

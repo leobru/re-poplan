@@ -1,0 +1,867 @@
+file	line	pc	half	op	source	module	register	offset	kind	observed_bases	trace_cases	candidate_base	candidate_target	target_module	expression	new_exports	resolution
+bemsh/entry.be	119	01041	R	СЧМ	СЧМ '717'(М7)	PSTART	7	717	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/entry.be	120	01042	L	СЧМ	СЧМ '643'(М7)	PSTART	7	643	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/entry.be	122	01043	L	ЗП	ЗП '643'(М7)	PSTART	7	643	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/entry.be	128	01046	L	ЗП	ЗП '717'(М7)	PSTART	7	717	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/entry.be	139	01053	R	МОД	МОД '643'(М7)	PSTART	7	643	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/entry.be	142	01055	L	ЗП	ЗП '717'(М7)	PSTART	7	717	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/entry.be	144	01056	L	ЗПМ	ЗПМ '643'(М7)	PSTART	7	643	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/entry.be	181	01107	L	УИА	A01107 УИА '100'(М12)	PSTART	12	100	immediate	00001:109,00004:353,00005:1020,00006:68,00007:469,00010:51,00011:17,00012:64,00013:70	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/entry.be	182	01107	R	УИА	УИА '150'(М13)	PSTART	13	150	immediate	00000:36,00010:11,00020:27,00025:11,00030:48,00033:21,00040:93,00041:98,00047:215,00050:33,00055:498,00063:233,00071:359,00077:518,03310:19,05504:1	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/calls.be	118	03021	R	МОД	МОД '164'(М1)	PCALL	1	164	memory								unobserved
+bemsh/calls.be	119	03022	L	ЗП	ЗП '164'(М1)	PCALL	1	164	memory								preceded-by-modifier
+bemsh/calls.be	202	03071	L	СЧ	СЧ '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	210	03075	L	СЧ	A03075 СЧ '317'(М2)	PCALL	2	317	memory			01200	01517	PDICT	A01517-A01200(М2)		candidate-unobserved
+bemsh/calls.be	211	03075	R	ЗП	ЗП '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	227	03105	L	СЧ	СЧ '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	241	03113	R	СЛИА	СЛИА '100'(М16)	PCALL	16	100	immediate								immediate
+bemsh/calls.be	258	03123	L	СЧ	СЧ '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	269	03130	L	СЧ	СЧ '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	272	03131	R	ЗП	ЗП '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	279	03135	L	СЧ	СЧ '703'(М2)	PCALL	2	703	memory			01200	02103	DICT02	A02103-A01200(М2)		candidate-unobserved
+bemsh/calls.be	281	03136	L	СЧ	СЧ '317'(М2)	PCALL	2	317	memory			01200	01517	PDICT	A01517-A01200(М2)		candidate-unobserved
+bemsh/calls.be	282	03136	R	ЗП	ЗП '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls.be	286	03140	L	СЧ	СЧ '367'(М2)	PCALL	2	367	memory			01200	01567	PDICT	A01567-A01200(М2)		candidate-unobserved
+bemsh/calls-02.be	247	03452	L	ДК	A03452 ДК '16','0'(М1)	CALL02			pattern-only								pattern-only
+bemsh/compiler1.be	143	03542	L	СЧ	A03542 СЧ '627'(М2)	PCMP1	2	627	memory	03536:3	artifacts/bemsh-operand-analysis/standard/historical.trace	03536	04365	PCMP2	A04365-A03536(М2)	A04365	candidate-agrees
+bemsh/compiler1.be	156	03551	L	НТЖ	НТЖ '630'(М2)	PCMP1	2	630	memory	03536:149	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04366	PCMP2	A04366-A03536(М2)	A04366	candidate-agrees
+bemsh/compiler1.be	159	03552	R	НТЖ	НТЖ '631'(М2)	PCMP1	2	631	memory	03536:18	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04367	PCMP2	A04367-A03536(М2)	A04367	candidate-agrees
+bemsh/compiler1.be	165	03555	R	НТЖ	НТЖ '632'(М2)	PCMP1	2	632	memory	03536:15	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04370	PCMP2	A04370-A03536(М2)	A04370	candidate-agrees
+bemsh/compiler1.be	169	03557	R	СЧ	СЧ '627'(М2)	PCMP1	2	627	memory			03536	04365	PCMP2	A04365-A03536(М2)	A04365	candidate-unobserved
+bemsh/compiler1.be	179	03564	L	СЧ	A03564 СЧ '632'(М2)	PCMP1	2	632	memory	03536:437	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04370	PCMP2	A04370-A03536(М2)	A04370	candidate-agrees
+bemsh/compiler1.be	184	03566	R	СЧМ	СЧМ '633'(М2)	PCMP1	2	633	memory	03536:220	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04371	PCMP2	A04371-A03536(М2)	A04371	candidate-agrees
+bemsh/compiler1.be	188	03570	L	СЧ	A03570 СЧ '634'(М2)	PCMP1	2	634	memory	03536:223	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04372	PCMP2	A04372-A03536(М2)	A04372	candidate-agrees
+bemsh/compiler1.be	198	03575	L	СЧ	СЧ '635'(М2)	PCMP1	2	635	memory	03536:7	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04373	PCMP2	A04373-A03536(М2)	A04373	candidate-agrees
+bemsh/compiler1.be	199	03575	R	СЧМ	СЧМ '636'(М2)	PCMP1	2	636	memory	03536:7	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04374	PCMP2	A04374-A03536(М2)	A04374	candidate-agrees
+bemsh/compiler1.be	203	03577	L	СЧ	A03577 СЧ '637'(М2)	PCMP1	2	637	memory	03536:597	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04375	PCMP2	A04375-A03536(М2)	A04375	candidate-agrees
+bemsh/compiler1.be	207	03600	R	СЧ	СЧ '627'(М2)	PCMP1	2	627	memory	03536:11	build/trace.quine,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04365	PCMP2	A04365-A03536(М2)	A04365	candidate-agrees
+bemsh/compiler1.be	214	03603	R	СЧ	СЧ '632'(М2)	PCMP1	2	632	memory			03536	04370	PCMP2	A04370-A03536(М2)	A04370	candidate-unobserved
+bemsh/compiler1.be	221	03606	R	СЧМ	СЧМ '636'(М2)	PCMP1	2	636	memory	03536:11	build/trace.quine,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04374	PCMP2	A04374-A03536(М2)	A04374	candidate-agrees
+bemsh/compiler1.be	241	03617	R	НТЖ	НТЖ '630'(М2)	PCMP1	2	630	memory	03536:813	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04366	PCMP2	A04366-A03536(М2)	A04366	candidate-agrees
+bemsh/compiler1.be	244	03620	R	СЧ	СЧ '627'(М2)	PCMP1	2	627	memory	03536:85	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04365	PCMP2	A04365-A03536(М2)	A04365	candidate-agrees
+bemsh/compiler1.be	259	03627	L	СЧ	A03627 СЧ '640'(М2)	PCMP1	2	640	memory	03536:728	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04376	PCMP2	A04376-A03536(М2)	A04376	candidate-agrees
+bemsh/compiler1.be	263	03631	L	СЧ	СЧ '630'(М2)	PCMP1	2	630	memory	03536:728	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04366	PCMP2	A04366-A03536(М2)	A04366	candidate-agrees
+bemsh/compiler1.be	352	03677	L	СЧ	A03677 СЧ '103'(М2)	PCMP1	2	103	memory								unobserved
+bemsh/compiler1.be	353	03677	R	НТЖ	НТЖ '122'(М2)	PCMP1	2	122	memory								unobserved
+bemsh/compiler1.be	403	03726	L	ЗП	ЗП '104'(М2)	PCMP1	2	104	memory	03536:901	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	406	03727	R	И	И '641'(М2)	PCMP1	2	641	memory	03536:901	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	407	03730	L	НТЖ	НТЖ '642'(М2)	PCMP1	2	642	memory	03536:901	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	408	03730	R	СЛЦ	СЛЦ '105'(М2)	PCMP1	2	105	memory	03536:901	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	409	03731	L	СЛЦ	СЛЦ '627'(М2)	PCMP1	2	627	memory	03536:901	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	411	03732	L	СЧ	СЧ '104'(М2)	PCMP1	2	104	memory	03536:88	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	412	03732	R	СЧМ	СЧМ '636'(М2)	PCMP1	2	636	memory	03536:88	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	418	03735	L	СЧ	СЧ '104'(М2)	PCMP1	2	104	memory	03536:813	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	434	03743	R	НТЖ	НТЖ '630'(М2)	PCMP1	2	630	memory	03536:174	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04366	PCMP2	A04366-A03536(М2)	A04366	candidate-agrees
+bemsh/compiler1.be	436	03744	R	СЧ	СЧ '643'(М2)	PCMP1	2	643	memory	03536:43	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04401	PCMP2	A04401-A03536(М2)	A04401	candidate-agrees
+bemsh/compiler1.be	451	03754	R	НТЖ	НТЖ '644'(М2)	PCMP1	2	644	memory	03536:31	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04402	PCMP2	A04402-A03536(М2)	A04402	candidate-agrees
+bemsh/compiler1.be	456	03757	R	НТЖ	НТЖ '645'(М2)	PCMP1	2	645	memory	03536:27	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04403	PCMP2	A04403-A03536(М2)	A04403	candidate-agrees
+bemsh/compiler1.be	490	03777	L	СЧ	СЧ '632'(М2)	PCMP1	2	632	memory	03536:5	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04370	PCMP2	A04370-A03536(М2)	A04370	candidate-agrees
+bemsh/compiler1.be	509	04010	L	ЗП	A04010 ЗП '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	510	04010	R	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	518	04014	R	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory			03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-unobserved
+bemsh/compiler1.be	526	04020	L	ЗП	A04020 ЗП '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	528	04021	L	СЛЦ	СЛЦ '646'(М2)	PCMP1	2	646	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04404	PCMP2	A04404-A03536(М2)	A04404	candidate-agrees
+bemsh/compiler1.be	529	04021	R	И	И '646'(М2)	PCMP1	2	646	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04404	PCMP2	A04404-A03536(М2)	A04404	candidate-agrees
+bemsh/compiler1.be	531	04022	R	СЧМ	СЧМ '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	534	04024	L	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	538	04026	L	ЗП	ЗП '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	540	04027	L	НТЖ	НТЖ '647'(М2)	PCMP1	2	647	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04405	PCMP2	A04405-A03536(М2)	A04405	candidate-agrees
+bemsh/compiler1.be	542	04030	L	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	551	04034	L	И	И '650'(М2)	PCMP1	2	650	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04406	PCMP2	A04406-A03536(М2)	A04406	candidate-agrees
+bemsh/compiler1.be	552	04034	R	НТЖ	НТЖ '633'(М2)	PCMP1	2	633	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04371	PCMP2	A04371-A03536(М2)	A04371	candidate-agrees
+bemsh/compiler1.be	555	04036	L	НТЖ	НТЖ '651'(М2)	PCMP1	2	651	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04407	PCMP2	A04407-A03536(М2)	A04407	candidate-agrees
+bemsh/compiler1.be	562	04041	R	НТЖ	НТЖ '632'(М2)	PCMP1	2	632	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04370	PCMP2	A04370-A03536(М2)	A04370	candidate-agrees
+bemsh/compiler1.be	569	04045	L	СЛЦ	СЛЦ '646'(М2)	PCMP1	2	646	memory	03536:222	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04404	PCMP2	A04404-A03536(М2)	A04404	candidate-agrees
+bemsh/compiler1.be	570	04045	R	И	И '646'(М2)	PCMP1	2	646	memory	03536:222	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04404	PCMP2	A04404-A03536(М2)	A04404	candidate-agrees
+bemsh/compiler1.be	597	04062	L	ЗП	ЗП '624'(М2)	PCMP1	2	624	memory	03536:222	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	600	04063	R	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory	03536:222	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	606	04066	R	СЧ	СЧ '624'(М2)	PCMP1	2	624	memory	03536:90	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04362	PCMP2	A04362-A03536(М2)	A04362	candidate-agrees
+bemsh/compiler1.be	640	04105	R	СЧ	СЧ '627'(М2)	PCMP1	2	627	memory	03536:439	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04365	PCMP2	A04365-A03536(М2)	A04365	candidate-agrees
+bemsh/compiler1.be	642	04106	R	СЧ	СЧ '647'(М2)	PCMP1	2	647	memory	03536:439	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04405	PCMP2	A04405-A03536(М2)	A04405	candidate-agrees
+bemsh/compiler1.be	651	04113	L	СЧМ	СЧМ '627'(М2)	PCMP1	2	627	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	655	04115	L	СЧ	СЧ '104'(М2)	PCMP1	2	104	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	656	04115	R	СЧМ	СЧМ '633'(М2)	PCMP1	2	633	memory	03536:217	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	669	04123	L	СЧ	СЧ '652'(М2)	PCMP1	2	652	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04410	PCMP2	A04410-A03536(М2)	A04410	candidate-agrees
+bemsh/compiler1.be	670	04123	R	СЧМ	СЧМ '636'(М2)	PCMP1	2	636	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04374	PCMP2	A04374-A03536(М2)	A04374	candidate-agrees
+bemsh/compiler1.be	677	04127	L	СЧ	СЧ '653'(М2)	PCMP1	2	653	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04411	PCMP2	A04411-A03536(М2)	A04411	candidate-agrees
+bemsh/compiler1.be	678	04127	R	СЧМ	СЧМ '636'(М2)	PCMP1	2	636	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04374	PCMP2	A04374-A03536(М2)	A04374	candidate-agrees
+bemsh/compiler1.be	703	04144	R	НТЖ	НТЖ '654'(М2)	PCMP1	2	654	memory	03536:20	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04412	PCMP2	A04412-A03536(М2)	A04412	candidate-agrees
+bemsh/compiler1.be	714	04152	L	НТЖ	НТЖ '654'(М2)	PCMP1	2	654	memory	03536:20	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04412	PCMP2	A04412-A03536(М2)	A04412	candidate-agrees
+bemsh/compiler1.be	745	04167	R	МОД	МОД '104'(М2)	PCMP1	2	104	memory	03536:106	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	750	04172	L	СЧМ	СЧМ '655'(М2)	PCMP1	2	655	memory	03536:106	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04413	PCMP2	A04413-A03536(М2)	A04413	candidate-agrees
+bemsh/compiler1.be	759	04175	R	НТЖ	НТЖ '634'(М2)	PCMP1	2	634	memory	03536:23	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04372	PCMP2	A04372-A03536(М2)	A04372	candidate-agrees
+bemsh/compiler1.be	775	04204	L	И	И '650'(М2)	PCMP1	2	650	memory	03536:23	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04406	PCMP2	A04406-A03536(М2)	A04406	candidate-agrees
+bemsh/compiler1.be	777	04205	L	НТЖ	НТЖ '636'(М2)	PCMP1	2	636	memory	03536:23	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04374	PCMP2	A04374-A03536(М2)	A04374	candidate-agrees
+bemsh/compiler1.be	780	04206	R	НТЖ	НТЖ '633'(М2)	PCMP1	2	633	memory	03536:23	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	04371	PCMP2	A04371-A03536(М2)	A04371	candidate-agrees
+bemsh/compiler1.be	785	04210	R	НТЖ	НТЖ '656'(М2)	PCMP1	2	656	memory			03536	04414	PCMP2	A04414-A03536(М2)	A04414	candidate-unobserved
+bemsh/compiler2.be	47	04216	R	СЧМ	СЧМ '103'(М2)	PCMP2	2	103	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	51	04220	L	СЧ	СЧ '107'(М2)	PCMP2	2	107	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03645	PCMP1	A03645-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	70	04231	L	СЧ	СЧ '103'(М2)	PCMP2	2	103	memory	03536:21	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	71	04231	R	НТЖ	НТЖ '112'(М2)	PCMP2	2	112	memory	03536:21	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03650	PCMP1	A03650-A03536(М2)	A03650	candidate-agrees
+bemsh/compiler2.be	85	04240	L	СЧ	A04240 СЧ '103'(М2)	PCMP2	2	103	memory	03536:20	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	86	04240	R	НТЖ	НТЖ '111'(М2)	PCMP2	2	111	memory	03536:20	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03647	PCMP1	A03647-A03536(М2)	A03647	candidate-agrees
+bemsh/compiler2.be	91	04243	L	СЧ	A04243 СЧ '103'(М2)	PCMP2	2	103	memory	03536:19	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	92	04243	R	НТЖ	НТЖ '113'(М2)	PCMP2	2	113	memory	03536:19	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03651	PCMP1	A03651-A03536(М2)	A03651	candidate-agrees
+bemsh/compiler2.be	98	04247	L	СЧ	СЧ '107'(М2)	PCMP2	2	107	memory	03536:1	artifacts/bemsh-operand-analysis/language/historical.trace	03536	03645	PCMP1	A03645-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	100	04250	L	МОД	МОД '561'(М2)	PCMP2	2	561	memory	03536:1	artifacts/bemsh-operand-analysis/language/historical.trace						one-observed-base
+bemsh/compiler2.be	114	04257	R	СЧ	СЧ '103'(М2)	PCMP2	2	103	memory	03536:19	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	116	04260	L	НТЖ	НТЖ '126'(М2)	PCMP2	2	126	memory	03536:19	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03664	PCMP1	A03664-A03536(М2)	A03664	candidate-agrees
+bemsh/compiler2.be	118	04261	L	СЧ	СЧ '103'(М2)	PCMP2	2	103	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	119	04261	R	НТЖ	НТЖ '125'(М2)	PCMP2	2	125	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03663	PCMP1	A03663-A03536(М2)	A03663	candidate-agrees
+bemsh/compiler2.be	126	04265	L	СЧ	СЧ '107'(М2)	PCMP2	2	107	memory	03536:10	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03645	PCMP1	A03645-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	127	04265	R	МОД	МОД '562'(М2)	PCMP2	2	562	memory	03536:10	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	136	04272	L	СЧ	A04272 СЧ '103'(М2)	PCMP2	2	103	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	137	04272	R	НТЖ	НТЖ '124'(М2)	PCMP2	2	124	memory	03536:16	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03662	PCMP1	A03662-A03536(М2)	A03662	candidate-agrees
+bemsh/compiler2.be	140	04274	L	СЧ	A04274 СЧ '107'(М2)	PCMP2	2	107	memory	03536:12	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03645	PCMP1	A03645-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	141	04274	R	МОД	МОД '563'(М2)	PCMP2	2	563	memory	03536:12	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	151	04300	R	СЧ	СЧ '107'(М2)	PCMP2	2	107	memory	03536:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03645	PCMP1	A03645-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	152	04301	L	МОД	МОД '562'(М2)	PCMP2	2	562	memory	03536:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	172	04312	L	СЧ	A04312 СЧ '103'(М2)	PCMP2	2	103	memory	03536:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М2)		candidate-agrees
+bemsh/compiler2.be	173	04312	R	НТЖ	НТЖ '131'(М2)	PCMP2	2	131	memory	03536:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03667	PCMP1	A03667-A03536(М2)	A03667	candidate-agrees
+bemsh/compiler2.be	188	04323	L	СЧ	СЧ '101'(М14)	PCMP2	14	101	memory	03536:1375	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03637	PCMP1	A03637-A03536(М14)		candidate-agrees
+bemsh/compiler2.be	194	04326	L	СЧ	СЧ '103'(М14)	PCMP2	14	103	memory	03536:1375	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03641	PCMP1	A03641-A03536(М14)		candidate-agrees
+bemsh/compiler2.be	200	04331	L	СЧ	СЧ '105'(М14)	PCMP2	14	105	memory	03536:6	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	03536	03643	PCMP1	A03643-A03536(М14)	A03643	candidate-agrees
+bemsh/compiler2.be	203	04332	R	СЧ	СЧ '105'(М14)	PCMP2	14	105	memory	03536:6	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	03536	03643	PCMP1	A03643-A03536(М14)	A03643	candidate-agrees
+bemsh/compiler2.be	210	04335	L	СЧ	A04335 СЧ '105'(М14)	PCMP2	14	105	memory	03536:1369	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03643	PCMP1	A03643-A03536(М14)	A03643	candidate-agrees
+bemsh/compiler2.be	214	04337	L	СЧ	СЧ '105'(М14)	PCMP2	14	105	memory	03536:821	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	03536	03643	PCMP1	A03643-A03536(М14)	A03643	candidate-agrees
+bemsh/compiler2.be	223	04343	L	МОД	A04343 МОД '103'(М14)	PCMP2	14	103	memory								unobserved
+bemsh/compiler2.be	619	04624	L	СЧ	A04624 СЧ '717'(М7)	PCMP2	7	717	memory	01200:73	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	621	04625	L	СЧМ	СЧМ '717'(М7)	PCMP2	7	717	memory	01200:73	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	623	04626	L	ЗПМ	ЗПМ '717'(М7)	PCMP2	7	717	memory	01200:73	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/codegen.be	404	05270	R	Э72	Э72 '146'(М1)	PCODE	1	146	service	05230:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/codegen.be	418	05277	L	ЗП	ЗП '317'(М14)	PCODE	14	317	memory	01200:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01517	PDICT	A01517-A01200(М14)		candidate-agrees
+bemsh/codegen.be	419	05277	R	ЗП	ЗП '367'(М14)	PCODE	14	367	memory	01200:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М14)		candidate-agrees
+bemsh/codegen.be	422	05300	R	ЗП	ЗП '313'(М14)	PCODE	14	313	memory	01200:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01513	PDICT	A01513-A01200(М14)		candidate-agrees
+bemsh/codegen.be	423	05301	L	ЗП	ЗП '363'(М14)	PCODE	14	363	memory	01200:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01563	PDICT	A01563-A01200(М14)		candidate-agrees
+bemsh/codegen.be	473	05332	L	МОД	МОД '147'(М1)	PCODE	1	147	memory								unobserved
+bemsh/codegen.be	477	05334	L	МОД	МОД '147'(М1)	PCODE	1	147	memory								unobserved
+bemsh/codegen.be	560	05411	R	СЧМ	СЧМ '647'(М7)	PCODE	7	647	memory	01200:319	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02047	DICT02	A02047-A01200(М7)		candidate-agrees
+bemsh/codegen.be	573	05417	R	НТЖ	НТЖ '647'(М7)	PCODE	7	647	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02047	DICT02	A02047-A01200(М7)		candidate-agrees
+bemsh/codegen.be	1075	06020	R	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1076	06021	L	УМН	УМН '402'(М4)	PCODE	4	402	memory								unobserved
+bemsh/codegen.be	1079	06022	R	УМН	УМН '403'(М4)	PCODE	4	403	memory								unobserved
+bemsh/codegen.be	1081	06023	R	ВЧОБ	ВЧОБ '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1083	06024	R	СЧ	СЧ '404'(М4)	PCODE	4	404	memory								unobserved
+bemsh/codegen.be	1085	06025	R	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1091	06030	L	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1092	06030	R	УМН	УМН '402'(М4)	PCODE	4	402	memory								unobserved
+bemsh/codegen.be	1095	06032	L	УМН	УМН '403'(М4)	PCODE	4	403	memory								unobserved
+bemsh/codegen.be	1097	06033	L	ВЧОБ	ВЧОБ '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1099	06034	L	СЧ	СЧ '404'(М4)	PCODE	4	404	memory								unobserved
+bemsh/codegen.be	1101	06035	L	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1105	06037	L	СЧ	СЧ '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1115	06043	L	СЧ	A06043 СЧ '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1117	06044	L	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1120	06045	R	СЧ	СЧ '404'(М4)	PCODE	4	404	memory								unobserved
+bemsh/codegen.be	1121	06046	L	ЗП	ЗП '356'(М4)	PCODE	4	356	memory								unobserved
+bemsh/codegen.be	1208	06137	R	И	И '423'(М10)	PCODE	10	423	memory	06143:307	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	06143	06566	PREAD	A06566-A06143(М10)	A06566	candidate-agrees
+bemsh/reader.be	83	06374	L	МОД	МОД '244'(М5)	PREAD	5	244	memory	06143:13	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/reader.be	100	06403	L	МОД	A06403 МОД '244'(М5)	PREAD	5	244	memory	06143:13	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/reader.be	133	06421	L	УИА	A06421 УИА '500'(М16)	PREAD	16	500	immediate								immediate
+bemsh/reader.be	283	06530	L	МОД	A06530 МОД '717'(М7)	PREAD	7	717	memory	01200:2577	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/reader.be	285	06531	L	НТЖ	НТЖ '203'(М7)	PREAD	7	203	memory	01200:2577	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01403	PDICT	A01403-A01200(М7)		candidate-agrees
+bemsh/reader.be	288	06532	R	СЧ	СЧ '717'(М7)	PREAD	7	717	memory	01200:2577	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/reader.be	292	06534	R	СЧ	СЧ '717'(М7)	PREAD	7	717	memory	01200:2568	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/reader.be	296	06536	R	МОД	МОД '717'(М7)	PREAD	7	717	memory	01200:2568	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/reader.be	326	06555	L	СЧ	A06555 СЧ '643'(М7)	PREAD	7	643	memory	01200:8	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/reader.be	329	06556	R	СЧ	СЧ '643'(М7)	PREAD	7	643	memory	01200:5	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/reader.be	334	06560	L	ЗПМ	ЗПМ '717'(М7)	PREAD	7	717	memory	01200:5	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02117	DICT02	A02117-A01200(М7)		candidate-agrees
+bemsh/reader.be	336	06561	L	ЗП	ЗП '643'(М7)	PREAD	7	643	memory	01200:5	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02043	DICT02	A02043-A01200(М7)	A02043	candidate-agrees
+bemsh/reader.be	341	06563	L	СЧ	СЧ '437'(М7)	PREAD	7	437	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М7)		candidate-agrees
+bemsh/reader.be	343	06564	L	СЧ	СЧ '203'(М7)	PREAD	7	203	memory	01200:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01403	PDICT	A01403-A01200(М7)		candidate-agrees
+bemsh/reader-02.be	252	07030	R	НТЖ	НТЖ '437'(М14)	READ02	14	437	memory	01200:2	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	260	07034	R	НТЖ	НТЖ '437'(М14)	READ02	14	437	memory	01200:8	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	505	07233	L	НТЖ	НТЖ '437'(М5)	READ02	5	437	memory			01200	01637	DICT02	A01637-A01200(М5)		candidate-unobserved
+bemsh/reader-02.be	592	07305	R	НТЖ	НТЖ '437'(М5)	READ02	5	437	memory	01200:2	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М5)		candidate-agrees
+bemsh/reader-02.be	646	07340	R	СЧ	СЧ '647'(М5)	READ02	5	647	memory			01200	02047	DICT02	A02047-A01200(М5)		candidate-unobserved
+bemsh/reader-02.be	734	07412	R	НТЖ	НТЖ '437'(М14)	READ02	14	437	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	738	07414	L	НТЖ	A07414 НТЖ '437'(М14)	READ02	14	437	memory	01200:2	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	747	07417	R	СЧ	СЧ '437'(М14)	READ02	14	437	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	756	07423	R	НТЖ	НТЖ '437'(М14)	READ02	14	437	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/reader-02.be	776	07440	L	СЧ	СЧ '467'(М2)	READ02	2	467	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01667	DICT02	A01667-A01200(М2)	A01667	candidate-agrees
+bemsh/runtime1.be	30	07516	L	НТЖ	НТЖ '315'(М13)	PRUN1	13	315	memory	07514:3	artifacts/bemsh-operand-analysis/standard/historical.trace	07514	10031	PRUN2	A10031-A07514(М13)	A10031	candidate-agrees
+bemsh/runtime1.be	35	07520	L	НТЖ	НТЖ '316'(М13)	PRUN1	13	316	memory	07514:2	artifacts/bemsh-operand-analysis/standard/historical.trace	07514	10032	PRUN2	A10032-A07514(М13)	A10032	candidate-agrees
+bemsh/runtime1.be	42	07523	R	И	И '317'(М13)	PRUN1	13	317	memory	07514:1	artifacts/bemsh-operand-analysis/standard/historical.trace	07514	10033	PRUN2	A10033-A07514(М13)	A10033	candidate-agrees
+bemsh/runtime1.be	43	07524	L	НТЖ	НТЖ '320'(М13)	PRUN1	13	320	memory	07514:1	artifacts/bemsh-operand-analysis/standard/historical.trace	07514	10034	PRUN2	A10034-A07514(М13)	A10034	candidate-agrees
+bemsh/runtime1.be	53	07531	L	СЛЦ	СЛЦ '321'(М13)	PRUN1	13	321	memory	07514:1	artifacts/bemsh-operand-analysis/standard/historical.trace	07514	10035	PRUN2	A10035-A07514(М13)	A10035	candidate-agrees
+bemsh/runtime1.be	115	07601	R	СЧ	СЧ '315'(М13)	PRUN1	13	315	memory	07514:3	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10031	PRUN2	A10031-A07514(М13)	A10031	candidate-agrees
+bemsh/runtime1.be	119	07603	R	СЧ	СЧ '322'(М13)	PRUN1	13	322	memory	07514:6	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10036	PRUN2	A10036-A07514(М13)	A10036	candidate-agrees
+bemsh/runtime1.be	125	07606	L	И	И '317'(М13)	PRUN1	13	317	memory	07514:9	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10033	PRUN2	A10033-A07514(М13)	A10033	candidate-agrees
+bemsh/runtime1.be	126	07606	R	НТЖ	НТЖ '320'(М13)	PRUN1	13	320	memory	07514:9	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10034	PRUN2	A10034-A07514(М13)	A10034	candidate-agrees
+bemsh/runtime1.be	164	07627	L	И	И '317'(М16)	PRUN1	16	317	memory			07514	10033	PRUN2	A10033-A07514(М16)	A10033	candidate-unobserved
+bemsh/runtime1.be	165	07627	R	НТЖ	НТЖ '320'(М16)	PRUN1	16	320	memory			07514	10034	PRUN2	A10034-A07514(М16)	A10034	candidate-unobserved
+bemsh/runtime1.be	174	07633	R	МОДА	МОДА '132'(М16)	PRUN1	16	132	modifier								modifier
+bemsh/runtime1.be	176	07634	R	НТЖ	НТЖ '323'(М16)	PRUN1	16	323	memory			07514	10037	PRUN2	A10037-A07514(М16)	A10037	candidate-unobserved
+bemsh/runtime1.be	194	07644	L	МОДА	A07644 МОДА '133'(М16)	PRUN1	16	133	modifier								modifier
+bemsh/runtime1.be	214	07656	R	И	И '324'(М5)	PRUN1	5	324	memory	07514:68	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10040	PRUN2	A10040-A07514(М5)		candidate-agrees
+bemsh/runtime1.be	218	07660	L	СЧ	СЧ '315'(М5)	PRUN1	5	315	memory			07514	10031	PRUN2	A10031-A07514(М5)	A10031	candidate-unobserved
+bemsh/runtime1.be	254	07700	R	СЛЦ	СЛЦ '325'(М5)	PRUN1	5	325	memory	07514:232	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10041	PRUN2	A10041-A07514(М5)	A10041	candidate-agrees
+bemsh/runtime1.be	263	07704	R	СЧ	СЧ '326'(М5)	PRUN1	5	326	memory	07514:17	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10042	PRUN2	A10042-A07514(М5)	A10042	candidate-agrees
+bemsh/runtime1.be	298	07723	L	СЧ	СЧ '322'(М5)	PRUN1	5	322	memory	07514:20	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10036	PRUN2	A10036-A07514(М5)	A10036	candidate-agrees
+bemsh/runtime1.be	304	07726	L	СЧ	A07726 СЧ '327'(М5)	PRUN1	5	327	memory	07514:17	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10043	PRUN2	A10043-A07514(М5)	A10043	candidate-agrees
+bemsh/runtime1.be	311	07731	L	И	И '317'(М5)	PRUN1	5	317	memory	07514:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10033	PRUN2	A10033-A07514(М5)	A10033	candidate-agrees
+bemsh/runtime1.be	312	07731	R	НТЖ	НТЖ '330'(М5)	PRUN1	5	330	memory	07514:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10044	PRUN2	A10044-A07514(М5)	A10044	candidate-agrees
+bemsh/runtime1.be	319	07734	R	И	И '331'(М5)	PRUN1	5	331	memory	07514:84	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10045	PRUN2	A10045-A07514(М5)	A10045	candidate-agrees
+bemsh/runtime1.be	322	07736	L	НТЖ	НТЖ '320'(М5)	PRUN1	5	320	memory	07514:60	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10034	PRUN2	A10034-A07514(М5)	A10034	candidate-agrees
+bemsh/runtime1.be	341	07746	R	И	И '317'(М5)	PRUN1	5	317	memory	07514:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10033	PRUN2	A10033-A07514(М5)	A10033	candidate-agrees
+bemsh/runtime1.be	342	07747	L	НТЖ	НТЖ '332'(М5)	PRUN1	5	332	memory	07514:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10046	PRUN2	A10046-A07514(М5)	A10046	candidate-agrees
+bemsh/runtime1.be	361	07761	R	И	И '317'(М5)	PRUN1	5	317	memory	07514:3	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace	07514	10033	PRUN2	A10033-A07514(М5)	A10033	candidate-agrees
+bemsh/runtime1.be	362	07762	L	НТЖ	НТЖ '333'(М5)	PRUN1	5	333	memory	07514:3	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace	07514	10047	PRUN2	A10047-A07514(М5)	A10047	candidate-agrees
+bemsh/runtime1.be	364	07763	L	СЧ	СЧ '334'(М5)	PRUN1	5	334	memory	07514:3	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace	07514	10050	PRUN2	A10050-A07514(М5)		candidate-agrees
+bemsh/runtime1.be	374	07770	L	СЧ	СЧ '334'(М5)	PRUN1	5	334	memory	07514:3	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace	07514	10050	PRUN2	A10050-A07514(М5)		candidate-agrees
+bemsh/runtime1.be	387	07776	R	И	И '317'(М5)	PRUN1	5	317	memory	07514:6	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10033	PRUN2	A10033-A07514(М5)	A10033	candidate-agrees
+bemsh/runtime1.be	389	07777	L	НТЖ	A07777 НТЖ '333'(М5)	PRUN1	5	333	memory	07514:6	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	07514	10047	PRUN2	A10047-A07514(М5)	A10047	candidate-agrees
+bemsh/runtime2.be	54	10020	L	СЧ	A10020 СЧ '243'(М5)	PRUN2	5	243	memory			07514	07757	PRUN1	A07757-A07514(М5)	A07757	candidate-unobserved
+bemsh/runtime2.be	56	10021	L	НТЖ	НТЖ '335'(М5)	PRUN2	5	335	memory			07514	10051	RUN202	A10051-A07514(М5)		candidate-unobserved
+bemsh/runtime2.be	64	10025	L	СЧ	A10025 СЧ '243'(М5)	PRUN2	5	243	memory			07514	07757	PRUN1	A07757-A07514(М5)	A07757	candidate-unobserved
+bemsh/runtime2-03.be	255	10220	R	СЧ	СЧ '717'(М16)	RUN203	16	717	memory	01200:6	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02117	DICT02	A02117-A01200(М16)		candidate-agrees
+bemsh/runtime2-03.be	256	10221	L	СЧМ	СЧМ '643'(М16)	RUN203	16	643	memory	01200:6	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02043	DICT02	A02043-A01200(М16)	A02043	candidate-agrees
+bemsh/runtime2-03.be	259	10222	R	ЗП	ЗП '643'(М16)	RUN203	16	643	memory	01200:6	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02043	DICT02	A02043-A01200(М16)	A02043	candidate-agrees
+bemsh/runtime2-03.be	298	10243	R	НТЖ	НТЖ '777'(М16)	RUN203	16	777	memory	01200:3	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02177	DICT03	A02177-A01200(М16)	A02177	candidate-agrees
+bemsh/runtime2-03.be	300	10244	R	НТЖ	НТЖ '777'(М16)	RUN203	16	777	memory	01200:3	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02177	DICT03	A02177-A01200(М16)	A02177	candidate-agrees
+bemsh/runtime2-03.be	310	10251	L	УИА	A10251 УИА '600'(М16)	RUN203	16	600	immediate								immediate
+bemsh/runtime2-03.be	500	10410	L	НТЖ	НТЖ '437'(М16)	RUN203	16	437	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М16)		candidate-agrees
+bemsh/runtime2-03.be	508	10414	L	НТЖ	НТЖ '437'(М16)	RUN203	16	437	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М16)		candidate-agrees
+bemsh/runtime2-03.be	917	10741	L	СЧ	СЧ '567'(М7)	RUN203	7	567	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01767	DICT02	A01767-A01200(М7)	A01767	candidate-agrees
+bemsh/runtime2-03.be	919	10742	L	СЧ	СЧ '567'(М7)	RUN203	7	567	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01767	DICT02	A01767-A01200(М7)	A01767	candidate-agrees
+bemsh/runtime2-03.be	921	10743	L	СЧ	СЧ '567'(М7)	RUN203	7	567	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01767	DICT02	A01767-A01200(М7)	A01767	candidate-agrees
+bemsh/runtime2-03.be	923	10744	L	СЧ	СЧ '567'(М7)	RUN203	7	567	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01767	DICT02	A01767-A01200(М7)	A01767	candidate-agrees
+bemsh/runtime2-03.be	941	10755	L	СЧ	СЧ '617'(М7)	RUN203	7	617	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02017	DICT02	A02017-A01200(М7)	A02017	candidate-agrees
+bemsh/runtime2-03.be	996	11032	R	СЧМ	СЧМ '647'(М13)	RUN203	13	647	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02047	DICT02	A02047-A01200(М13)		candidate-agrees
+bemsh/runtime2-03.be	1150	11150	L	НТЖ	НТЖ '676'(М1)	RUN203	1	676	memory	11102:12	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12000	PFILE	A12000-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1156	11153	L	НТЖ	НТЖ '676'(М1)	RUN203	1	676	memory	11102:12	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12000	PFILE	A12000-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1178	11165	R	СЧ	СЧ '677'(М1)	RUN203	1	677	memory			11102	12001	PFILE	A12001-A11102(М1)	A12001	candidate-unobserved
+bemsh/runtime2-03.be	1183	11170	L	И	И '700'(М1)	RUN203	1	700	memory			11102	12002	PFILE	A12002-A11102(М1)		candidate-unobserved
+bemsh/runtime2-03.be	1193	11175	L	СЛЦ	СЛЦ '701'(М1)	RUN203	1	701	memory			11102	12003	PFILE	A12003-A11102(М1)	A12003	candidate-unobserved
+bemsh/runtime2-03.be	1194	11175	R	И	И '700'(М1)	RUN203	1	700	memory			11102	12002	PFILE	A12002-A11102(М1)		candidate-unobserved
+bemsh/runtime2-03.be	1195	11176	L	НТЖ	НТЖ '702'(М1)	RUN203	1	702	memory			11102	12004	PFILE	A12004-A11102(М1)	A12004	candidate-unobserved
+bemsh/runtime2-03.be	1202	11201	L	МОД	МОД '320'(М1)	RUN203	1	320	memory								unobserved
+bemsh/runtime2-03.be	1221	11212	R	СЛЦ	СЛЦ '703'(М1)	RUN203	1	703	memory			11102	12005	PFILE	A12005-A11102(М1)	A12005	candidate-unobserved
+bemsh/runtime2-03.be	1222	11213	L	И	И '700'(М1)	RUN203	1	700	memory			11102	12002	PFILE	A12002-A11102(М1)		candidate-unobserved
+bemsh/runtime2-03.be	1231	11217	R	И	И '700'(М1)	RUN203	1	700	memory			11102	12002	PFILE	A12002-A11102(М1)		candidate-unobserved
+bemsh/runtime2-03.be	1233	11220	L	НТЖ	НТЖ '702'(М1)	RUN203	1	702	memory			11102	12004	PFILE	A12004-A11102(М1)	A12004	candidate-unobserved
+bemsh/runtime2-03.be	1248	11227	R	И	И '704'(М1)	RUN203	1	704	memory			11102	12006	PFILE	A12006-A11102(М1)	A12006	candidate-unobserved
+bemsh/runtime2-03.be	1290	11254	L	МОД	МОД '320'(М1)	RUN203	1	320	memory	11102:12	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/runtime2-03.be	1313	11267	L	НТЖ	НТЖ '705'(М1)	RUN203	1	705	memory	11102:38	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12007	PFILE	A12007-A11102(М1)	A12007	candidate-agrees
+bemsh/runtime2-03.be	1315	11270	L	СЧ	СЧ '706'(М1)	RUN203	1	706	memory	11102:38	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12010	PFILE	A12010-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1499	11441	R	НТЖ	НТЖ '346'(М1)	RUN203	1	346	memory	11432:13	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11432	12000	PFILE	A12000-A11432(М1)		candidate-agrees
+bemsh/runtime2-03.be	1562	11510	L	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:4	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1615	11541	L	НТЖ	A11541 НТЖ '272'(М10)	RUN203	10	272	memory	11506:3266	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1617	11542	L	И	И '304'(М10)	RUN203	10	304	memory	11506:3266	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12012	PFILE	A12012-A11506(М10)	A12012	candidate-agrees
+bemsh/runtime2-03.be	1622	11544	R	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:3266	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1645	11556	R	НТЖ	НТЖ '676'(М1)	RUN203	1	676	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12000	PFILE	A12000-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1647	11557	R	И	И '676'(М1)	RUN203	1	676	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12000	PFILE	A12000-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1660	11565	R	СЛЦ	СЛЦ '711'(М1)	RUN203	1	711	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12013	PFILE	A12013-A11102(М1)	A12013	candidate-agrees
+bemsh/runtime2-03.be	1663	11567	L	НТЖ	НТЖ '712'(М1)	RUN203	1	712	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12014	PFILE	A12014-A11102(М1)	A12014	candidate-agrees
+bemsh/runtime2-03.be	1672	11573	R	НТЖ	НТЖ '700'(М1)	RUN203	1	700	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12002	PFILE	A12002-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1679	11577	L	СЧ	СЧ '713'(М1)	RUN203	1	713	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12015	PFILE	A12015-A11102(М1)	A12015	candidate-agrees
+bemsh/runtime2-03.be	1682	11600	L	НТЖ	НТЖ '676'(М1)	RUN203	1	676	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12000	PFILE	A12000-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1685	11601	R	И	И '700'(М1)	RUN203	1	700	memory	11102:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace	11102	12002	PFILE	A12002-A11102(М1)		candidate-agrees
+bemsh/runtime2-03.be	1760	11652	R	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1762	11653	R	И	И '304'(М10)	RUN203	10	304	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12012	PFILE	A12012-A11506(М10)	A12012	candidate-agrees
+bemsh/runtime2-03.be	1767	11656	L	И	И '274'(М10)	RUN203	10	274	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12002	PFILE	A12002-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1768	11656	R	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1774	11661	L	ВЧ	ВЧ '310'(М10)	RUN203	10	310	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12016	PFILE	A12016-A11506(М10)	A12016	candidate-agrees
+bemsh/runtime2-03.be	1780	11664	L	СЛ	СЛ '272'(М10)	RUN203	10	272	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1788	11670	L	И	И '311'(М10)	RUN203	10	311	memory	11506:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12017	PFILE	A12017-A11506(М10)	A12017	candidate-agrees
+bemsh/runtime2-03.be	1813	11703	R	СЛЦ	СЛЦ '311'(М10)	RUN203	10	311	memory	11506:3241	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12017	PFILE	A12017-A11506(М10)	A12017	candidate-agrees
+bemsh/runtime2-03.be	1814	11704	L	И	И '312'(М10)	RUN203	10	312	memory	11506:3241	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12020	PFILE	A12020-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1818	11706	L	И	И '274'(М10)	RUN203	10	274	memory	11506:3241	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12002	PFILE	A12002-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1819	11706	R	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:3241	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1827	11712	L	ВЧ	ВЧ '313'(М10)	RUN203	10	313	memory	11506:3241	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12021	PFILE	A12021-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1849	11724	L	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:2138	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1856	11727	L	НТЖ	НТЖ '274'(М10)	RUN203	10	274	memory	11506:1103	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12002	PFILE	A12002-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1862	11732	L	И	И '303'(М10)	RUN203	10	303	memory	11506:1103	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12011	PFILE	A12011-A11506(М10)		candidate-agrees
+bemsh/runtime2-03.be	1863	11732	R	НТЖ	НТЖ '272'(М10)	RUN203	10	272	memory	11506:1103	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	11506	12000	PFILE	A12000-A11506(М10)		candidate-agrees
+bemsh/files-02.be	147	12127	L	СЧМ	СЧМ '647'(М7)	FILE02	7	647	memory	01200:1	artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02047	DICT02	A02047-A01200(М7)		candidate-agrees
+bemsh/files-02.be	610	12474	R	И	И '217'(М1)	FILE02	1	217	memory								unobserved
+bemsh/files-02.be	612	12475	R	СЧ	СЧ '233'(М1)	FILE02	1	233	memory								unobserved
+bemsh/files-02.be	613	12476	L	ЗП	ЗП '321'(М1)	FILE02	1	321	memory								unobserved
+bemsh/files-02.be	615	12477	L	И	И '234'(М1)	FILE02	1	234	memory								unobserved
+bemsh/files-02.be	618	12500	L	СЧ	СЧ '235'(М1)	FILE02	1	235	memory								unobserved
+bemsh/files-02.be	619	12500	R	ЗП	ЗП '321'(М1)	FILE02	1	321	memory								unobserved
+bemsh/files-02.be	621	12501	R	НТЖ	НТЖ '321'(М1)	FILE02	1	321	memory								unobserved
+bemsh/files-02.be	624	12503	L	И	И '217'(М1)	FILE02	1	217	memory								unobserved
+bemsh/files-02.be	630	12506	L	И	И '236'(М1)	FILE02	1	236	memory								unobserved
+bemsh/files-02.be	634	12510	L	СЧ	СЧ '323'(М1)	FILE02	1	323	memory								unobserved
+bemsh/files-02.be	649	12517	R	МОД	МОД '107'(М10)	FILE02	10	107	memory								unobserved
+bemsh/files-02.be	652	12520	R	МОД	МОД '106'(М10)	FILE02	10	106	memory								unobserved
+bemsh/files-02.be	786	12641	L	ЗП	ЗП '503'(М1)	FILE02	1	503	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13340	PRUN4	A13340-A12635(М1)		candidate-agrees
+bemsh/files-02.be	788	12642	L	ЗП	ЗП '502'(М1)	FILE02	1	502	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13337	PRUN4	A13337-A12635(М1)		candidate-agrees
+bemsh/files-02.be	790	12643	L	ЗП	ЗП '451'(М1)	FILE02	1	451	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13306	PRUN4	A13306-A12635(М1)	A13306	candidate-agrees
+bemsh/files-02.be	791	12643	R	СЧ	СЧ '410'(М1)	FILE02	1	410	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13245	PRUN4	A13245-A12635(М1)	A13245	candidate-agrees
+bemsh/files-02.be	792	12644	L	ЗП	ЗП '504'(М1)	FILE02	1	504	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13341	PRUN4	A13341-A12635(М1)	A13341	candidate-agrees
+bemsh/files-02.be	793	12644	R	СЧ	СЧ '451'(М1)	FILE02	1	451	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13306	PRUN4	A13306-A12635(М1)	A13306	candidate-agrees
+bemsh/files-02.be	795	12645	R	СЛЦ	СЛЦ '411'(М1)	FILE02	1	411	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13246	PRUN4	A13246-A12635(М1)	A13246	candidate-agrees
+bemsh/files-02.be	797	12646	R	НТЖ	НТЖ '412'(М1)	FILE02	1	412	memory			12635	13247	PRUN4	A13247-A12635(М1)	A13247	candidate-unobserved
+bemsh/files-02.be	799	12647	R	МОД	МОД '451'(М1)	FILE02	1	451	memory								unobserved
+bemsh/files-02.be	801	12650	R	НТЖ	НТЖ '413'(М1)	FILE02	1	413	memory			12635	13250	PRUN4	A13250-A12635(М1)	A13250	candidate-unobserved
+bemsh/files-02.be	803	12651	R	СЧ	СЧ '502'(М1)	FILE02	1	502	memory			12635	13337	PRUN4	A13337-A12635(М1)		candidate-unobserved
+bemsh/files-02.be	804	12652	L	И	И '414'(М1)	FILE02	1	414	memory			12635	13251	PRUN4	A13251-A12635(М1)	A13251	candidate-unobserved
+bemsh/files-02.be	805	12652	R	ЗП	ЗП '446'(М1)	FILE02	1	446	memory			12635	13303	PRUN4	A13303-A12635(М1)	A13303	candidate-unobserved
+bemsh/files-02.be	806	12653	L	СЧ	СЧ '503'(М1)	FILE02	1	503	memory			12635	13340	PRUN4	A13340-A12635(М1)		candidate-unobserved
+bemsh/files-02.be	807	12653	R	И	И '414'(М1)	FILE02	1	414	memory			12635	13251	PRUN4	A13251-A12635(М1)	A13251	candidate-unobserved
+bemsh/files-02.be	808	12654	L	ЗП	ЗП '447'(М1)	FILE02	1	447	memory			12635	13304	PRUN4	A13304-A12635(М1)	A13304	candidate-unobserved
+bemsh/files-02.be	810	12655	L	СЧ	A12655 СЧ '503'(М1)	FILE02	1	503	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13340	PRUN4	A13340-A12635(М1)		candidate-agrees
+bemsh/files-02.be	812	12656	L	НТЖ	НТЖ '415'(М1)	FILE02	1	415	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13252	PRUN4	A13252-A12635(М1)	A13252	candidate-agrees
+bemsh/files-02.be	815	12657	R	СЧ	СЧ '502'(М1)	FILE02	1	502	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13337	PRUN4	A13337-A12635(М1)		candidate-agrees
+bemsh/files-02.be	818	12660	R	НТЖ	НТЖ '415'(М1)	FILE02	1	415	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13252	PRUN4	A13252-A12635(М1)	A13252	candidate-agrees
+bemsh/files-02.be	820	12661	R	СЧ	СЧ '502'(М1)	FILE02	1	502	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13337	PRUN4	A13337-A12635(М1)		candidate-agrees
+bemsh/files-02.be	821	12662	L	И	И '414'(М1)	FILE02	1	414	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13251	PRUN4	A13251-A12635(М1)	A13251	candidate-agrees
+bemsh/files-02.be	822	12662	R	ЗП	ЗП '452'(М1)	FILE02	1	452	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13307	PRUN4	A13307-A12635(М1)	A13307	candidate-agrees
+bemsh/files-02.be	823	12663	L	СЧ	СЧ '503'(М1)	FILE02	1	503	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13340	PRUN4	A13340-A12635(М1)		candidate-agrees
+bemsh/files-02.be	824	12663	R	И	И '414'(М1)	FILE02	1	414	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13251	PRUN4	A13251-A12635(М1)	A13251	candidate-agrees
+bemsh/files-02.be	825	12664	L	ЗП	ЗП '453'(М1)	FILE02	1	453	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13310	PRUN4	A13310-A12635(М1)	A13310	candidate-agrees
+bemsh/files-02.be	827	12665	L	ЗП	ЗП '454'(М1)	FILE02	1	454	memory	12635:1	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13311	PRUN4	A13311-A12635(М1)	A13311	candidate-agrees
+bemsh/files-02.be	830	12667	L	СЧ	A12667 СЧ '502'(М1)	FILE02	1	502	memory			12635	13337	PRUN4	A13337-A12635(М1)		candidate-unobserved
+bemsh/files-02.be	832	12670	L	НТЖ	НТЖ '416'(М1)	FILE02	1	416	memory			12635	13253	PRUN4	A13253-A12635(М1)	A13253	candidate-unobserved
+bemsh/files-02.be	835	12671	R	СЧ	СЧ '503'(М1)	FILE02	1	503	memory			12635	13340	PRUN4	A13340-A12635(М1)		candidate-unobserved
+bemsh/files-02.be	836	12672	L	И	И '414'(М1)	FILE02	1	414	memory			12635	13251	PRUN4	A13251-A12635(М1)	A13251	candidate-unobserved
+bemsh/files-02.be	837	12672	R	ЗП	ЗП '454'(М1)	FILE02	1	454	memory			12635	13311	PRUN4	A13311-A12635(М1)	A13311	candidate-unobserved
+bemsh/files-02.be	845	12676	L	ЗП	ЗП '524'(М1)	FILE02	1	524	memory	12635:198	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13361	PRUN4	A13361-A12635(М1)	A13361	candidate-agrees
+bemsh/files-02.be	848	12677	L	СЧ	A12677 СЧ '524'(М1)	FILE02	1	524	memory	12635:198	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13361	PRUN4	A13361-A12635(М1)	A13361	candidate-agrees
+bemsh/files-02.be	849	12677	R	ЗП	ЗП '451'(М1)	FILE02	1	451	memory	12635:198	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13306	PRUN4	A13306-A12635(М1)	A13306	candidate-agrees
+bemsh/files-02.be	851	12700	L	И	И '417'(М1)	FILE02	1	417	memory	12635:198	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13254	PRUN4	A13254-A12635(М1)	A13254	candidate-agrees
+bemsh/files-02.be	852	12700	R	НТЖ	НТЖ '420'(М1)	FILE02	1	420	memory	12635:198	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13255	PRUN4	A13255-A12635(М1)	A13255	candidate-agrees
+bemsh/files-02.be	855	12702	L	ЗП	ЗП '453'(М1)	FILE02	1	453	memory	12635:173	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13310	PRUN4	A13310-A12635(М1)	A13310	candidate-agrees
+bemsh/files-02.be	856	12702	R	ЗП	ЗП '454'(М1)	FILE02	1	454	memory	12635:173	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13311	PRUN4	A13311-A12635(М1)	A13311	candidate-agrees
+bemsh/files-02.be	857	12703	L	ЗП	ЗП '504'(М1)	FILE02	1	504	memory	12635:173	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13341	PRUN4	A13341-A12635(М1)	A13341	candidate-agrees
+bemsh/files-02.be	858	12703	R	СЧ	СЧ '410'(М1)	FILE02	1	410	memory	12635:173	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13245	PRUN4	A13245-A12635(М1)	A13245	candidate-agrees
+bemsh/files-02.be	859	12704	L	ЗП	ЗП '452'(М1)	FILE02	1	452	memory	12635:173	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13307	PRUN4	A13307-A12635(М1)	A13307	candidate-agrees
+bemsh/files-02.be	862	12705	L	СЧ	A12705 СЧ '446'(М1)	FILE02	1	446	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13303	PRUN4	A13303-A12635(М1)	A13303	candidate-agrees
+bemsh/files-02.be	863	12705	R	ЗП	ЗП '454'(М1)	FILE02	1	454	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13311	PRUN4	A13311-A12635(М1)	A13311	candidate-agrees
+bemsh/files-02.be	864	12706	L	СЧ	СЧ '447'(М1)	FILE02	1	447	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13304	PRUN4	A13304-A12635(М1)	A13304	candidate-agrees
+bemsh/files-02.be	865	12706	R	ЗП	ЗП '453'(М1)	FILE02	1	453	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13310	PRUN4	A13310-A12635(М1)	A13310	candidate-agrees
+bemsh/files-02.be	867	12707	R	ЗП	ЗП '452'(М1)	FILE02	1	452	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13307	PRUN4	A13307-A12635(М1)	A13307	candidate-agrees
+bemsh/files-02.be	868	12710	L	СЧ	СЧ '410'(М1)	FILE02	1	410	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13245	PRUN4	A13245-A12635(М1)	A13245	candidate-agrees
+bemsh/files-02.be	869	12710	R	ЗП	ЗП '504'(М1)	FILE02	1	504	memory	12635:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13341	PRUN4	A13341-A12635(М1)	A13341	candidate-agrees
+bemsh/files-02.be	875	12713	L	СЧ	СЧ '410'(М1)	FILE02	1	410	memory			12635	13245	PRUN4	A13245-A12635(М1)	A13245	candidate-unobserved
+bemsh/files-02.be	876	12713	R	ЗП	ЗП '474'(М1)	FILE02	1	474	memory			12635	13331	PRUN4	A13331-A12635(М1)	A13331	candidate-unobserved
+bemsh/files-02.be	877	12714	L	СЧ	СЧ '451'(М1)	FILE02	1	451	memory			12635	13306	PRUN4	A13306-A12635(М1)	A13306	candidate-unobserved
+bemsh/files-02.be	883	12717	L	ЗП	ЗП '474'(М1)	FILE02	1	474	memory			12635	13331	PRUN4	A13331-A12635(М1)	A13331	candidate-unobserved
+bemsh/files-02.be	890	12722	L	СЧ	СЧ '421'(М1)	FILE02	1	421	memory			12635	13256	PRUN4	A13256-A12635(М1)	A13256	candidate-unobserved
+bemsh/files-02.be	891	12722	R	ЗП	ЗП '455'(М1)	FILE02	1	455	memory			12635	13312	PRUN4	A13312-A12635(М1)	A13312	candidate-unobserved
+bemsh/files-02.be	892	12723	L	СЧ	СЧ '456'(М1)	FILE02	1	456	memory			12635	13313	PRUN4	A13313-A12635(М1)	A13313	candidate-unobserved
+bemsh/files-02.be	893	12723	R	ЗП	ЗП '475'(М1)	FILE02	1	475	memory			12635	13332	PRUN4	A13332-A12635(М1)	A13332	candidate-unobserved
+bemsh/files-02.be	895	12724	R	ЗП	ЗП '476'(М1)	FILE02	1	476	memory			12635	13333	PRUN4	A13333-A12635(М1)	A13333	candidate-unobserved
+bemsh/files-02.be	896	12725	L	СЧ	СЧ '474'(М1)	FILE02	1	474	memory			12635	13331	PRUN4	A13331-A12635(М1)	A13331	candidate-unobserved
+bemsh/files-02.be	900	12727	L	ЗП	ЗП '462'(М1)	FILE02	1	462	memory			12635	13317	PRUN4	A13317-A12635(М1)	A13317	candidate-unobserved
+bemsh/files-02.be	901	12727	R	СЧ	СЧ '462'(М1)	FILE02	1	462	memory			12635	13317	PRUN4	A13317-A12635(М1)	A13317	candidate-unobserved
+bemsh/files-02.be	903	12730	R	СЧ	СЧ '476'(М1)	FILE02	1	476	memory			12635	13333	PRUN4	A13333-A12635(М1)	A13333	candidate-unobserved
+bemsh/files-02.be	904	12731	L	СЛЦ	СЛЦ '410'(М1)	FILE02	1	410	memory			12635	13245	PRUN4	A13245-A12635(М1)	A13245	candidate-unobserved
+bemsh/files-02.be	905	12731	R	ЗП	ЗП '476'(М1)	FILE02	1	476	memory			12635	13333	PRUN4	A13333-A12635(М1)	A13333	candidate-unobserved
+bemsh/files-02.be	908	12733	R	ЗП	ЗП '462'(М1)	FILE02	1	462	memory			12635	13317	PRUN4	A13317-A12635(М1)	A13317	candidate-unobserved
+bemsh/files-02.be	909	12734	L	СЧ	СЧ '422'(М1)	FILE02	1	422	memory			12635	13257	PRUN4	A13257-A12635(М1)	A13257	candidate-unobserved
+bemsh/files-02.be	910	12734	R	ЗП	ЗП '476'(М1)	FILE02	1	476	memory			12635	13333	PRUN4	A13333-A12635(М1)	A13333	candidate-unobserved
+bemsh/files-02.be	913	12736	L	СЧ	СЧ '423'(М1)	FILE02	1	423	memory			12635	13260	PRUN4	A13260-A12635(М1)	A13260	candidate-unobserved
+bemsh/files-02.be	921	12741	R	СЧ	СЧ '475'(М1)	FILE02	1	475	memory			12635	13332	PRUN4	A13332-A12635(М1)	A13332	candidate-unobserved
+bemsh/files-02.be	922	12742	L	ВЧ	ВЧ '476'(М1)	FILE02	1	476	memory			12635	13333	PRUN4	A13333-A12635(М1)	A13333	candidate-unobserved
+bemsh/files-02.be	923	12742	R	СЛ	СЛ '461'(М1)	FILE02	1	461	memory			12635	13316	PRUN4	A13316-A12635(М1)	A13316	candidate-unobserved
+bemsh/files-02.be	929	12745	L	ЗП	A12745 ЗП '473'(М1)	FILE02	1	473	memory			12635	13330	PRUN4	A13330-A12635(М1)	A13330	candidate-unobserved
+bemsh/files-02.be	932	12746	R	СЧ	СЧ '473'(М1)	FILE02	1	473	memory			12635	13330	PRUN4	A13330-A12635(М1)	A13330	candidate-unobserved
+bemsh/files-02.be	936	12750	R	ЗП	ЗП '473'(М1)	FILE02	1	473	memory			12635	13330	PRUN4	A13330-A12635(М1)	A13330	candidate-unobserved
+bemsh/files-02.be	937	12751	L	СЧ	СЧ '424'(М1)	FILE02	1	424	memory			12635	13261	PRUN4	A13261-A12635(М1)	A13261	candidate-unobserved
+bemsh/files-02.be	939	12752	L	СЧ	A12752 СЧ '425'(М1)	FILE02	1	425	memory			12635	13262	PRUN4	A13262-A12635(М1)	A13262	candidate-unobserved
+bemsh/files-02.be	948	12756	R	СЧ	СЧ '473'(М1)	FILE02	1	473	memory			12635	13330	PRUN4	A13330-A12635(М1)	A13330	candidate-unobserved
+bemsh/files-02.be	949	12757	L	УМН	УМН '443'(М1)	FILE02	1	443	memory			12635	13300	PRUN4	A13300-A12635(М1)	A13300	candidate-unobserved
+bemsh/files-02.be	953	12760	R	УМН	УМН '444'(М1)	FILE02	1	444	memory			12635	13301	PRUN4	A13301-A12635(М1)	A13301	candidate-unobserved
+bemsh/files-02.be	954	12761	L	НТЖ	НТЖ '426'(М1)	FILE02	1	426	memory			12635	13263	PRUN4	A13263-A12635(М1)	A13263	candidate-unobserved
+bemsh/files-02.be	955	12761	R	ЗПМ	ЗПМ '505'(М1)	FILE02	1	505	memory			12635	13342	PRUN4	A13342-A12635(М1)	A13342	candidate-unobserved
+bemsh/files-02.be	956	12762	L	НТЖ	НТЖ '426'(М1)	FILE02	1	426	memory			12635	13263	PRUN4	A13263-A12635(М1)	A13263	candidate-unobserved
+bemsh/files-02.be	962	12765	L	СЧ	СЧ '505'(М1)	FILE02	1	505	memory			12635	13342	PRUN4	A13342-A12635(М1)	A13342	candidate-unobserved
+bemsh/files-02.be	976	12773	R	СЧ	СЧ '452'(М1)	FILE02	1	452	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13307	PRUN4	A13307-A12635(М1)	A13307	candidate-agrees
+bemsh/files-02.be	977	12774	L	ВЧОБ	ВЧОБ '456'(М1)	FILE02	1	456	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13313	PRUN4	A13313-A12635(М1)	A13313	candidate-agrees
+bemsh/files-02.be	979	12775	L	СЧ	СЧ '452'(М1)	FILE02	1	452	memory	12635:15	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13307	PRUN4	A13307-A12635(М1)	A13307	candidate-agrees
+bemsh/files-02.be	980	12775	R	ЗП	ЗП '456'(М1)	FILE02	1	456	memory	12635:15	artifacts/bemsh-operand-analysis/standard/historical.trace	12635	13313	PRUN4	A13313-A12635(М1)	A13313	candidate-agrees
+bemsh/files-02.be	982	12776	L	СЧ	A12776 СЧ '456'(М1)	FILE02	1	456	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13313	PRUN4	A13313-A12635(М1)	A13313	candidate-agrees
+bemsh/files-02.be	983	12776	R	СЛЦ	СЛЦ '453'(М1)	FILE02	1	453	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13310	PRUN4	A13310-A12635(М1)	A13310	candidate-agrees
+bemsh/files-02.be	984	12777	L	ЗП	ЗП '505'(М1)	FILE02	1	505	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13342	PRUN4	A13342-A12635(М1)	A13342	candidate-agrees
+bemsh/files-02.be	985	12777	R	ВЧ	ВЧ '454'(М1)	FILE02	1	454	memory	12635:199	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	12635	13311	PRUN4	A13311-A12635(М1)	A13311	candidate-agrees
+bemsh/runtime4.be	271	13146	L	МОДА	A13146 МОДА '507'(М1)	PRUN4	1	507	modifier	12635:2388	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						modifier
+bemsh/runtime4.be	291	13157	R	МОД	МОД '456'(М1)	PRUN4	1	456	memory	12635:234	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/runtime4.be	293	13160	L	ЗПМ	ЗПМ '506'(М1)	PRUN4	1	506	memory								preceded-by-modifier
+bemsh/runtime4.be	333	13203	R	МОД	МОД '456'(М1)	PRUN4	1	456	memory	12635:249	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/runtime4.be	334	13204	L	СЧ	СЧ '507'(М1)	PRUN4	1	507	memory	12635:197	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						preceded-by-modifier
+bemsh/runtime4.be	355	13216	L	МОД	A13216 МОД '500'(М1)	PRUN4	1	500	memory	12635:1022	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/runtime4.be	370	13224	L	МОДА	A13224 МОДА '451'(М1)	PRUN4	1	451	modifier								modifier
+bemsh/runtime4.be	387	13235	L	МОДА	A13235 МОДА '451'(М1)	PRUN4	1	451	modifier								modifier
+bemsh/runtime4.be	543	13367	L	СЧ	СЧ '367'(М2)	PRUN4	2	367	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01567	PDICT	A01567-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	545	13370	L	СЧ	СЧ '317'(М2)	PRUN4	2	317	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01517	PDICT	A01517-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	546	13370	R	ЗП	ЗП '367'(М2)	PRUN4	2	367	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01567	PDICT	A01567-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	547	13371	L	СЧ	СЧ '647'(М2)	PRUN4	2	647	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02047	DICT02	A02047-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	550	13372	R	ЗП	ЗП '643'(М2)	PRUN4	2	643	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02043	DICT02	A02043-A01200(М2)	A02043	candidate-agrees
+bemsh/runtime4.be	570	13404	L	СЧ	СЧ '313'(М2)	PRUN4	2	313	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01513	PDICT	A01513-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	580	13411	L	ЗП	ЗП '717'(М2)	PRUN4	2	717	memory	01200:1	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	02117	DICT02	A02117-A01200(М2)		candidate-agrees
+bemsh/runtime4.be	669	13460	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory	01200:97	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М7)		candidate-agrees
+bemsh/runtime4.be	675	13463	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory	01200:97	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М7)		candidate-agrees
+bemsh/runtime4.be	677	13464	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory	01200:97	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М7)		candidate-agrees
+bemsh/runtime4.be	697	13476	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory	01200:83	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М7)		candidate-agrees
+bemsh/runtime4.be	703	13501	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory	01200:97	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	01567	PDICT	A01567-A01200(М7)		candidate-agrees
+bemsh/runtime4.be	718	13511	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory			01200	01567	PDICT	A01567-A01200(М7)		candidate-unobserved
+bemsh/runtime4.be	722	13513	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory			01200	01567	PDICT	A01567-A01200(М7)		candidate-unobserved
+bemsh/runtime4.be	726	13515	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory			01200	01567	PDICT	A01567-A01200(М7)		candidate-unobserved
+bemsh/runtime4.be	733	13520	L	СЧ	СЧ '367'(М7)	PRUN4	7	367	memory			01200	01567	PDICT	A01567-A01200(М7)		candidate-unobserved
+bemsh/runtime4.be	793	13556	L	СЧ	A13556 СЧ '437'(М7)	PRUN4	7	437	memory			01200	01637	DICT02	A01637-A01200(М7)		candidate-unobserved
+bemsh/runtime5-02.be	241	14372	L	ЗП	ЗП '171'(М1)	RUN502	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-02.be	244	14373	R	СЧ	СЧ '171'(М1)	RUN502	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	53	14411	R	ЗП	ЗП '172'(М1)	RUN503	1	172	memory			15117	15311	PRUN6	A15311-A15117(М1)	A15311	candidate-unobserved
+bemsh/runtime5-03.be	58	14414	L	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	60	14415	L	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	61	14415	R	ВЧ	ВЧ '172'(М1)	RUN503	1	172	memory			15117	15311	PRUN6	A15311-A15117(М1)	A15311	candidate-unobserved
+bemsh/runtime5-03.be	63	14416	R	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	64	14417	L	ЗП	ЗП '172'(М1)	RUN503	1	172	memory			15117	15311	PRUN6	A15311-A15117(М1)	A15311	candidate-unobserved
+bemsh/runtime5-03.be	70	14421	R	СЧ	СЧ '172'(М1)	RUN503	1	172	memory			15117	15311	PRUN6	A15311-A15117(М1)	A15311	candidate-unobserved
+bemsh/runtime5-03.be	76	14424	R	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	77	14425	L	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	79	14426	L	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	86	14431	R	НТЖ	НТЖ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	109	14445	L	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	112	14446	R	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	212	14526	L	ЗП	ЗП '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	216	14530	L	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	217	14530	R	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	227	14535	R	ЗП	ЗП '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	237	14541	R	ЗП	ЗП '141'(М1)	RUN503	1	141	memory			15117	15260	PRUN6	A15260-A15117(М1)	A15260	candidate-unobserved
+bemsh/runtime5-03.be	286	14572	R	СЧ	СЧ '141'(М1)	RUN503	1	141	memory			15117	15260	PRUN6	A15260-A15117(М1)	A15260	candidate-unobserved
+bemsh/runtime5-03.be	288	14573	R	ЗП	ЗП '141'(М1)	RUN503	1	141	memory			15117	15260	PRUN6	A15260-A15117(М1)	A15260	candidate-unobserved
+bemsh/runtime5-03.be	318	14612	L	НТЖ	НТЖ '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	319	14612	R	ЗП	ЗП '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	320	14613	L	СЧ	СЧ '136'(М1)	RUN503	1	136	memory			15117	15255	PRUN6	A15255-A15117(М1)	A15255	candidate-unobserved
+bemsh/runtime5-03.be	324	14615	L	СЧ	СЧ '137'(М1)	RUN503	1	137	memory			15117	15256	PRUN6	A15256-A15117(М1)	A15256	candidate-unobserved
+bemsh/runtime5-03.be	328	14617	L	СЧ	СЧ '140'(М1)	RUN503	1	140	memory			15117	15257	PRUN6	A15257-A15117(М1)	A15257	candidate-unobserved
+bemsh/runtime5-03.be	337	14623	L	ЗП	ЗП '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	340	14624	R	СЧ	СЧ '171'(М1)	RUN503	1	171	memory			15117	15310	PRUN6	A15310-A15117(М1)	A15310	candidate-unobserved
+bemsh/runtime5-03.be	347	14630	L	СЧ	A14630 СЧ '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	350	14631	R	ЗП	ЗП '142'(М1)	RUN503	1	142	memory			15117	15261	PRUN6	A15261-A15117(М1)	A15261	candidate-unobserved
+bemsh/runtime5-03.be	352	14632	R	ЗП	ЗП '141'(М1)	RUN503	1	141	memory			15117	15260	PRUN6	A15260-A15117(М1)	A15260	candidate-unobserved
+bemsh/runtime5-03.be	443	14706	L	ЗП	ЗП '104'(М1)	RUN503	1	104	memory			15117	15223	PRUN6	A15223-A15117(М1)		candidate-unobserved
+bemsh/runtime5-03.be	452	14712	R	ЗП	ЗП '105'(М1)	RUN503	1	105	memory			15117	15224	PRUN6	A15224-A15117(М1)		candidate-unobserved
+bemsh/runtime5-03.be	454	14713	R	ЗП	ЗП '103'(М1)	RUN503	1	103	memory			15117	15222	PRUN6	A15222-A15117(М1)	A15222	candidate-unobserved
+bemsh/runtime5-03.be	464	14720	L	СЧ	A14720 СЧ '103'(М1)	RUN503	1	103	memory			15117	15222	PRUN6	A15222-A15117(М1)	A15222	candidate-unobserved
+bemsh/runtime5-03.be	477	14726	R	СЧ	СЧ '136'(М1)	RUN503	1	136	memory			15117	15255	PRUN6	A15255-A15117(М1)	A15255	candidate-unobserved
+bemsh/runtime5-03.be	480	14730	L	СЧ	A14730 СЧ '137'(М1)	RUN503	1	137	memory			15117	15256	PRUN6	A15256-A15117(М1)	A15256	candidate-unobserved
+bemsh/runtime5-03.be	484	14732	L	СЧ	СЧ '140'(М1)	RUN503	1	140	memory			15117	15257	PRUN6	A15257-A15117(М1)	A15257	candidate-unobserved
+bemsh/runtime5-03.be	494	14737	L	ЗП	ЗП '136'(М1)	RUN503	1	136	memory			15117	15255	PRUN6	A15255-A15117(М1)	A15255	candidate-unobserved
+bemsh/runtime5-03.be	499	14741	L	ЗП	ЗП '137'(М1)	RUN503	1	137	memory			15117	15256	PRUN6	A15256-A15117(М1)	A15256	candidate-unobserved
+bemsh/runtime5-03.be	503	14743	L	ЗП	ЗП '140'(М1)	RUN503	1	140	memory			15117	15257	PRUN6	A15257-A15117(М1)	A15257	candidate-unobserved
+bemsh/runtime5-03.be	558	14776	L	ЗП	ЗП '174'(М1)	RUN503	1	174	memory			15117	15313	PRUN6	A15313-A15117(М1)	A15313	candidate-unobserved
+bemsh/runtime6.be	443	15333	R	СЧ	СЧ '647'(М7)	PRUN6	7	647	memory	01200:21	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	01200	02047	DICT02	A02047-A01200(М7)		candidate-agrees
+bemsh/runtime6.be	480	15355	L	СЧМ	СЧМ '437'(М14)	PRUN6	14	437	memory	01200:5	artifacts/bemsh-operand-analysis/standard/historical.trace	01200	01637	DICT02	A01637-A01200(М14)		candidate-agrees
+bemsh/runtime6.be	1112	16143	R	Э72	Э72 '244'(М10)	PRUN6	10	244	service								service
+bemsh/runtime6.be	1116	16145	R	МОД	МОД '232'(М10)	PRUN6	10	232	memory	16005:21	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/runtime6.be	1117	16146	L	ЗП	ЗП '233'(М10)	PRUN6	10	233	memory	16005:7	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						preceded-by-modifier
+bemsh/runtime6.be	1132	16155	L	МОДА	МОДА '233'(М10)	PRUN6	10	233	modifier								modifier
+bemsh/runtime6.be	1136	16157	L	МОДА	A16157 МОДА '233'(М10)	PRUN6	10	233	modifier	16005:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						modifier
+bemsh/runtime6.be	1145	16163	L	МОДА	МОДА '233'(М10)	PRUN6	10	233	modifier								modifier
+bemsh/runtime6.be	1147	16164	L	МОДА	МОДА '233'(М10)	PRUN6	10	233	modifier								modifier
+bemsh/runtime6.be	1792	16641	R	СЛИА	СЛИА '200'(М16)	PRUN6	16	200	immediate								immediate
+bemsh/runtime6.be	1825	16661	R	УИА	УИА '273'(М16)	PRUN6	16	273	immediate								immediate
+bemsh/runtime6.be	1877	16713	R	УИА	УИА '300'(М16)	PRUN6	16	300	immediate								immediate
+bemsh/runtime6.be	1884	16717	L	УИА	УИА '300'(М16)	PRUN6	16	300	immediate								immediate
+bemsh/runtime6.be	1903	16730	L	УИА	УИА '271'(М16)	PRUN6	16	271	immediate								immediate
+bemsh/runtime6.be	1913	16735	L	УИА	УИА '271'(М16)	PRUN6	16	271	immediate								immediate
+bemsh/work-03.be	100	17627	R	СЧ	СЧ '164'(М1)	WORK03	1	164	memory	17624:22	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20010	PSUP	A20010-A17624(М1)	A20010	candidate-agrees
+bemsh/work-03.be	101	17630	L	ЗП	ЗП '235'(М1)	WORK03	1	235	memory	17624:22	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20061	PSUP	A20061-A17624(М1)	A20061	candidate-agrees
+bemsh/work-03.be	106	17632	L	СЧ	A17632 СЧ '165'(М1)	WORK03	1	165	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20011	PSUP	A20011-A17624(М1)	A20011	candidate-agrees
+bemsh/work-03.be	109	17633	R	ЗП	ЗП '236'(М1)	WORK03	1	236	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20062	PSUP	A20062-A17624(М1)	A20062	candidate-agrees
+bemsh/work-03.be	111	17634	R	ЗП	ЗП '234'(М1)	WORK03	1	234	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20060	PSUP	A20060-A17624(М1)	A20060	candidate-agrees
+bemsh/work-03.be	112	17635	L	ЗП	ЗП '233'(М1)	WORK03	1	233	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	115	17636	R	И	И '166'(М1)	WORK03	1	166	memory	17624:294	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20012	PSUP	A20012-A17624(М1)	A20012	candidate-agrees
+bemsh/work-03.be	116	17637	L	НТЖ	НТЖ '167'(М1)	WORK03	1	167	memory	17624:294	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20013	PSUP	A20013-A17624(М1)	A20013	candidate-agrees
+bemsh/work-03.be	123	17642	L	И	И '166'(М1)	WORK03	1	166	memory	17624:123	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20012	PSUP	A20012-A17624(М1)	A20012	candidate-agrees
+bemsh/work-03.be	124	17642	R	ЗП	ЗП '244'(М1)	WORK03	1	244	memory	17624:123	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20070	PSUP	A20070-A17624(М1)	A20070	candidate-agrees
+bemsh/work-03.be	126	17643	R	НТЖ	НТЖ '170'(М1)	WORK03	1	170	memory	17624:123	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20014	PSUP	A20014-A17624(М1)	A20014	candidate-agrees
+bemsh/work-03.be	128	17644	R	СЧ	СЧ '167'(М1)	WORK03	1	167	memory			17624	20013	PSUP	A20013-A17624(М1)	A20013	candidate-unobserved
+bemsh/work-03.be	129	17645	L	ЗП	ЗП '244'(М1)	WORK03	1	244	memory			17624	20070	PSUP	A20070-A17624(М1)	A20070	candidate-unobserved
+bemsh/work-03.be	132	17646	R	И	И '171'(М1)	WORK03	1	171	memory			17624	20015	PSUP	A20015-A17624(М1)	A20015	candidate-unobserved
+bemsh/work-03.be	133	17647	L	НТЖ	НТЖ '244'(М1)	WORK03	1	244	memory			17624	20070	PSUP	A20070-A17624(М1)	A20070	candidate-unobserved
+bemsh/work-03.be	134	17647	R	НТЖ	НТЖ '172'(М1)	WORK03	1	172	memory			17624	20016	PSUP	A20016-A17624(М1)	A20016	candidate-unobserved
+bemsh/work-03.be	140	17652	R	СЧ	СЧ '173'(М1)	WORK03	1	173	memory			17624	20017	PSUP	A20017-A17624(М1)	A20017	candidate-unobserved
+bemsh/work-03.be	147	17656	L	И	И '174'(М1)	WORK03	1	174	memory	17624:272	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20020	PSUP	A20020-A17624(М1)	A20020	candidate-agrees
+bemsh/work-03.be	156	17662	L	ЗП	ЗП '243'(М1)	WORK03	1	243	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20067	PSUP	A20067-A17624(М1)	A20067	candidate-agrees
+bemsh/work-03.be	159	17663	R	И	И '175'(М1)	WORK03	1	175	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	160	17664	L	ЗП	ЗП '241'(М1)	WORK03	1	241	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20065	PSUP	A20065-A17624(М1)	A20065	candidate-agrees
+bemsh/work-03.be	163	17665	R	И	И '175'(М1)	WORK03	1	175	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	164	17666	L	ЗП	ЗП '240'(М1)	WORK03	1	240	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20064	PSUP	A20064-A17624(М1)	A20064	candidate-agrees
+bemsh/work-03.be	167	17667	R	И	И '175'(М1)	WORK03	1	175	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	168	17670	L	ЗП	ЗП '237'(М1)	WORK03	1	237	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20063	PSUP	A20063-A17624(М1)	A20063	candidate-agrees
+bemsh/work-03.be	171	17671	R	ЗП	ЗП '242'(М1)	WORK03	1	242	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20066	PSUP	A20066-A17624(М1)	A20066	candidate-agrees
+bemsh/work-03.be	174	17673	L	ВЧ	ВЧ '176'(М1)	WORK03	1	176	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20022	PSUP	A20022-A17624(М1)	A20022	candidate-agrees
+bemsh/work-03.be	175	17673	R	ЗП	ЗП '244'(М1)	WORK03	1	244	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20070	PSUP	A20070-A17624(М1)	A20070	candidate-agrees
+bemsh/work-03.be	176	17674	L	И	И '177'(М1)	WORK03	1	177	memory	17624:252	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20023	PSUP	A20023-A17624(М1)	A20023	candidate-agrees
+bemsh/work-03.be	180	17676	L	И	И '174'(М1)	WORK03	1	174	memory	17624:71	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20020	PSUP	A20020-A17624(М1)	A20020	candidate-agrees
+bemsh/work-03.be	188	17701	R	МОД	МОД '244'(М1)	WORK03	1	244	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/work-03.be	189	17702	L	СД	СД '206'(М1)	WORK03	1	206	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						preceded-by-modifier
+bemsh/work-03.be	190	17702	R	И	И '200'(М1)	WORK03	1	200	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20024	PSUP	A20024-A17624(М1)	A20024	candidate-agrees
+bemsh/work-03.be	191	17703	L	ЗП	ЗП '245'(М1)	WORK03	1	245	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20071	PSUP	A20071-A17624(М1)	A20071	candidate-agrees
+bemsh/work-03.be	193	17704	L	МОД	МОД '244'(М1)	WORK03	1	244	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/work-03.be	194	17704	R	СД	СД '210'(М1)	WORK03	1	210	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						preceded-by-modifier
+bemsh/work-03.be	195	17705	L	И	И '201'(М1)	WORK03	1	201	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20025	PSUP	A20025-A17624(М1)	A20025	candidate-agrees
+bemsh/work-03.be	196	17705	R	ЗП	ЗП '246'(М1)	WORK03	1	246	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20072	PSUP	A20072-A17624(М1)	A20072	candidate-agrees
+bemsh/work-03.be	197	17706	L	СЧ	СЧ '245'(М1)	WORK03	1	245	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20071	PSUP	A20071-A17624(М1)	A20071	candidate-agrees
+bemsh/work-03.be	198	17706	R	И	И '175'(М1)	WORK03	1	175	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	199	17707	L	ЗП	ЗП '241'(М1)	WORK03	1	241	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20065	PSUP	A20065-A17624(М1)	A20065	candidate-agrees
+bemsh/work-03.be	200	17707	R	СЧ	СЧ '245'(М1)	WORK03	1	245	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20071	PSUP	A20071-A17624(М1)	A20071	candidate-agrees
+bemsh/work-03.be	202	17710	R	И	И '175'(М1)	WORK03	1	175	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	203	17711	L	ЗП	ЗП '240'(М1)	WORK03	1	240	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20064	PSUP	A20064-A17624(М1)	A20064	candidate-agrees
+bemsh/work-03.be	204	17711	R	СЧ	СЧ '245'(М1)	WORK03	1	245	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20071	PSUP	A20071-A17624(М1)	A20071	candidate-agrees
+bemsh/work-03.be	206	17712	R	И	И '175'(М1)	WORK03	1	175	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20021	PSUP	A20021-A17624(М1)	A20021	candidate-agrees
+bemsh/work-03.be	207	17713	L	ЗП	ЗП '237'(М1)	WORK03	1	237	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20063	PSUP	A20063-A17624(М1)	A20063	candidate-agrees
+bemsh/work-03.be	208	17713	R	СЧ	СЧ '245'(М1)	WORK03	1	245	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20071	PSUP	A20071-A17624(М1)	A20071	candidate-agrees
+bemsh/work-03.be	210	17714	R	ЗП	ЗП '242'(М1)	WORK03	1	242	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20066	PSUP	A20066-A17624(М1)	A20066	candidate-agrees
+bemsh/work-03.be	211	17715	L	СЧ	СЧ '246'(М1)	WORK03	1	246	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20072	PSUP	A20072-A17624(М1)	A20072	candidate-agrees
+bemsh/work-03.be	212	17715	R	НТЖ	НТЖ '202'(М1)	WORK03	1	202	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20026	PSUP	A20026-A17624(М1)	A20026	candidate-agrees
+bemsh/work-03.be	213	17716	L	ЗП	ЗП '243'(М1)	WORK03	1	243	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20067	PSUP	A20067-A17624(М1)	A20067	candidate-agrees
+bemsh/work-03.be	216	17717	L	СЧ	A17717 СЧ '164'(М1)	WORK03	1	164	memory	17624:42	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20010	PSUP	A20010-A17624(М1)	A20010	candidate-agrees
+bemsh/work-03.be	217	17717	R	ЗП	ЗП '237'(М1)	WORK03	1	237	memory	17624:42	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20063	PSUP	A20063-A17624(М1)	A20063	candidate-agrees
+bemsh/work-03.be	220	17720	R	ЗП	ЗП '242'(М1)	WORK03	1	242	memory	17624:42	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20066	PSUP	A20066-A17624(М1)	A20066	candidate-agrees
+bemsh/work-03.be	221	17721	L	ЗП	ЗП '240'(М1)	WORK03	1	240	memory	17624:42	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20064	PSUP	A20064-A17624(М1)	A20064	candidate-agrees
+bemsh/work-03.be	222	17721	R	ЗП	ЗП '241'(М1)	WORK03	1	241	memory	17624:42	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20065	PSUP	A20065-A17624(М1)	A20065	candidate-agrees
+bemsh/work-03.be	224	17722	L	СЧ	A17722 СЧ '242'(М1)	WORK03	1	242	memory	17624:294	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20066	PSUP	A20066-A17624(М1)	A20066	candidate-agrees
+bemsh/work-03.be	226	17723	L	СЧ	СЧ '242'(М1)	WORK03	1	242	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20066	PSUP	A20066-A17624(М1)	A20066	candidate-agrees
+bemsh/work-03.be	227	17723	R	НТЖ	НТЖ '164'(М1)	WORK03	1	164	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20010	PSUP	A20010-A17624(М1)	A20010	candidate-agrees
+bemsh/work-03.be	229	17724	R	СЧ	СЧ '243'(М1)	WORK03	1	243	memory	17624:25	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20067	PSUP	A20067-A17624(М1)	A20067	candidate-agrees
+bemsh/work-03.be	234	17726	R	И	И '171'(М1)	WORK03	1	171	memory	17624:156	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20015	PSUP	A20015-A17624(М1)	A20015	candidate-agrees
+bemsh/work-03.be	235	17727	L	НТЖ	НТЖ '243'(М1)	WORK03	1	243	memory	17624:156	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20067	PSUP	A20067-A17624(М1)	A20067	candidate-agrees
+bemsh/work-03.be	238	17730	L	СЧ	A17730 СЧ '237'(М1)	WORK03	1	237	memory	17624:294	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20063	PSUP	A20063-A17624(М1)	A20063	candidate-agrees
+bemsh/work-03.be	240	17731	L	СЧ	СЧ '233'(М1)	WORK03	1	233	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	241	17731	R	СЛ	СЛ '240'(М1)	WORK03	1	240	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20064	PSUP	A20064-A17624(М1)	A20064	candidate-agrees
+bemsh/work-03.be	242	17732	L	ЗП	ЗП '233'(М1)	WORK03	1	233	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	243	17732	R	ВЧ	ВЧ '234'(М1)	WORK03	1	234	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20060	PSUP	A20060-A17624(М1)	A20060	candidate-agrees
+bemsh/work-03.be	245	17733	R	СЧ	СЧ '233'(М1)	WORK03	1	233	memory	17624:130	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	246	17734	L	ЗП	ЗП '234'(М1)	WORK03	1	234	memory	17624:130	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20060	PSUP	A20060-A17624(М1)	A20060	candidate-agrees
+bemsh/work-03.be	248	17735	L	СЧ	A17735 СЧ '233'(М1)	WORK03	1	233	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	249	17735	R	ВЧ	ВЧ '241'(М1)	WORK03	1	241	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20065	PSUP	A20065-A17624(М1)	A20065	candidate-agrees
+bemsh/work-03.be	250	17736	L	ЗП	ЗП '233'(М1)	WORK03	1	233	memory	17624:181	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	254	17740	L	СЧ	A17740 СЧ '234'(М1)	WORK03	1	234	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20060	PSUP	A20060-A17624(М1)	A20060	candidate-agrees
+bemsh/work-03.be	255	17740	R	ВЧ	ВЧ '233'(М1)	WORK03	1	233	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20057	PSUP	A20057-A17624(М1)	A20057	candidate-agrees
+bemsh/work-03.be	259	17742	R	НТЖ	НТЖ '203'(М1)	WORK03	1	203	memory	17624:60	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20027	PSUP	A20027-A17624(М1)	A20027	candidate-agrees
+bemsh/work-03.be	263	17744	L	СЧ	A17744 СЧ '240'(М1)	WORK03	1	240	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20064	PSUP	A20064-A17624(М1)	A20064	candidate-agrees
+bemsh/work-03.be	266	17745	R	НТЖ	НТЖ '165'(М1)	WORK03	1	165	memory			17624	20011	PSUP	A20011-A17624(М1)	A20011	candidate-unobserved
+bemsh/work-03.be	270	17747	L	СЧ	A17747 СЧ '234'(М1)	WORK03	1	234	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20060	PSUP	A20060-A17624(М1)	A20060	candidate-agrees
+bemsh/work-03.be	272	17750	L	МОД	МОД '236'(М1)	WORK03	1	236	memory	17624:113	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/work-03.be	278	17753	L	СЧ	СЧ '241'(М1)	WORK03	1	241	memory	17624:91	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20065	PSUP	A20065-A17624(М1)	A20065	candidate-agrees
+bemsh/work-03.be	281	17754	R	НТЖ	НТЖ '203'(М1)	WORK03	1	203	memory			17624	20027	PSUP	A20027-A17624(М1)	A20027	candidate-unobserved
+bemsh/work-03.be	285	17756	L	СЧ	A17756 СЧ '235'(М1)	WORK03	1	235	memory	17624:22	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20061	PSUP	A20061-A17624(М1)	A20061	candidate-agrees
+bemsh/work-03.be	304	17766	R	НТЖ	НТЖ '205'(М1)	WORK03	1	205	memory	17624:173	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20031	PSUP	A20031-A17624(М1)	A20031	candidate-agrees
+bemsh/work-03.be	308	17770	R	НТЖ	НТЖ '205'(М1)	WORK03	1	205	memory	17624:173	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20031	PSUP	A20031-A17624(М1)	A20031	candidate-agrees
+bemsh/work-03.be	310	17771	R	СЧ	СЧ '235'(М1)	WORK03	1	235	memory	17624:173	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20061	PSUP	A20061-A17624(М1)	A20061	candidate-agrees
+bemsh/work-03.be	311	17772	L	СЛЦ	СЛЦ '164'(М1)	WORK03	1	164	memory	17624:173	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20010	PSUP	A20010-A17624(М1)	A20010	candidate-agrees
+bemsh/work-03.be	312	17772	R	ЗП	ЗП '235'(М1)	WORK03	1	235	memory	17624:173	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17624	20061	PSUP	A20061-A17624(М1)	A20061	candidate-agrees
+bemsh/supervisor.be	327	20200	R	Э71	Э71 '146'(М10)	PSUP	10	146	service	20170:99	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	339	20205	R	Э71	Э71 '174'(М10)	PSUP	10	174	service	20170:373	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	344	20207	R	Э71	Э71 '146'(М10)	PSUP	10	146	service	20170:372	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	372	20224	R	Э64	Э64 '151'(М10)	PSUP	10	151	service								service
+bemsh/supervisor.be	394	20241	L	МОДА	A20241 МОДА '155'(М10)	PSUP	10	155	modifier								modifier
+bemsh/supervisor.be	396	20242	L	МОДА	МОДА '250'(М10)	PSUP	10	250	modifier								modifier
+bemsh/supervisor.be	409	20250	R	Э64	Э64 '153'(М10)	PSUP	10	153	service								service
+bemsh/supervisor.be	415	20252	R	Э71	Э71 '146'(М10)	PSUP	10	146	service	20170:149	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	424	20256	R	Э71	Э71 '177'(М10)	PSUP	10	177	service	20170:251	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/characters.be	488	21651	L	ЗП	ЗП '374'(М1)	PCHAR	1	374	memory								unobserved
+bemsh/characters.be	489	21651	R	ЗП	ЗП '375'(М1)	PCHAR	1	375	memory								unobserved
+bemsh/characters.be	491	21652	R	И	И '350'(М1)	PCHAR	1	350	memory								unobserved
+bemsh/characters.be	493	21653	R	СЧ	СЧ '374'(М1)	PCHAR	1	374	memory								unobserved
+bemsh/characters.be	497	21655	R	СЧ	СЧ '374'(М1)	PCHAR	1	374	memory								unobserved
+bemsh/characters.be	498	21656	L	И	И '351'(М1)	PCHAR	1	351	memory								unobserved
+bemsh/characters.be	499	21656	R	НТЖ	НТЖ '352'(М1)	PCHAR	1	352	memory								unobserved
+bemsh/characters.be	501	21657	R	СЧ	СЧ '375'(М1)	PCHAR	1	375	memory								unobserved
+bemsh/characters.be	719	22027	R	И	И '350'(М1)	PCHAR	1	350	memory								unobserved
+bemsh/characters.be	731	22035	R	ЗП	ЗП '376'(М1)	PCHAR	1	376	memory								unobserved
+bemsh/characters.be	734	22037	L	И	И '364'(М1)	PCHAR	1	364	memory								unobserved
+bemsh/characters.be	739	22041	L	СЧ	СЧ '365'(М1)	PCHAR	1	365	memory								unobserved
+bemsh/characters.be	740	22041	R	ЗП	ЗП '376'(М1)	PCHAR	1	376	memory								unobserved
+bemsh/characters.be	742	22042	R	И	И '366'(М1)	PCHAR	1	366	memory								unobserved
+bemsh/characters.be	1424	22652	R	МОДА	МОДА '207'(М14)	PCHAR	14	207	modifier								modifier
+bemsh/characters.be	1459	22673	R	МОДА	МОДА '230'(М14)	PCHAR	14	230	modifier								modifier
+bemsh/library.be	170	24107	L	МОДА	МОДА '110'(М14)	PLIB	14	110	modifier								modifier
+bemsh/library.be	261	24163	L	МОДА	МОДА '173'(М14)	PLIB	14	173	modifier								modifier
+bemsh/library.be	301	24206	R	СЛИА	СЛИА '175'(М17)	PLIB	17	175	immediate								immediate
+bemsh/library.be	334	24226	R	ЗП	ЗП '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	343	24233	L	ЗП	ЗП '172'(М13)	PLIB	13	172	memory								unobserved
+bemsh/library.be	344	24233	R	МОД	МОД '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	348	24235	R	СЧ	СЧ '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	350	24236	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	351	24237	L	СЧ	СЧ '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	354	24240	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	357	24241	R	СЛИА	СЛИА '172'(М16)	PLIB	16	172	immediate								immediate
+bemsh/library.be	363	24244	R	ЗП	ЗП '174'(М13)	PLIB	13	174	memory								unobserved
+bemsh/library.be	364	24245	L	МОД	МОД '174'(М13)	PLIB	13	174	memory								unobserved
+bemsh/library.be	373	24251	R	ЗП	ЗП '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	374	24252	L	МОД	МОД '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	379	24254	R	СЧ	СЧ '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	381	24255	R	ЗП	ЗП '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	382	24256	L	МОД	МОД '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	387	24260	L	СЧ	СЧ '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	389	24261	L	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	390	24261	R	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	392	24262	R	СЧ	СЧ '173'(М13)	PLIB	13	173	memory								unobserved
+bemsh/library.be	395	24264	L	МОД	МОД '174'(М13)	PLIB	13	174	memory								unobserved
+bemsh/library.be	400	24266	R	СЧ	СЧ '174'(М13)	PLIB	13	174	memory								unobserved
+bemsh/library.be	402	24267	R	ЗП	ЗП '174'(М13)	PLIB	13	174	memory								unobserved
+bemsh/library.be	412	24274	R	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	418	24277	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	420	24300	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	421	24300	R	ВЧ	ВЧ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	422	24301	L	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	429	24304	R	НТЖ	НТЖ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	447	24316	L	СЧ	A24316 СЧ '752'(М14)	PLIB	14	752	memory								unobserved
+bemsh/library.be	456	24322	L	СЧ	СЧ '717'(М14)	PLIB	14	717	memory								unobserved
+bemsh/library.be	459	24323	R	И	И '753'(М14)	PLIB	14	753	memory								unobserved
+bemsh/library.be	462	24325	L	СЧ	СЧ '754'(М14)	PLIB	14	754	memory								unobserved
+bemsh/library.be	464	24326	L	И	И '746'(М14)	PLIB	14	746	memory								unobserved
+bemsh/library.be	468	24330	L	И	И '755'(М14)	PLIB	14	755	memory								unobserved
+bemsh/library.be	470	24331	L	СЧ	СЧ '756'(М14)	PLIB	14	756	memory								unobserved
+bemsh/library.be	472	24332	L	И	И '757'(М14)	PLIB	14	757	memory								unobserved
+bemsh/library.be	483	24337	R	СЧ	СЧ '750'(М14)	PLIB	14	750	memory								unobserved
+bemsh/library.be	489	24342	L	МОДА	МОДА '135'(М14)	PLIB	14	135	modifier								modifier
+bemsh/library.be	491	24343	L	СЧ	СЧ '751'(М14)	PLIB	14	751	memory								unobserved
+bemsh/library.be	499	24347	L	МОДА	МОДА '137'(М14)	PLIB	14	137	modifier								modifier
+bemsh/library.be	504	24351	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	510	24354	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	515	24357	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	518	24360	L	МОДА	МОДА '760'(М14)	PLIB	14	760	modifier								modifier
+bemsh/library.be	525	24363	R	МОДА	МОДА '154'(М14)	PLIB	14	154	modifier								modifier
+bemsh/library.be	532	24367	L	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	533	24367	R	МОДА	МОДА '167'(М14)	PLIB	14	167	modifier								modifier
+bemsh/library.be	538	24372	L	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	539	24372	R	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	540	24373	L	ВЧ	ВЧ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	541	24373	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	547	24376	R	НТЖ	НТЖ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	553	24401	L	СЧ	A24401 СЧ '717'(М14)	PLIB	14	717	memory								unobserved
+bemsh/library.be	556	24402	R	И	И '753'(М14)	PLIB	14	753	memory								unobserved
+bemsh/library.be	560	24404	R	И	И '755'(М14)	PLIB	14	755	memory								unobserved
+bemsh/library.be	562	24405	R	СЧ	СЧ '756'(М14)	PLIB	14	756	memory								unobserved
+bemsh/library.be	564	24406	R	И	И '757'(М14)	PLIB	14	757	memory								unobserved
+bemsh/library.be	575	24414	L	СЧ	СЧ '750'(М14)	PLIB	14	750	memory								unobserved
+bemsh/library.be	581	24417	L	МОДА	МОДА '212'(М14)	PLIB	14	212	modifier								modifier
+bemsh/library.be	584	24420	L	СЧ	СЧ '751'(М14)	PLIB	14	751	memory								unobserved
+bemsh/library.be	592	24424	L	МОДА	МОДА '214'(М14)	PLIB	14	214	modifier								modifier
+bemsh/library.be	596	24426	L	УИА	УИА '111'(М15)	PLIB	15	111	immediate								immediate
+bemsh/library.be	609	24435	L	СЧ	A24435 СЧ '752'(М14)	PLIB	14	752	memory								unobserved
+bemsh/library.be	612	24436	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	618	24441	L	СЧ	СЧ '717'(М14)	PLIB	14	717	memory								unobserved
+bemsh/library.be	620	24442	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	621	24442	R	И	И '753'(М14)	PLIB	14	753	memory								unobserved
+bemsh/library.be	622	24443	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	623	24443	R	ЗП	ЗП '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	624	24444	L	СЧ	СЧ '754'(М14)	PLIB	14	754	memory								unobserved
+bemsh/library.be	625	24444	R	НТЖ	НТЖ '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	626	24445	L	И	И '746'(М14)	PLIB	14	746	memory								unobserved
+bemsh/library.be	627	24445	R	НТЖ	НТЖ '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	628	24446	L	ЗП	ЗП '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	629	24446	R	СЧ	СЧ '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	630	24447	L	И	И '755'(М14)	PLIB	14	755	memory								unobserved
+bemsh/library.be	631	24447	R	ЗП	ЗП '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	632	24450	L	СЧ	СЧ '756'(М14)	PLIB	14	756	memory								unobserved
+bemsh/library.be	633	24450	R	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	634	24451	L	И	И '757'(М14)	PLIB	14	757	memory								unobserved
+bemsh/library.be	635	24451	R	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	636	24452	L	ЗП	ЗП '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	638	24453	L	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	645	24456	R	СЧ	СЧ '750'(М14)	PLIB	14	750	memory								unobserved
+bemsh/library.be	651	24461	L	МОДА	МОДА '254'(М14)	PLIB	14	254	modifier								modifier
+bemsh/library.be	653	24462	L	СЧ	СЧ '751'(М14)	PLIB	14	751	memory								unobserved
+bemsh/library.be	656	24463	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	661	24466	L	МОДА	МОДА '256'(М14)	PLIB	14	256	modifier								modifier
+bemsh/library.be	665	24470	L	СЧ	СЧ '113'(М13)	PLIB	13	113	memory								unobserved
+bemsh/library.be	666	24470	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	669	24472	L	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	672	24473	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	674	24474	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	677	24476	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	679	24477	L	МОДА	МОДА '761'(М14)	PLIB	14	761	modifier								modifier
+bemsh/library.be	687	24502	R	МОДА	МОДА '273'(М14)	PLIB	14	273	modifier								modifier
+bemsh/library.be	694	24506	L	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	695	24506	R	МОДА	МОДА '306'(М14)	PLIB	14	306	modifier								modifier
+bemsh/library.be	700	24511	L	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	701	24511	R	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	702	24512	L	ВЧ	ВЧ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	703	24512	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	704	24513	L	УИА	УИА '130'(М16)	PLIB	16	130	immediate								immediate
+bemsh/library.be	709	24515	R	НТЖ	НТЖ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	715	24520	L	СЧ	A24520 СЧ '717'(М14)	PLIB	14	717	memory								unobserved
+bemsh/library.be	717	24521	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	718	24521	R	И	И '753'(М14)	PLIB	14	753	memory								unobserved
+bemsh/library.be	719	24522	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	720	24522	R	ЗП	ЗП '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	721	24523	L	СЧ	СЧ '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	722	24523	R	И	И '755'(М14)	PLIB	14	755	memory								unobserved
+bemsh/library.be	723	24524	L	ЗП	ЗП '125'(М13)	PLIB	13	125	memory								unobserved
+bemsh/library.be	724	24524	R	СЧ	СЧ '756'(М14)	PLIB	14	756	memory								unobserved
+bemsh/library.be	725	24525	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	726	24525	R	И	И '757'(М14)	PLIB	14	757	memory								unobserved
+bemsh/library.be	727	24526	L	НТЖ	НТЖ '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	728	24526	R	ЗП	ЗП '123'(М13)	PLIB	13	123	memory								unobserved
+bemsh/library.be	730	24527	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	734	24531	R	СЛИА	СЛИА '130'(М16)	PLIB	16	130	immediate								immediate
+bemsh/library.be	737	24533	L	СЧ	СЧ '750'(М14)	PLIB	14	750	memory								unobserved
+bemsh/library.be	743	24536	L	МОДА	МОДА '331'(М14)	PLIB	14	331	modifier								modifier
+bemsh/library.be	745	24537	L	СЧ	СЧ '751'(М14)	PLIB	14	751	memory								unobserved
+bemsh/library.be	749	24540	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	754	24543	L	МОДА	МОДА '333'(М14)	PLIB	14	333	modifier								modifier
+bemsh/library.be	759	24545	R	ЗП	ЗП '166'(М13)	PLIB	13	166	memory								unobserved
+bemsh/library.be	761	24546	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	767	24551	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	772	24554	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	775	24555	R	СЛИА	СЛИА '166'(М16)	PLIB	16	166	immediate								immediate
+bemsh/library.be	782	24560	R	МОДА	МОДА '351'(М14)	PLIB	14	351	modifier								modifier
+bemsh/library.be	789	24564	L	СЧ	СЧ '762'(М14)	PLIB	14	762	memory								unobserved
+bemsh/library.be	796	24567	R	МОДА	МОДА '357'(М14)	PLIB	14	357	modifier								modifier
+bemsh/library.be	806	24574	R	СЧ	СЧ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	807	24575	L	ЗП	ЗП '166'(М13)	PLIB	13	166	memory								unobserved
+bemsh/library.be	810	24576	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	817	24601	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	822	24604	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	825	24605	R	СЛИА	СЛИА '166'(М16)	PLIB	16	166	immediate								immediate
+bemsh/library.be	832	24611	L	НТЖ	НТЖ '717'(М14)	PLIB	14	717	memory								unobserved
+bemsh/library.be	835	24612	R	И	И '763'(М14)	PLIB	14	763	memory								unobserved
+bemsh/library.be	837	24613	R	НТЖ	НТЖ '764'(М14)	PLIB	14	764	memory								unobserved
+bemsh/library.be	842	24616	L	СЧ	СЧ '762'(М14)	PLIB	14	762	memory								unobserved
+bemsh/library.be	849	24621	L	МОДА	МОДА '411'(М14)	PLIB	14	411	modifier								modifier
+bemsh/library.be	852	24623	L	СЧ	A24623 СЧ '166'(М13)	PLIB	13	166	memory								unobserved
+bemsh/library.be	853	24623	R	СЛ	СЛ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	854	24624	L	ЗП	ЗП '166'(М13)	PLIB	13	166	memory								unobserved
+bemsh/library.be	861	24627	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	862	24630	L	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	868	24633	L	СЛЦ	СЛЦ '747'(М14)	PLIB	14	747	memory								unobserved
+bemsh/library.be	869	24633	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	879	24640	L	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	887	24644	L	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	907	24656	L	СЛ	СЛ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	909	24657	L	СЧ	СЧ '765'(М14)	PLIB	14	765	memory								unobserved
+bemsh/library.be	912	24660	L	СЧ	СЧ '113'(М13)	PLIB	13	113	memory								unobserved
+bemsh/library.be	913	24660	R	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	916	24662	L	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	919	24663	R	ЗП	ЗП '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	921	24664	R	СЛИА	СЛИА '111'(М16)	PLIB	16	111	immediate								immediate
+bemsh/library.be	924	24666	L	СЧ	СЧ '171'(М13)	PLIB	13	171	memory								unobserved
+bemsh/library.be	931	24671	R	МОДА	МОДА '462'(М14)	PLIB	14	462	modifier								modifier
+bemsh/library.be	937	24674	R	НТЖ	НТЖ '736'(М14)	PLIB	14	736	memory								unobserved
+bemsh/library.be	952	24704	L	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	960	24710	L	И	И '745'(М14)	PLIB	14	745	memory								unobserved
+bemsh/library.be	962	24711	L	ЗП	ЗП '170'(М13)	PLIB	13	170	memory								unobserved
+bemsh/library.be	965	24712	R	ЗП	ЗП '170'(М13)	PLIB	13	170	memory								unobserved
+bemsh/library.be	967	24713	R	ЗП	ЗП '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	968	24714	L	СЧ	СЧ '124'(М13)	PLIB	13	124	memory								unobserved
+bemsh/library.be	970	24715	L	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	972	24716	L	УИА	УИА '111'(М4)	PLIB	4	111	immediate								immediate
+bemsh/library.be	975	24717	R	И	И '766'(М14)	PLIB	14	766	memory								unobserved
+bemsh/library.be	983	24723	L	И	И '746'(М14)	PLIB	14	746	memory								unobserved
+bemsh/library.be	995	24731	L	И	И '734'(М14)	PLIB	14	734	memory								unobserved
+bemsh/library.be	996	24731	R	УМН	УМН '767'(М14)	PLIB	14	767	memory								unobserved
+bemsh/library.be	1000	24733	R	И	И '770'(М14)	PLIB	14	770	memory								unobserved
+bemsh/library.be	1003	24735	L	СЧ	СЧ '771'(М14)	PLIB	14	771	memory								unobserved
+bemsh/library.be	1008	24737	R	И	И '744'(М14)	PLIB	14	744	memory								unobserved
+bemsh/library.be	1010	24740	L	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	1012	24741	L	НТЖ	НТЖ '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1013	24741	R	И	И '772'(М14)	PLIB	14	772	memory								unobserved
+bemsh/library.be	1014	24742	L	НТЖ	НТЖ '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1015	24742	R	ЗП	ЗП '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1016	24743	L	СЧ	СЧ '124'(М13)	PLIB	13	124	memory								unobserved
+bemsh/library.be	1017	24743	R	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	1018	24744	L	НТЖ	НТЖ '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1019	24744	R	И	И '723'(М14)	PLIB	14	723	memory								unobserved
+bemsh/library.be	1020	24745	L	НТЖ	НТЖ '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1021	24745	R	ЗП	ЗП '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1022	24746	L	СЧ	СЧ '167'(М13)	PLIB	13	167	memory								unobserved
+bemsh/library.be	1031	24752	R	СЧ	СЧ '170'(М13)	PLIB	13	170	memory								unobserved
+bemsh/compiler3.be	285	25600	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	289	25602	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	293	25604	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	297	25606	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	301	25610	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	305	25612	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	309	25614	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	313	25616	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	322	25622	L	СЧ	СЧ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	338	25632	L	И	И '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	346	25636	L	РЗБ	РЗБ '100'(М4)	PCMP3	4	100	memory								unobserved
+bemsh/compiler3.be	929	26306	L	И	И '547'(М14)	PCMP3	14	547	memory								unobserved
+bemsh/compiler3.be	937	26312	L	ВЧ	ВЧ '553'(М14)	PCMP3	14	553	memory								unobserved
+bemsh/compiler3.be	941	26314	L	И	И '554'(М14)	PCMP3	14	554	memory								unobserved
+bemsh/compiler3.be	1185	26504	L	И	И '347'(М14)	PCMP3	14	347	memory								unobserved
+bemsh/compiler3.be	1189	26506	L	И	И '342'(М14)	PCMP3	14	342	memory								unobserved
+bemsh/compiler3.be	1190	26506	R	ИЛИ	ИЛИ '353'(М14)	PCMP3	14	353	memory								unobserved
+bemsh/compiler3.be	1194	26510	R	И	И '337'(М14)	PCMP3	14	337	memory								unobserved
+bemsh/compiler3.be	1195	26511	L	НТЖ	НТЖ '340'(М14)	PCMP3	14	340	memory								unobserved
+bemsh/compiler3.be	1200	26513	R	И	И '341'(М14)	PCMP3	14	341	memory								unobserved
+bemsh/compiler3.be	1208	26517	R	И	И '342'(М14)	PCMP3	14	342	memory								unobserved
+bemsh/compiler3.be	1215	26522	R	И	И '353'(М14)	PCMP3	14	353	memory								unobserved
+bemsh/compiler3.be	1217	26523	R	НТЖ	НТЖ '354'(М14)	PCMP3	14	354	memory								unobserved
+bemsh/compiler3.be	1220	26525	L	И	И '341'(М14)	PCMP3	14	341	memory								unobserved
+bemsh/compiler3.be	1223	26526	R	И	И '341'(М14)	PCMP3	14	341	memory								unobserved
+bemsh/compiler3.be	1226	26530	L	И	И '341'(М14)	PCMP3	14	341	memory								unobserved
+bemsh/compiler3.be	1232	26533	L	И	И '341'(М14)	PCMP3	14	341	memory								unobserved
+bemsh/compiler3.be	1825	27206	L	МОДА	МОДА '172'(М14)	PCMP3	14	172	modifier								modifier
+bemsh/compiler3.be	2063	27412	L	МОДА	МОДА '256'(М14)	PCMP3	14	256	modifier								modifier
+bemsh/compiler3.be	2309	27726	L	НТЖ	НТЖ '414'(М14)	PCMP3	14	414	memory			27720	30334	PDATA2	A30334-A27720(М14)	A30334	candidate-unobserved
+bemsh/compiler3.be	2315	27731	L	И	И '415'(М14)	PCMP3	14	415	memory			27720	30335	PDATA2	A30335-A27720(М14)	A30335	candidate-unobserved
+bemsh/compiler3.be	2316	27731	R	НТЖ	НТЖ '416'(М14)	PCMP3	14	416	memory			27720	30336	PDATA2	A30336-A27720(М14)	A30336	candidate-unobserved
+bemsh/compiler3.be	2324	27736	L	НТЖ	НТЖ '414'(М14)	PCMP3	14	414	memory			27720	30334	PDATA2	A30334-A27720(М14)	A30334	candidate-unobserved
+bemsh/compiler3.be	2330	27740	R	И	И '417'(М14)	PCMP3	14	417	memory			27720	30337	PDATA2	A30337-A27720(М14)	A30337	candidate-unobserved
+bemsh/compiler3.be	2337	27744	L	И	И '420'(М14)	PCMP3	14	420	memory			27720	30340	PDATA2	A30340-A27720(М14)	A30340	candidate-unobserved
+bemsh/compiler3.be	2346	27751	L	И	И '421'(М14)	PCMP3	14	421	memory			27720	30341	PDATA2	A30341-A27720(М14)	A30341	candidate-unobserved
+bemsh/compiler3.be	2369	27764	L	И	И '422'(М14)	PCMP3	14	422	memory			27720	30342	PDATA2	A30342-A27720(М14)	A30342	candidate-unobserved
+bemsh/compiler3.be	2372	27765	R	НТЖ	НТЖ '416'(М14)	PCMP3	14	416	memory			27720	30336	PDATA2	A30336-A27720(М14)	A30336	candidate-unobserved
+bemsh/compiler3.be	2375	27767	L	ВЧОБ	ВЧОБ '417'(М14)	PCMP3	14	417	memory			27720	30337	PDATA2	A30337-A27720(М14)	A30337	candidate-unobserved
+bemsh/compiler3.be	2380	27771	R	И	И '423'(М14)	PCMP3	14	423	memory			27720	30343	PDATA2	A30343-A27720(М14)	A30343	candidate-unobserved
+bemsh/compiler3.be	2383	27773	L	И	И '417'(М14)	PCMP3	14	417	memory			27720	30337	PDATA2	A30337-A27720(М14)	A30337	candidate-unobserved
+bemsh/resident2.be	304	30211	L	И	И '213'(М14)	PDATA2	14	213	memory								unobserved
+bemsh/resident2.be	305	30211	R	И	И '215'(М14)	PDATA2	14	215	memory								unobserved
+bemsh/resident2.be	310	30214	L	ВЧОБ	ВЧОБ '226'(М14)	PDATA2	14	226	memory								unobserved
+bemsh/resident2.be	314	30216	L	ВЧ	ВЧ '226'(М14)	PDATA2	14	226	memory								unobserved
+bemsh/resident2.be	316	30217	L	СЧ	СЧ '227'(М14)	PDATA2	14	227	memory								unobserved
+bemsh/resident2.be	331	30226	L	СЧ	СЧ '223'(М14)	PDATA2	14	223	memory								unobserved
+bemsh/resident2.be	336	30230	R	И	И '222'(М14)	PDATA2	14	222	memory								unobserved
+bemsh/resident2.be	341	30233	L	СЧ	СЧ '226'(М14)	PDATA2	14	226	memory								unobserved
+bemsh/resident2.be	346	30235	R	И	И '207'(М14)	PDATA2	14	207	memory								unobserved
+bemsh/resident2.be	352	30240	L	СЧ	СЧ '226'(М14)	PDATA2	14	226	memory								unobserved
+bemsh/resident2.be	418	30301	L	МОДА	МОДА '153'(М14)	PDATA2	14	153	modifier								modifier
+bemsh/resident2.be	435	30311	R	И	И '215'(М14)	PDATA2	14	215	memory								unobserved
+bemsh/resident2.be	442	30315	L	И	И '212'(М14)	PDATA2	14	212	memory								unobserved
+bemsh/resident2.be	449	30320	L	МОДА	МОДА '202'(М14)	PDATA2	14	202	modifier								modifier
+bemsh/resident2.be	456	30323	R	ВЧ	ВЧ '216'(М14)	PDATA2	14	216	memory								unobserved
+bemsh/resident2.be	1483	31517	L	МОДА	МОДА '175'(М14)	PDATA2	14	175	modifier								modifier
+bemsh/resident2.be	1589	31602	R	МОДА	МОДА '251'(М14)	PDATA2	14	251	modifier								modifier
+bemsh/resident2.be	1718	31704	L	МОДА	A31704 МОДА '356'(М14)	PDATA2	14	356	modifier								modifier
+bemsh/resident2.be	1816	31767	L	МОДА	МОДА '335'(М14)	PDATA2	14	335	modifier								modifier
+bemsh/resident2.be	2122	32351	L	СЧ	СЧ '225'(М14)	PDATA2	14	225	memory								unobserved
+bemsh/resident2.be	2134	32357	L	И	И '203'(М14)	PDATA2	14	203	memory								unobserved
+bemsh/resident2.be	2142	32362	R	И	И '221'(М14)	PDATA2	14	221	memory								unobserved
+bemsh/resident2.be	2143	32363	L	ИЛИ	ИЛИ '222'(М14)	PDATA2	14	222	memory								unobserved
+bemsh/resident2.be	2147	32365	L	И	И '217'(М14)	PDATA2	14	217	memory								unobserved
+bemsh/resident2.be	2148	32365	R	НТЖ	НТЖ '234'(М14)	PDATA2	14	234	memory								unobserved
+bemsh/resident2.be	2153	32370	L	И	И '174'(М14)	PDATA2	14	174	memory								unobserved
+bemsh/resident2.be	2161	32374	L	И	И '221'(М14)	PDATA2	14	221	memory								unobserved
+bemsh/resident2.be	2168	32377	R	И	И '222'(М14)	PDATA2	14	222	memory								unobserved
+bemsh/resident2.be	2171	32400	R	НТЖ	НТЖ '223'(М14)	PDATA2	14	223	memory								unobserved
+bemsh/resident2.be	2174	32402	L	И	И '174'(М14)	PDATA2	14	174	memory								unobserved
+bemsh/resident2.be	2177	32403	R	И	И '174'(М14)	PDATA2	14	174	memory								unobserved
+bemsh/resident2.be	2180	32405	L	И	И '174'(М14)	PDATA2	14	174	memory								unobserved
+bemsh/resident2.be	2186	32410	L	И	И '174'(М14)	PDATA2	14	174	memory								unobserved
+bemsh/resident2.be	2196	32416	L	И	И '176'(М14)	PDATA2	14	176	memory								unobserved
+bemsh/resident2.be	2212	32425	R	МОДА	МОДА '130'(М14)	PDATA2	14	130	modifier								modifier
+bemsh/resident2.be	2218	32430	R	И	И '204'(М14)	PDATA2	14	204	memory								unobserved
+bemsh/resident2.be	2224	32434	L	СЧ	A32434 СЧ '225'(М14)	PDATA2	14	225	memory								unobserved
+bemsh/resident2.be	2234	32440	R	И	И '204'(М14)	PDATA2	14	204	memory								unobserved
+bemsh/resident2.be	2239	32443	L	И	И '176'(М14)	PDATA2	14	176	memory								unobserved
+bemsh/resident2.be	2254	32452	R	МОДА	МОДА '155'(М14)	PDATA2	14	155	modifier								modifier
+bemsh/resident2.be	2260	32455	R	И	И '201'(М14)	PDATA2	14	201	memory								unobserved
+bemsh/resident2.be	2267	32461	L	СЧ	A32461 СЧ '225'(М14)	PDATA2	14	225	memory								unobserved
+bemsh/resident2.be	2276	32465	R	И	И '201'(М14)	PDATA2	14	201	memory								unobserved
+bemsh/resident2.be	2583	32731	L	МОДА	МОДА '250'(М14)	PDATA2	14	250	modifier								modifier
+bemsh/resident2.be	2595	32737	L	МОДА	МОДА '141'(М14)	PDATA2	14	141	modifier								modifier
+bemsh/resident2.be	2612	32747	L	И	И '253'(М14)	PDATA2	14	253	memory								unobserved
+bemsh/resident2.be	2613	32747	R	УМН	УМН '254'(М14)	PDATA2	14	254	memory								unobserved
+bemsh/resident2.be	2617	32751	R	И	И '255'(М14)	PDATA2	14	255	memory								unobserved
+bemsh/resident2.be	2619	32752	R	ВЧ	ВЧ '256'(М14)	PDATA2	14	256	memory								unobserved
+bemsh/resident2.be	2621	32753	R	СЧ	СЧ '257'(М14)	PDATA2	14	257	memory								unobserved
+bemsh/resident2.be	2623	32754	R	НТЖ	НТЖ '261'(М14)	PDATA2	14	261	memory								unobserved
+bemsh/resident2.be	2635	32762	L	СЛ	СЛ '253'(М14)	PDATA2	14	253	memory								unobserved
+bemsh/resident2.be	2638	32763	R	И	И '262'(М14)	PDATA2	14	262	memory								unobserved
+bemsh/resident2.be	2643	32766	L	И	И '242'(М14)	PDATA2	14	242	memory								unobserved
+bemsh/resident2.be	2645	32767	L	СЧ	СЧ '246'(М14)	PDATA2	14	246	memory								unobserved
+bemsh/resident2.be	2650	32771	R	И	И '260'(М14)	PDATA2	14	260	memory								unobserved
+bemsh/resident2.be	2655	32774	L	И	И '242'(М14)	PDATA2	14	242	memory								unobserved
+bemsh/resident2.be	2659	32776	L	И	И '237'(М14)	PDATA2	14	237	memory								unobserved

@@ -1,0 +1,985 @@
+file	line	pc	half	op	source	module	register	offset	kind	observed_bases	trace_cases	candidate_base	candidate_target	target_module	expression	new_exports	resolution
+bemsh/entry.be	230	01136	R	УИИ	УИИ '16'(М12)	PSTART	12	16	register-operation	00002:80,00004:67	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/entry.be	250	01150	L	УИИ	УИИ '16'(М12)	PSTART	12	16	register-operation	00002:10,00004:88	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/calls.be	181	03057	L	УИИ	A03057 УИИ '10'(М1)	PCALL	1	10	register-operation								register-operation
+bemsh/calls.be	215	03077	R	УИА	УИА '13'(М14)	PCALL	14	13	immediate								immediate
+bemsh/calls.be	378	03210	R	МОД	МОД '65'(М10)	PCALL	10	65	memory	03206:3849	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/calls.be	384	03213	R	СЛИ	СЛИ '11'(М12)	PCALL	12	11	register-operation								register-operation
+bemsh/calls.be	420	03233	R	МОД	МОД '64'(М10)	PCALL	10	64	memory	03206:3849	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/calls.be	474	03264	L	МОД	МОД '64'(М10)	PCALL	10	64	memory	03206:14790	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	54	03470	R	МОД	МОД '24'(М10)	PCMP1	10	24	memory	03461:64	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler1.be	110	03523	L	УИИ	УИИ '14'(М15)	PCMP1	15	14	register-operation	01006:291	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/compiler1.be	116	03526	L	УИИ	УИИ '16'(М11)	PCMP1	11	16	register-operation	63561:19,63651:33,63702:2,64146:16,64161:7,64203:4,64274:2,64341:9,64407:2,64544:1,64545:17,64630:23,65030:10,65036:30,65115:2,65131:2,65200:3,65212:15,65360:17,65411:3,65421:29,65562:3,65711:3,65723:30,65733:8,65737:1	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/compiler1.be	122	03531	L	УИИ	A03531 УИИ '14'(М15)	PCMP1	15	14	register-operation	05034:314,05151:314,17216:22	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/compiler1.be	613	04071	R	УИИ	УИИ '16'(М4)	PCMP1	4	16	register-operation	00000:217,00001:5	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/compiler2.be	230	04346	R	УИА	УИА '20'(М14)	PCMP2	14	20	immediate								immediate
+bemsh/compiler2.be	386	04455	R	МОД	МОД '36'(М13)	PCMP2	13	36	memory	04426:1195	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	456	04513	R	МОД	МОД '36'(М13)	PCMP2	13	36	memory	04426:38	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	737	04711	R	НТЖ	НТЖ '32'(М3)	PCMP2	3	32	memory	03637:574	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/compiler2.be	740	04713	L	НТЖ	НТЖ '33'(М3)	PCMP2	3	33	memory	03637:571	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/codegen.be	111	05044	R	УИИ	УИИ '13'(М16)	PCODE	16	13	register-operation	63135:1,63207:2,63270:2,63405:1,63437:2,63551:1,63555:1,63565:1,63566:1,63632:3,63637:1,63645:1,63656:1,63666:1,63702:2,63724:1,63727:1,64057:1,64135:3,64143:28,64153:2,64155:1,64166:1,64177:1,64210:1,64237:1,64257:3,64274:4,64321:13,64332:4,64336:9,64366:1,64371:1,64407:2,64414:5,64426:2,64437:1,64454:1,64460:1,64521:5,64541:4,64545:6,64572:3,64611:1,64615:6,64616:1,64657:1,64663:2,64674:3,64762:1,64771:5,65002:1,65030:6,65043:1,65072:2,65112:2,65126:10,65136:1,65157:5,65166:1,65172:4,65200:9,65235:2,65273:2,65300:1,65304:1,65305:1,65315:1,65322:3,65335:2,65354:2,65365:1,65402:1,65406:5,65410:6,65416:1,65421:2,65426:2,65445:4,65450:15,65451:2,65452:1,65472:2,65546:1,65556:1,65557:1,65563:2,65567:1,65572:1,65574:8,65575:1,65604:2,65612:1,65622:2,65641:1,65652:3,65662:2,65711:3,65722:2,65732:13,65736:22,65764:1	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/codegen.be	118	05050	L	УИИ	УИИ '12'(М11)	PCODE	11	12	register-operation	00001:402,00002:1,00003:20,00004:17,00005:96,00006:3,00010:48,00012:404,00013:23,00014:113,00015:60,00016:38,00017:125,00020:29,00021:25,00024:2	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/codegen.be	406	05271	R	СЧ	СЧ '12'(М4)	PCODE	4	12	memory	01074:4	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/codegen.be	664	05471	L	СЛИ	СЛИ '16'(М10)	PCODE	10	16	register-operation								register-operation
+bemsh/codegen.be	679	05500	L	УИИ	УИИ '16'(М10)	PCODE	10	16	register-operation	65445:1,65450:1	artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/codegen.be	682	05501	L	УИИ	A05501 УИИ '16'(М10)	PCODE	10	16	register-operation	65445:5,65450:4	artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/codegen.be	736	05532	R	Э67	Э67 '17'(М4)	PCODE	4	17	service								service
+bemsh/codegen.be	800	05570	R	УИИ	УИИ '16'(М7)	PCODE	7	16	register-operation								register-operation
+bemsh/codegen.be	813	05577	L	УИИ	УИИ '16'(М1)	PCODE	1	16	register-operation								register-operation
+bemsh/codegen.be	843	05613	L	УИИ	УИИ '16'(М1)	PCODE	1	16	register-operation								register-operation
+bemsh/codegen.be	887	05640	L	УИИ	УИИ '13'(М6)	PCODE	6	13	register-operation								register-operation
+bemsh/codegen.be	902	05647	R	СЛИА	СЛИА '60'(М14)	PCODE	14	60	immediate								immediate
+bemsh/codegen.be	909	05653	L	СЛИ	СЛИ '14'(М13)	PCODE	13	14	register-operation								register-operation
+bemsh/codegen.be	927	05663	L	СЛИ	СЛИ '13'(М15)	PCODE	15	13	register-operation								register-operation
+bemsh/codegen.be	929	05664	L	СЛИ	СЛИ '14'(М15)	PCODE	15	14	register-operation								register-operation
+bemsh/codegen.be	942	05672	R	УИИ	УИИ '12'(М16)	PCODE	16	12	register-operation								register-operation
+bemsh/codegen.be	943	05673	L	СЛИ	A05673 СЛИ '16'(М14)	PCODE	14	16	register-operation								register-operation
+bemsh/codegen.be	950	05677	L	СЛИ	СЛИ '14'(М13)	PCODE	13	14	register-operation								register-operation
+bemsh/codegen.be	1201	06134	L	УИИ	A06134 УИИ '16'(М17)	PCODE	17	16	register-operation	66020:59,66022:44,66030:2,66034:3,66035:52,66037:41,66040:15,66041:15,66042:1,66044:9,66051:8,66052:2,66053:4,66054:6,66056:7,66060:6,66065:11,66072:11,66073:1,66075:3,66104:2,66111:3,66121:2	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/reader.be	147	06427	L	УИИ	УИИ '14'(М16)	PREAD	16	14	register-operation								register-operation
+bemsh/reader.be	459	06651	R	СЛЦ	СЛЦ '71'(М13)	PREAD	13	71	memory	06600:989	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	06600	06671	READ02	A06671-A06600(М13)		candidate-agrees
+bemsh/reader.be	467	06655	L	СЛЦ	СЛЦ '71'(М13)	PREAD	13	71	memory	06600:989	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	06600	06671	READ02	A06671-A06600(М13)		candidate-agrees
+bemsh/reader-02.be	635	07333	R	УИИ	УИИ '15'(М7)	READ02	7	15	register-operation	07264:8	artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime1.be	64	07536	R	Э64	Э64 '62'(М13)	PRUN1	13	62	service	07514:5	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/runtime1.be	236	07670	R	УИИ	УИИ '16'(М17)	PRUN1	17	16	register-operation	66013:2,66015:2,66016:5,66020:4,66023:4	build/trace.quine,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime1.be	328	07740	R	УИИ	УИИ '16'(М1)	PRUN1	1	16	register-operation	00003:5,00004:3,00005:3,00006:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime2-03.be	405	10335	L	УИИ	УИИ '16'(М7)	RUN203	7	16	register-operation	00002:2	artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	495	10406	L	СЛИ	СЛИ '11'(М12)	RUN203	12	11	register-operation								register-operation
+bemsh/runtime2-03.be	598	10471	L	МОДА	A10471 МОДА '17'(М13)	RUN203	13	17	modifier	10456:5	artifacts/bemsh-operand-analysis/standard/historical.trace						modifier
+bemsh/runtime2-03.be	636	10522	L	МОДА	МОДА '17'(М13)	RUN203	13	17	modifier								modifier
+bemsh/runtime2-03.be	1031	11056	R	УИА	УИА '11'(М16)	RUN203	16	11	immediate	01713:7	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/runtime2-03.be	1042	11063	R	УИИ	УИИ '11'(М16)	RUN203	16	11	register-operation	63374:1,63540:1,63621:1,64124:1,64155:1,64166:1,64307:1	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime2-03.be	1048	11066	R	ЗП	ЗП '10'(М11)	RUN203	11	10	memory	63374:1,63540:1,63621:1,64124:1,64155:1,64166:1,64307:1	artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1090	11113	L	УИА	УИА '12'(М16)	RUN203	16	12	immediate	21031:2,64736:1,65362:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						immediate
+bemsh/runtime2-03.be	1092	11114	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1107	11123	L	ЗП	ЗП '10'(М3)	RUN203	3	10	memory	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1108	11123	R	УИИ	УИИ '10'(М3)	RUN203	3	10	register-operation	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1115	11127	L	ЗП	ЗП '11'(М3)	RUN203	3	11	memory	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1121	11132	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64760:1,65002:1,65135:1,65604:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1124	11133	R	СЧ	СЧ '11'(М3)	RUN203	3	11	memory	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1139	11142	R	СЛЦ	СЛЦ '11'(М3)	RUN203	3	11	memory	64773:1,65150:1,65200:1,65652:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1175	11164	L	УИА	A11164 УИА '10'(М16)	RUN203	16	10	immediate								immediate
+bemsh/runtime2-03.be	1177	11165	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation								register-operation
+bemsh/runtime2-03.be	1206	11203	L	УИА	УИА '14'(М16)	RUN203	16	14	immediate								immediate
+bemsh/runtime2-03.be	1208	11204	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation								register-operation
+bemsh/runtime2-03.be	1217	11210	R	Э75	Э75 '10'(М10)	RUN203	10	10	service								service
+bemsh/runtime2-03.be	1219	11211	R	Э75	Э75 '13'(М10)	RUN203	10	13	service								service
+bemsh/runtime2-03.be	1229	11216	R	Э75	Э75 '11'(М10)	RUN203	10	11	service								service
+bemsh/runtime2-03.be	1240	11223	R	Э75	Э75 '12'(М10)	RUN203	10	12	service								service
+bemsh/runtime2-03.be	1280	11247	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64706:1,64712:1,64722:1,64726:1,64736:1,64752:1,65063:1,65077:1,65113:1,65127:1,65213:1,65227:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1296	11257	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64700:1,64704:1,64714:1,64720:1,64730:1,64744:1,65055:1,65071:1,65105:1,65121:1,65205:1,65221:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1654	11562	R	УИА	УИА '11'(М16)	RUN203	16	11	immediate	02163:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						immediate
+bemsh/runtime2-03.be	1677	11576	L	ЗП	ЗП '10'(М3)	RUN203	3	10	memory	65132:1,65662:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						multiple-observed-bases
+bemsh/runtime2-03.be	1692	11605	L	УИИ	УИИ '10'(М3)	RUN203	3	10	register-operation	65132:1,65662:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1700	11611	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64774:1,65124:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/runtime2-03.be	1712	11617	L	УИИ	УИИ '10'(М16)	RUN203	16	10	register-operation	64766:1,65116:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						register-operation
+bemsh/files.be	92	12044	L	И	A12044 И '55'(М13)	PFILE	13	55	memory	12036:3	artifacts/bemsh-operand-analysis/standard/historical.trace	12036	12113	FILE02	A12113-A12036(М13)		candidate-agrees
+bemsh/files.be	93	12044	R	НТЖ	НТЖ '56'(М13)	PFILE	13	56	memory	12036:3	artifacts/bemsh-operand-analysis/standard/historical.trace	12036	12114	FILE02	A12114-A12036(М13)		candidate-agrees
+bemsh/files-02.be	210	12166	L	МОДА	A12166 МОДА '47'(М1)	FILE02	1	47	modifier	12164:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						modifier
+bemsh/files-02.be	224	12175	L	МОД	МОД '45'(М1)	FILE02	1	45	memory	12164:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/files-02.be	234	12201	R	МОД	МОД '45'(М1)	FILE02	1	45	memory	12164:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/files-02.be	253	12213	L	МОД	МОД '46'(М1)	FILE02	1	46	memory	12164:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/files-02.be	268	12221	R	МОДА	МОДА '47'(М1)	FILE02	1	47	modifier	12164:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						modifier
+bemsh/files-02.be	442	12356	R	УИИ	УИИ '11'(М3)	FILE02	3	11	register-operation								register-operation
+bemsh/files-02.be	468	12371	R	СЛИ	СЛИ '13'(М3)	FILE02	3	13	register-operation								register-operation
+bemsh/runtime4.be	272	13146	R	ЗП	ЗП '13'(М16)	PRUN4	16	13	memory								preceded-by-modifier
+bemsh/runtime4.be	371	13224	R	СЧМ	СЧМ '52'(М16)	PRUN4	16	52	memory								preceded-by-modifier
+bemsh/runtime4.be	384	13234	L	УИА	УИА '53'(М16)	PRUN4	16	53	immediate								immediate
+bemsh/runtime4.be	616	13430	R	МОД	МОД '65'(М1)	PRUN4	1	65	memory	13362:1	artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/runtime4.be	689	13472	L	УИИ	A13472 УИИ '16'(М17)	PRUN4	17	16	register-operation	66013:97,66014:38,66015:17,66016:15,66017:5,66020:2,66021:1,66022:1,66023:1,66024:1,66025:1,66026:1	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime5-02.be	50	14237	L	УИА	УИА '17'(М16)	RUN502	16	17	immediate								immediate
+bemsh/runtime5-02.be	51	14237	R	СЛИ	СЛИ '16'(М15)	RUN502	15	16	register-operation								register-operation
+bemsh/runtime5-02.be	73	14252	L	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	75	14253	L	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	76	14253	R	ЗП	ЗП '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	80	14255	R	НТЖ	НТЖ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	82	14256	R	НТЖ	НТЖ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	83	14257	L	ЗП	ЗП '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	87	14260	R	СЧ	СЧ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	89	14261	R	ЗП	ЗП '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	93	14263	R	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	94	14264	L	И	И '10'(М1)	RUN502	1	10	memory			15117	15127	PRUN6	A15127-A15117(М1)	A15127	candidate-unobserved
+bemsh/runtime5-02.be	95	14264	R	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	96	14265	L	ЗП	ЗП '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	99	14266	R	СЧ	СЧ '13'(М16)	RUN502	16	13	memory								unobserved
+bemsh/runtime5-02.be	100	14267	L	И	И '11'(М1)	RUN502	1	11	memory			15117	15130	PRUN6	A15130-A15117(М1)	A15130	candidate-unobserved
+bemsh/runtime5-02.be	101	14267	R	ЗП	ЗП '13'(М16)	RUN502	16	13	memory								unobserved
+bemsh/runtime5-02.be	106	14272	L	СЧ	СЧ '12'(М1)	RUN502	1	12	memory			15117	15131	PRUN6	A15131-A15117(М1)	A15131	candidate-unobserved
+bemsh/runtime5-02.be	114	14276	L	СЧ	СЧ '13'(М1)	RUN502	1	13	memory			15117	15132	PRUN6	A15132-A15117(М1)	A15132	candidate-unobserved
+bemsh/runtime5-02.be	136	14310	L	УИА	УИА '17'(М16)	RUN502	16	17	immediate								immediate
+bemsh/runtime5-02.be	137	14310	R	СЛИ	СЛИ '16'(М15)	RUN502	15	16	register-operation								register-operation
+bemsh/runtime5-02.be	149	14316	L	СЧ	A14316 СЧ '14'(М1)	RUN502	1	14	memory			15117	15133	PRUN6	A15133-A15117(М1)	A15133	candidate-unobserved
+bemsh/runtime5-02.be	160	14323	L	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	162	14324	L	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	163	14324	R	ЗП	ЗП '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	167	14326	R	НТЖ	НТЖ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	169	14327	R	НТЖ	НТЖ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	170	14330	L	ЗП	ЗП '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	173	14331	R	СЧ	СЧ '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	175	14332	R	ЗП	ЗП '14'(М16)	RUN502	16	14	memory								unobserved
+bemsh/runtime5-02.be	176	14333	L	СЧ	СЧ '15'(М1)	RUN502	1	15	memory			15117	15134	PRUN6	A15134-A15117(М1)	A15134	candidate-unobserved
+bemsh/runtime5-02.be	179	14334	R	ЗП	ЗП '15'(М16)	RUN502	16	15	memory								unobserved
+bemsh/runtime5-02.be	180	14335	L	СЧ	СЧ '16'(М1)	RUN502	1	16	memory			15117	15135	PRUN6	A15135-A15117(М1)	A15135	candidate-unobserved
+bemsh/runtime5-02.be	188	14340	R	И	И '17'(М1)	RUN502	1	17	memory			15117	15136	PRUN6	A15136-A15117(М1)	A15136	candidate-unobserved
+bemsh/runtime5-02.be	194	14343	R	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	195	14344	L	И	И '10'(М1)	RUN502	1	10	memory			15117	15127	PRUN6	A15127-A15117(М1)	A15127	candidate-unobserved
+bemsh/runtime5-02.be	196	14344	R	НТЖ	НТЖ '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	197	14345	L	ЗП	ЗП '12'(М16)	RUN502	16	12	memory								unobserved
+bemsh/runtime5-02.be	200	14346	R	СЧ	СЧ '13'(М16)	RUN502	16	13	memory								unobserved
+bemsh/runtime5-02.be	201	14347	L	И	И '11'(М1)	RUN502	1	11	memory			15117	15130	PRUN6	A15130-A15117(М1)	A15130	candidate-unobserved
+bemsh/runtime5-02.be	202	14347	R	ЗП	ЗП '13'(М16)	RUN502	16	13	memory								unobserved
+bemsh/runtime5-02.be	207	14352	L	СЧ	СЧ '12'(М1)	RUN502	1	12	memory			15117	15131	PRUN6	A15131-A15117(М1)	A15131	candidate-unobserved
+bemsh/runtime5-02.be	215	14356	L	СЧ	СЧ '13'(М1)	RUN502	1	13	memory			15117	15132	PRUN6	A15132-A15117(М1)	A15132	candidate-unobserved
+bemsh/runtime5-02.be	237	14370	L	И	И '17'(М1)	RUN502	1	17	memory			15117	15136	PRUN6	A15136-A15117(М1)	A15136	candidate-unobserved
+bemsh/runtime5-03.be	45	14405	L	И	И '20'(М1)	RUN503	1	20	memory			15117	15137	PRUN6	A15137-A15117(М1)	A15137	candidate-unobserved
+bemsh/runtime5-03.be	52	14411	L	И	И '21'(М1)	RUN503	1	21	memory			15117	15140	PRUN6	A15140-A15117(М1)	A15140	candidate-unobserved
+bemsh/runtime5-03.be	57	14413	R	И	И '22'(М1)	RUN503	1	22	memory			15117	15141	PRUN6	A15141-A15117(М1)	A15141	candidate-unobserved
+bemsh/runtime5-03.be	136	14462	L	СЧ	СЧ '23'(М1)	RUN503	1	23	memory			15117	15142	PRUN6	A15142-A15117(М1)	A15142	candidate-unobserved
+bemsh/runtime5-03.be	173	14503	L	СЧ	СЧ '24'(М1)	RUN503	1	24	memory			15117	15143	PRUN6	A15143-A15117(М1)	A15143	candidate-unobserved
+bemsh/runtime5-03.be	175	14504	L	СЧ	СЧ '25'(М1)	RUN503	1	25	memory			15117	15144	PRUN6	A15144-A15117(М1)	A15144	candidate-unobserved
+bemsh/runtime5-03.be	177	14505	L	СЧ	СЧ '24'(М1)	RUN503	1	24	memory			15117	15143	PRUN6	A15143-A15117(М1)	A15143	candidate-unobserved
+bemsh/runtime5-03.be	179	14506	L	СЧ	СЧ '26'(М1)	RUN503	1	26	memory			15117	15145	PRUN6	A15145-A15117(М1)	A15145	candidate-unobserved
+bemsh/runtime5-03.be	181	14507	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	183	14510	L	СЧ	СЧ '26'(М1)	RUN503	1	26	memory			15117	15145	PRUN6	A15145-A15117(М1)	A15145	candidate-unobserved
+bemsh/runtime5-03.be	185	14511	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	187	14512	L	СЧ	СЧ '30'(М1)	RUN503	1	30	memory			15117	15147	PRUN6	A15147-A15117(М1)	A15147	candidate-unobserved
+bemsh/runtime5-03.be	189	14513	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	191	14514	L	СЧ	СЧ '31'(М1)	RUN503	1	31	memory			15117	15150	PRUN6	A15150-A15117(М1)	A15150	candidate-unobserved
+bemsh/runtime5-03.be	193	14515	L	СЧ	СЧ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	195	14516	L	СЧ	СЧ '31'(М1)	RUN503	1	31	memory			15117	15150	PRUN6	A15150-A15117(М1)	A15150	candidate-unobserved
+bemsh/runtime5-03.be	201	14520	R	И	И '22'(М1)	RUN503	1	22	memory			15117	15141	PRUN6	A15141-A15117(М1)	A15141	candidate-unobserved
+bemsh/runtime5-03.be	202	14521	L	СЛ	СЛ '31'(М1)	RUN503	1	31	memory			15117	15150	PRUN6	A15150-A15117(М1)	A15150	candidate-unobserved
+bemsh/runtime5-03.be	206	14523	L	И	И '33'(М1)	RUN503	1	33	memory			15117	15152	PRUN6	A15152-A15117(М1)	A15152	candidate-unobserved
+bemsh/runtime5-03.be	210	14525	L	И	И '33'(М1)	RUN503	1	33	memory			15117	15152	PRUN6	A15152-A15117(М1)	A15152	candidate-unobserved
+bemsh/runtime5-03.be	214	14527	L	И	И '17'(М1)	RUN503	1	17	memory			15117	15136	PRUN6	A15136-A15117(М1)	A15136	candidate-unobserved
+bemsh/runtime5-03.be	215	14527	R	СЛ	СЛ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	219	14531	R	СЧ	СЧ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	226	14535	L	И	И '15'(М1)	RUN503	1	15	memory			15117	15134	PRUN6	A15134-A15117(М1)	A15134	candidate-unobserved
+bemsh/runtime5-03.be	236	14541	L	СЧ	СЧ '34'(М1)	RUN503	1	34	memory			15117	15153	PRUN6	A15153-A15117(М1)	A15153	candidate-unobserved
+bemsh/runtime5-03.be	268	14561	R	НТЖ	НТЖ '35'(М1)	RUN503	1	35	memory			15117	15154	PRUN6	A15154-A15117(М1)	A15154	candidate-unobserved
+bemsh/runtime5-03.be	269	14562	L	И	И '15'(М1)	RUN503	1	15	memory			15117	15134	PRUN6	A15134-A15117(М1)	A15134	candidate-unobserved
+bemsh/runtime5-03.be	273	14564	L	НТЖ	НТЖ '36'(М1)	RUN503	1	36	memory			15117	15155	PRUN6	A15155-A15117(М1)	A15155	candidate-unobserved
+bemsh/runtime5-03.be	275	14565	L	НТЖ	НТЖ '37'(М1)	RUN503	1	37	memory			15117	15156	PRUN6	A15156-A15117(М1)	A15156	candidate-unobserved
+bemsh/runtime5-03.be	277	14566	L	НТЖ	НТЖ '40'(М1)	RUN503	1	40	memory			15117	15157	PRUN6	A15157-A15117(М1)	A15157	candidate-unobserved
+bemsh/runtime5-03.be	284	14571	R	И	И '15'(М1)	RUN503	1	15	memory			15117	15134	PRUN6	A15134-A15117(М1)	A15134	candidate-unobserved
+bemsh/runtime5-03.be	296	14577	R	НТЖ	НТЖ '41'(М1)	RUN503	1	41	memory			15117	15160	PRUN6	A15160-A15117(М1)	A15160	candidate-unobserved
+bemsh/runtime5-03.be	306	14604	L	СЧ	СЧ '42'(М1)	RUN503	1	42	memory			15117	15161	PRUN6	A15161-A15117(М1)	A15161	candidate-unobserved
+bemsh/runtime5-03.be	314	14610	L	СЧ	A14610 СЧ '36'(М1)	RUN503	1	36	memory			15117	15155	PRUN6	A15155-A15117(М1)	A15155	candidate-unobserved
+bemsh/runtime5-03.be	321	14613	R	СЧМ	СЧМ '43'(М1)	RUN503	1	43	memory			15117	15162	PRUN6	A15162-A15117(М1)	A15162	candidate-unobserved
+bemsh/runtime5-03.be	325	14615	R	СЧМ	СЧМ '44'(М1)	RUN503	1	44	memory			15117	15163	PRUN6	A15163-A15117(М1)	A15163	candidate-unobserved
+bemsh/runtime5-03.be	329	14617	R	СЧМ	СЧМ '45'(М1)	RUN503	1	45	memory			15117	15164	PRUN6	A15164-A15117(М1)	A15164	candidate-unobserved
+bemsh/runtime5-03.be	335	14622	L	И	И '17'(М1)	RUN503	1	17	memory			15117	15136	PRUN6	A15136-A15117(М1)	A15136	candidate-unobserved
+bemsh/runtime5-03.be	336	14622	R	СЛ	СЛ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	338	14623	R	СЧ	СЧ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	342	14625	R	СЧ	СЧ '46'(М1)	RUN503	1	46	memory			15117	15165	PRUN6	A15165-A15117(М1)	A15165	candidate-unobserved
+bemsh/runtime5-03.be	349	14631	L	И	И '15'(М1)	RUN503	1	15	memory			15117	15134	PRUN6	A15134-A15117(М1)	A15134	candidate-unobserved
+bemsh/runtime5-03.be	351	14632	L	СЧ	СЧ '34'(М1)	RUN503	1	34	memory			15117	15153	PRUN6	A15153-A15117(М1)	A15153	candidate-unobserved
+bemsh/runtime5-03.be	360	14636	R	НТЖ	НТЖ '47'(М1)	RUN503	1	47	memory			15117	15166	PRUN6	A15166-A15117(М1)	A15166	candidate-unobserved
+bemsh/runtime5-03.be	366	14641	L	СЧ	A14641 СЧ '32'(М1)	RUN503	1	32	memory			15117	15151	PRUN6	A15151-A15117(М1)	A15151	candidate-unobserved
+bemsh/runtime5-03.be	368	14642	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	370	14643	L	СЧ	СЧ '30'(М1)	RUN503	1	30	memory			15117	15147	PRUN6	A15147-A15117(М1)	A15147	candidate-unobserved
+bemsh/runtime5-03.be	372	14644	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	374	14645	L	СЧ	СЧ '31'(М1)	RUN503	1	31	memory			15117	15150	PRUN6	A15150-A15117(М1)	A15150	candidate-unobserved
+bemsh/runtime5-03.be	376	14646	L	СЧ	СЧ '27'(М1)	RUN503	1	27	memory			15117	15146	PRUN6	A15146-A15117(М1)	A15146	candidate-unobserved
+bemsh/runtime5-03.be	378	14647	L	СЧ	СЧ '50'(М1)	RUN503	1	50	memory			15117	15167	PRUN6	A15167-A15117(М1)	A15167	candidate-unobserved
+bemsh/runtime5-03.be	403	14663	L	СЧ	СЧ '24'(М1)	RUN503	1	24	memory			15117	15143	PRUN6	A15143-A15117(М1)	A15143	candidate-unobserved
+bemsh/runtime5-03.be	405	14664	L	СЧ	СЧ '51'(М1)	RUN503	1	51	memory			15117	15170	PRUN6	A15170-A15117(М1)	A15170	candidate-unobserved
+bemsh/runtime5-03.be	407	14665	L	СЧ	СЧ '24'(М1)	RUN503	1	24	memory			15117	15143	PRUN6	A15143-A15117(М1)	A15143	candidate-unobserved
+bemsh/runtime5-03.be	409	14666	L	СЧ	СЧ '52'(М1)	RUN503	1	52	memory			15117	15171	PRUN6	A15171-A15117(М1)	A15171	candidate-unobserved
+bemsh/runtime5-03.be	411	14667	L	СЧ	СЧ '53'(М1)	RUN503	1	53	memory			15117	15172	PRUN6	A15172-A15117(М1)	A15172	candidate-unobserved
+bemsh/runtime5-03.be	413	14670	L	СЧ	СЧ '52'(М1)	RUN503	1	52	memory			15117	15171	PRUN6	A15171-A15117(М1)	A15171	candidate-unobserved
+bemsh/runtime5-03.be	415	14671	L	СЧ	СЧ '53'(М1)	RUN503	1	53	memory			15117	15172	PRUN6	A15172-A15117(М1)	A15172	candidate-unobserved
+bemsh/runtime5-03.be	417	14672	L	СЧ	СЧ '54'(М1)	RUN503	1	54	memory			15117	15173	PRUN6	A15173-A15117(М1)	A15173	candidate-unobserved
+bemsh/runtime5-03.be	419	14673	L	СЧ	СЧ '53'(М1)	RUN503	1	53	memory			15117	15172	PRUN6	A15172-A15117(М1)	A15172	candidate-unobserved
+bemsh/runtime5-03.be	421	14674	L	СЧ	СЧ '55'(М1)	RUN503	1	55	memory			15117	15174	PRUN6	A15174-A15117(М1)	A15174	candidate-unobserved
+bemsh/runtime5-03.be	423	14675	L	СЧ	СЧ '56'(М1)	RUN503	1	56	memory			15117	15175	PRUN6	A15175-A15117(М1)	A15175	candidate-unobserved
+bemsh/runtime5-03.be	425	14676	L	СЧ	СЧ '55'(М1)	RUN503	1	55	memory			15117	15174	PRUN6	A15174-A15117(М1)	A15174	candidate-unobserved
+bemsh/runtime5-03.be	442	14705	R	НТЖ	НТЖ '50'(М1)	RUN503	1	50	memory			15117	15167	PRUN6	A15167-A15117(М1)	A15167	candidate-unobserved
+bemsh/runtime5-03.be	444	14706	R	И	И '57'(М1)	RUN503	1	57	memory			15117	15176	PRUN6	A15176-A15117(М1)	A15176	candidate-unobserved
+bemsh/runtime5-03.be	445	14707	L	НТЖ	НТЖ '35'(М1)	RUN503	1	35	memory			15117	15154	PRUN6	A15154-A15117(М1)	A15154	candidate-unobserved
+bemsh/runtime5-03.be	478	14727	L	СЧМ	СЧМ '43'(М1)	RUN503	1	43	memory			15117	15162	PRUN6	A15162-A15117(М1)	A15162	candidate-unobserved
+bemsh/runtime5-03.be	481	14730	R	СЧМ	СЧМ '44'(М1)	RUN503	1	44	memory			15117	15163	PRUN6	A15163-A15117(М1)	A15163	candidate-unobserved
+bemsh/runtime5-03.be	485	14732	R	СЧМ	СЧМ '45'(М1)	RUN503	1	45	memory			15117	15164	PRUN6	A15164-A15117(М1)	A15164	candidate-unobserved
+bemsh/runtime5-03.be	490	14735	L	СЧ	A14735 СЧ '60'(М1)	RUN503	1	60	memory			15117	15177	PRUN6	A15177-A15117(М1)	A15177	candidate-unobserved
+bemsh/runtime5-03.be	491	14735	R	СЧМ	СЧМ '43'(М1)	RUN503	1	43	memory			15117	15162	PRUN6	A15162-A15117(М1)	A15162	candidate-unobserved
+bemsh/runtime5-03.be	495	14737	R	СЧ	СЧ '61'(М1)	RUN503	1	61	memory			15117	15200	PRUN6	A15200-A15117(М1)	A15200	candidate-unobserved
+bemsh/runtime5-03.be	497	14740	L	СЧМ	A14740 СЧМ '44'(М1)	RUN503	1	44	memory			15117	15163	PRUN6	A15163-A15117(М1)	A15163	candidate-unobserved
+bemsh/runtime5-03.be	500	14741	R	СЧ	СЧ '62'(М1)	RUN503	1	62	memory			15117	15201	PRUN6	A15201-A15117(М1)	A15201	candidate-unobserved
+bemsh/runtime5-03.be	501	14742	L	СЧМ	СЧМ '45'(М1)	RUN503	1	45	memory			15117	15164	PRUN6	A15164-A15117(М1)	A15164	candidate-unobserved
+bemsh/runtime5-03.be	504	14743	R	СЧ	СЧ '63'(М1)	RUN503	1	63	memory			15117	15202	PRUN6	A15202-A15117(М1)	A15202	candidate-unobserved
+bemsh/runtime5-03.be	506	14744	R	УИА	УИА '17'(М16)	RUN503	16	17	immediate								immediate
+bemsh/runtime5-03.be	507	14745	L	СЛИ	СЛИ '16'(М15)	RUN503	15	16	register-operation								register-operation
+bemsh/runtime5-03.be	521	14754	L	СЧ	СЧ '63'(М1)	RUN503	1	63	memory			15117	15202	PRUN6	A15202-A15117(М1)	A15202	candidate-unobserved
+bemsh/runtime5-03.be	540	14765	L	СЧ	СЧ '64'(М1)	RUN503	1	64	memory			15117	15203	PRUN6	A15203-A15117(М1)	A15203	candidate-unobserved
+bemsh/runtime5-03.be	542	14766	L	СЧ	СЧ '65'(М1)	RUN503	1	65	memory			15117	15204	PRUN6	A15204-A15117(М1)	A15204	candidate-unobserved
+bemsh/runtime5-03.be	546	14770	L	СЧ	СЧ '66'(М1)	RUN503	1	66	memory			15117	15205	PRUN6	A15205-A15117(М1)	A15205	candidate-unobserved
+bemsh/runtime5-03.be	548	14771	L	СЧ	СЧ '67'(М1)	RUN503	1	67	memory			15117	15206	PRUN6	A15206-A15117(М1)	A15206	candidate-unobserved
+bemsh/runtime5-03.be	550	14772	L	СЧ	СЧ '63'(М1)	RUN503	1	63	memory			15117	15202	PRUN6	A15202-A15117(М1)	A15202	candidate-unobserved
+bemsh/runtime5-03.be	552	14773	L	СЧ	СЧ '70'(М1)	RUN503	1	70	memory			15117	15207	PRUN6	A15207-A15117(М1)	A15207	candidate-unobserved
+bemsh/runtime5-03.be	554	14774	L	СЧ	СЧ '71'(М1)	RUN503	1	71	memory			15117	15210	PRUN6	A15210-A15117(М1)	A15210	candidate-unobserved
+bemsh/runtime6.be	952	16030	R	УИИ	УИИ '14'(М16)	PRUN6	16	14	register-operation								register-operation
+bemsh/runtime6.be	1305	16274	L	УИИ	УИИ '13'(М14)	PRUN6	14	13	register-operation	12552:1,12556:1,12560:1,12562:1,12566:2,12600:1,25600:1,25602:4,25606:4,25610:11,25612:13,25614:5,25616:22,25620:4,25622:16,25626:17,25632:9,25634:13,25636:2	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime6.be	1318	16301	L	УИИ	A16301 УИИ '13'(М14)	PRUN6	14	13	register-operation	25636:8	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime6.be	1324	16303	L	УИИ	A16303 УИИ '16'(М13)	PRUN6	13	16	register-operation	12552:1,12560:1,12600:1,25600:1,25602:3,25610:11,25612:2,25614:5,25620:4,25622:12,25626:1,25632:9,25634:13,25636:2,25640:8	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime6.be	1464	16404	R	УИА	УИА '30'(М5)	PRUN6	5	30	immediate	00000:85,06143:1138,15314:10	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/runtime6.be	1473	16411	L	СЛИА	СЛИА '10'(М5)	PRUN6	5	10	immediate	00030:1233,00040:1027,00050:744,00060:671,00070:488,00100:358	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/runtime6.be	1561	16465	L	УИИ	УИИ '16'(М3)	PRUN6	3	16	register-operation	20670:1284,63402:41,63546:46,63627:31,64132:79,64163:21,64174:1,64315:17	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/runtime6.be	1759	16622	L	УИА	УИА '77'(М4)	PRUN6	4	77	immediate	00000:1	artifacts/bemsh-operand-analysis/language/historical.trace						immediate
+bemsh/runtime6.be	1760	16622	R	УИА	УИА '50'(М5)	PRUN6	5	50	immediate	06143:1	artifacts/bemsh-operand-analysis/language/historical.trace						immediate
+bemsh/runtime6.be	1765	16625	L	УИА	УИА '75'(М4)	PRUN6	4	75	immediate	00000:1	artifacts/bemsh-operand-analysis/language/historical.trace						immediate
+bemsh/runtime6.be	1766	16625	R	УИА	УИА '15'(М5)	PRUN6	5	15	immediate	06143:1	artifacts/bemsh-operand-analysis/language/historical.trace						immediate
+bemsh/runtime6.be	1791	16641	L	УИИ	УИИ '16'(М4)	PRUN6	4	16	register-operation								register-operation
+bemsh/runtime6.be	1806	16651	L	УИА	A16651 УИА '14'(М5)	PRUN6	5	14	immediate	00000:4,06143:281,15314:33	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/work-02.be	97	17132	L	УИА	A17132 УИА '13'(М11)	WORK02	11	13	immediate	05447:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/work-02.be	302	17277	L	ЗП	ЗП '20'(М11)	WORK02	11	20	memory								preceded-by-modifier
+bemsh/work-02.be	303	17277	R	СЛИА	СЛИА '21'(М11)	WORK02	11	21	immediate	77761:663,77762:402,77763:302,77764:278,77765:234,77766:232,77767:225,77770:239,77771:229,77772:214,77773:216,77774:417,77775:89,77776:53,77777:46	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/work-02.be	314	17304	R	УИА	УИА '20'(М16)	WORK02	16	20	immediate	17353:17	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						immediate
+bemsh/work-02.be	318	17306	R	УИИ	УИИ '14'(М16)	WORK02	16	14	register-operation	64217:4,64565:1,65452:10,65546:2	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/work-02.be	520	17450	L	УИИ	A17450 УИИ '16'(М3)	WORK02	3	16	register-operation	03637:18	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/work-02.be	584	17510	R	СЧ	СЧ '76'(М10)	WORK02	10	76	memory			17472	17570	WORK03	A17570-A17472(М10)		candidate-unobserved
+bemsh/work-02.be	587	17512	L	НТЖ	НТЖ '75'(М10)	WORK02	10	75	memory			17472	17567	WORK03	A17567-A17472(М10)		candidate-unobserved
+bemsh/work-02.be	592	17514	R	УИА	УИА '17'(М14)	WORK02	14	17	immediate								immediate
+bemsh/work-02.be	621	17532	L	НТЖ	НТЖ '75'(М10)	WORK02	10	75	memory	17472:24	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17472	17567	WORK03	A17567-A17472(М10)		candidate-agrees
+bemsh/work-02.be	623	17533	L	НТЖ	НТЖ '74'(М10)	WORK02	10	74	memory	17472:24	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17472	17566	WORK03	A17566-A17472(М10)		candidate-agrees
+bemsh/work-02.be	631	17537	L	НТЖ	НТЖ '75'(М10)	WORK02	10	75	memory	17472:117	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	17472	17567	WORK03	A17567-A17472(М10)		candidate-agrees
+bemsh/work-02.be	641	17543	L	УИИ	A17543 УИИ '16'(М1)	WORK02	1	16	register-operation	02643:1,02647:1,02657:1,02663:1,63305:1,63311:1,63600:1,63650:1,63665:1,63675:1,63701:1,63712:1,63716:1,63726:1,64055:1,64136:1,64140:1,64142:1,64144:1,64150:1,64154:2,64160:1,64202:1,64320:1,64325:1,64331:1,64335:1,64361:1,64365:1,64417:1,64447:1,64453:1,64457:1,64470:7,64474:1,64500:1,64524:1,64530:1,64534:1,64544:1,64561:1,64565:1,64571:1,64610:1,64614:1,64631:1,64677:1,64736:1,64745:1,64751:1,64755:1,64761:1,64763:1,64765:1,65017:1,65020:1,65023:1,65027:1,65050:2,65054:1,65075:1,65101:1,65110:2,65114:1,65115:1,65125:1,65152:1,65156:1,65171:1,65246:1,65256:1,65257:1,65263:1,65267:1,65272:1,65273:1,65277:1,65303:1,65314:1,65357:1,65403:1,65405:1,65407:1,65413:1,65552:1,65556:1,65562:1,65615:1,65621:1,65630:1,65634:3,65640:1,65651:1,65655:1,65661:1,65723:1,65735:1,65747:1,65753:1,65755:1,65757:1,65761:1,65763:1,65767:1,65773:2	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/supervisor.be	212	20113	L	СЛИ	СЛИ '17'(М16)	PSUP	16	17	register-operation								register-operation
+bemsh/supervisor.be	290	20157	R	СЛИ	СЛИ '16'(М14)	PSUP	14	16	register-operation								register-operation
+bemsh/supervisor.be	914	20626	R	УИИ	УИИ '14'(М16)	PSUP	16	14	register-operation								register-operation
+bemsh/supervisor.be	916	20627	R	Э70	Э70 '64'(М10)	PSUP	10	64	service								service
+bemsh/supervisor.be	994	20674	R	УИИ	УИИ '14'(М16)	PSUP	16	14	register-operation	20526:4,20536:3,20550:3	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						register-operation
+bemsh/supervisor.be	1003	20700	R	Э71	Э71 '14'(М10)	PSUP	10	14	service	20674:10	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	1005	20701	R	Э71	Э71 '20'(М10)	PSUP	10	20	service	20674:10	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	1007	20702	R	Э71	Э71 '14'(М10)	PSUP	10	14	service	20674:10	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						service
+bemsh/supervisor.be	1014	20705	R	Э64	Э64 '16'(М10)	PSUP	10	16	service								service
+bemsh/supervisor-02.be	353	21164	L	МОД	МОД '37'(М1)	SUPV02	1	37	memory	21141:86	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/supervisor-02.be	468	21255	R	ЗП	ЗП '12'(М10)	SUPV02	10	12	memory	21251:2478	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	21251	21263	PCHAR	A21263-A21251(М10)	A21263	candidate-agrees
+bemsh/supervisor-02.be	471	21257	L	СЧ	СЧ '12'(М10)	SUPV02	10	12	memory	21251:2478	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace	21251	21263	PCHAR	A21263-A21251(М10)	A21263	candidate-agrees
+bemsh/characters.be	47	21267	R	СЛИ	СЛИ '14'(М16)	PCHAR	16	14	register-operation								register-operation
+bemsh/characters.be	278	21505	R	МОД	МОД '51'(М1)	PCHAR	1	51	memory	21464:2548	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/characters.be	283	21510	L	МОД	МОД '51'(М1)	PCHAR	1	51	memory	21464:2548	build/trace.quine,artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/characters.be	304	21521	R	МОД	МОД '51'(М1)	PCHAR	1	51	memory	21464:9	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace,artifacts/bemsh-operand-analysis/zone1224/historical.trace						one-observed-base
+bemsh/characters.be	362	21554	L	МОД	МОД '72'(М1)	PCHAR	1	72	memory	21536:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/characters.be	364	21555	L	МОД	МОД '72'(М1)	PCHAR	1	72	memory	21536:3	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/characters.be	395	21573	R	МОД	МОД '70'(М1)	PCHAR	1	70	memory	21536:24	artifacts/bemsh-operand-analysis/language/historical.trace,artifacts/bemsh-operand-analysis/standard/historical.trace						one-observed-base
+bemsh/characters.be	903	22250	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	904	22250	R	СЛИА	СЛИА '15'(М17)	PCHAR	17	15	immediate								immediate
+bemsh/characters.be	1008	22332	R	ЗП	ЗП '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1009	22333	L	СЧ	СЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1022	22341	L	ЗП	ЗП '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1025	22342	R	ЗП	ЗП '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1026	22343	L	СЧ	A22343 СЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1030	22345	L	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1032	22346	L	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1033	22346	R	ЗП	ЗП '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1056	22367	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	1057	22367	R	СЛИА	СЛИА '12'(М17)	PCHAR	17	12	immediate								immediate
+bemsh/characters.be	1083	22403	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1085	22404	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1086	22404	R	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1160	22450	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	1161	22450	R	СЛИА	СЛИА '16'(М17)	PCHAR	17	16	immediate								immediate
+bemsh/characters.be	1223	22507	L	ЗП	ЗП '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1231	22513	L	СЛ	СЛ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1260	22531	L	УИИ	A22531 УИИ '15'(М4)	PCHAR	4	15	register-operation								register-operation
+bemsh/characters.be	1265	22533	R	СЛИ	СЛИ '16'(М3)	PCHAR	3	16	register-operation								register-operation
+bemsh/characters.be	1304	22557	R	УМН	УМН '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1326	22572	L	УИИ	A22572 УИИ '15'(М2)	PCHAR	2	15	register-operation								register-operation
+bemsh/characters.be	1331	22574	R	СЛИ	СЛИ '16'(М3)	PCHAR	3	16	register-operation								register-operation
+bemsh/characters.be	1364	22615	R	УИИ	УИИ '15'(М2)	PCHAR	2	15	register-operation								register-operation
+bemsh/characters.be	1370	22620	L	СЛИ	СЛИ '16'(М3)	PCHAR	3	16	register-operation								register-operation
+bemsh/characters.be	1387	22630	R	ЗП	ЗП '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	1393	22633	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1400	22637	L	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1403	22640	L	УИИ	УИИ '16'(М13)	PCHAR	13	16	register-operation								register-operation
+bemsh/characters.be	1404	22640	R	СЛИА	СЛИА '11'(М16)	PCHAR	16	11	immediate								immediate
+bemsh/characters.be	1417	22647	L	ВЧ	ВЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1422	22651	R	УИИ	УИИ '15'(М4)	PCHAR	4	15	register-operation								register-operation
+bemsh/characters.be	1423	22652	L	СЧ	СЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1429	22655	L	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1430	22655	R	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1432	22656	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1433	22657	L	УИИ	УИИ '16'(М3)	PCHAR	3	16	register-operation								register-operation
+bemsh/characters.be	1439	22661	R	НТЖ	НТЖ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1447	22665	R	ВЧ	ВЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1457	22672	R	УИИ	УИИ '15'(М4)	PCHAR	4	15	register-operation								register-operation
+bemsh/characters.be	1458	22673	L	СЧ	СЧ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	1464	22676	L	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1465	22676	R	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1467	22677	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1469	22700	L	УИИ	УИИ '16'(М3)	PCHAR	3	16	register-operation								register-operation
+bemsh/characters.be	1474	22702	R	НТЖ	НТЖ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1499	22717	L	ИЛИ	ИЛИ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1500	22717	R	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1509	22723	R	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1511	22724	R	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1512	22725	L	ЗП	ЗП '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1520	22731	L	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1522	22732	L	НТЖ	НТЖ '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1523	22732	R	ЗП	ЗП '13'(М16)	PCHAR	16	13	memory								unobserved
+bemsh/characters.be	1529	22735	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1531	22736	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1532	22737	L	ЗП	ЗП '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1542	22743	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1544	22744	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1545	22745	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1554	22751	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1556	22752	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1557	22753	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1566	22757	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1569	22760	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1570	22761	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1579	22765	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1581	22766	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1582	22767	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1589	22772	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1591	22773	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1592	22774	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1626	23014	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1628	23015	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1629	23016	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1639	23022	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1641	23023	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1642	23024	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1651	23030	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1653	23031	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1654	23032	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1663	23036	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1665	23037	R	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1667	23040	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1674	23043	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1676	23044	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1677	23045	L	ЗП	ЗП '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	1683	23050	L	ЗП	ЗП '15'(М16)	PCHAR	16	15	memory								unobserved
+bemsh/characters.be	1691	23054	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1693	23055	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1694	23055	R	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	1707	23063	R	НТЖ	НТЖ '16'(М16)	PCHAR	16	16	memory								unobserved
+bemsh/characters.be	1709	23064	R	НТЖ	НТЖ '16'(М16)	PCHAR	16	16	memory								unobserved
+bemsh/characters.be	1710	23065	L	ЗП	ЗП '16'(М16)	PCHAR	16	16	memory								unobserved
+bemsh/characters.be	1716	23070	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	1717	23070	R	СЛИА	СЛИА '12'(М17)	PCHAR	17	12	immediate								immediate
+bemsh/characters.be	1747	23110	L	УИА	A23110 УИА '25'(М15)	PCHAR	15	25	immediate								immediate
+bemsh/characters.be	1749	23111	L	СЧ	A23111 СЧ '14'(М2)	PCHAR	2	14	memory								unobserved
+bemsh/characters.be	1757	23115	L	СЧ	СЧ '13'(М2)	PCHAR	2	13	memory								unobserved
+bemsh/characters.be	1759	23116	L	ЗП	ЗП '13'(М2)	PCHAR	2	13	memory								unobserved
+bemsh/characters.be	1760	23116	R	СЧ	СЧ '13'(М2)	PCHAR	2	13	memory								unobserved
+bemsh/characters.be	1762	23117	R	ЗП	ЗП '13'(М2)	PCHAR	2	13	memory								unobserved
+bemsh/characters.be	1769	23123	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	1770	23123	R	СЛИА	СЛИА '16'(М17)	PCHAR	17	16	immediate								immediate
+bemsh/characters.be	1947	23252	L	ЗП	ЗП '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	1948	23252	R	МОД	МОД '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	1952	23254	R	СЧ	СЧ '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	1954	23255	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1955	23256	L	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	1957	23257	L	СЧ	СЧ '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	1969	23264	R	МОД	МОД '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	1985	23274	R	ЗП	ЗП '14'(М13)	PCHAR	13	14	memory								unobserved
+bemsh/characters.be	2001	23304	L	ЗП	ЗП '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2002	23304	R	МОД	МОД '14'(М13)	PCHAR	13	14	memory								unobserved
+bemsh/characters.be	2006	23306	R	СЧ	СЧ '14'(М13)	PCHAR	13	14	memory								unobserved
+bemsh/characters.be	2008	23307	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2009	23310	L	СЧ	СЧ '14'(М13)	PCHAR	13	14	memory								unobserved
+bemsh/characters.be	2011	23311	L	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2013	23312	L	УИИ	УИИ '16'(М13)	PCHAR	13	16	register-operation								register-operation
+bemsh/characters.be	2014	23312	R	СЛИА	СЛИА '13'(М16)	PCHAR	16	13	immediate								immediate
+bemsh/characters.be	2067	23344	L	ЗП	ЗП '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	2069	23345	L	УИИ	A23345 УИИ '15'(М7)	PCHAR	7	15	register-operation								register-operation
+bemsh/characters.be	2074	23347	R	СЛИ	СЛИ '16'(М4)	PCHAR	4	16	register-operation								register-operation
+bemsh/characters.be	2090	23357	R	ЗП	ЗП '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2092	23360	L	СЧ	СЧ '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2101	23364	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2102	23365	L	УИИ	УИИ '15'(М7)	PCHAR	7	15	register-operation								register-operation
+bemsh/characters.be	2107	23367	R	СЛИ	СЛИ '16'(М5)	PCHAR	5	16	register-operation								register-operation
+bemsh/characters.be	2123	23377	R	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2130	23403	L	СЧ	A23403 СЧ '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2132	23404	L	ЗП	ЗП '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2133	23404	R	СЧ	СЧ '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2152	23416	L	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2162	23422	R	СЧ	СЧ '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2171	23427	L	МОД	МОД '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2173	23430	L	МОД	МОД '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2175	23431	L	СЧ	СЧ '11'(М13)	PCHAR	13	11	memory								unobserved
+bemsh/characters.be	2176	23431	R	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2177	23432	L	УИИ	УИИ '15'(М7)	PCHAR	7	15	register-operation								register-operation
+bemsh/characters.be	2182	23434	R	СЛИ	СЛИ '16'(М4)	PCHAR	4	16	register-operation								register-operation
+bemsh/characters.be	2199	23444	R	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2206	23450	L	НТЖ	НТЖ '10'(М13)	PCHAR	13	10	memory								unobserved
+bemsh/characters.be	2214	23454	R	ЗП	ЗП '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2215	23455	L	МОД	МОД '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2219	23457	L	СЧ	СЧ '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2222	23460	L	ЗП	ЗП '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2223	23460	R	СЧ	СЧ '12'(М13)	PCHAR	13	12	memory								unobserved
+bemsh/characters.be	2225	23461	R	СЧ	СЧ '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2238	23470	L	МОД	МОД '13'(М13)	PCHAR	13	13	memory								unobserved
+bemsh/characters.be	2267	23506	L	СЧ	СЧ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2269	23507	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2274	23511	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	2276	23512	R	НТЖ	НТЖ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	2277	23513	L	ЗП	ЗП '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	2280	23514	R	СЧ	СЧ '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	2282	23515	R	ЗП	ЗП '12'(М16)	PCHAR	16	12	memory								unobserved
+bemsh/characters.be	2285	23517	L	СЧ	СЧ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2288	23520	L	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2379	23620	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	2380	23620	R	СЛИА	СЛИА '14'(М17)	PCHAR	17	14	immediate								immediate
+bemsh/characters.be	2457	23670	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	2458	23670	R	СЛИА	СЛИА '12'(М17)	PCHAR	17	12	immediate								immediate
+bemsh/characters.be	2482	23704	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2484	23705	L	НТЖ	НТЖ '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2485	23705	R	ЗП	ЗП '14'(М16)	PCHAR	16	14	memory								unobserved
+bemsh/characters.be	2587	23774	L	УИИ	УИИ '13'(М17)	PCHAR	17	13	register-operation								register-operation
+bemsh/characters.be	2588	23774	R	СЛИА	СЛИА '65'(М17)	PCHAR	17	65	immediate								immediate
+bemsh/library.be	41	24011	R	ЗП	ЗП '55'(М13)	PLIB	13	55	memory								unobserved
+bemsh/library.be	43	24012	R	ЗП	ЗП '56'(М13)	PLIB	13	56	memory								unobserved
+bemsh/library.be	45	24013	R	ЗП	ЗП '57'(М13)	PLIB	13	57	memory								unobserved
+bemsh/library.be	47	24014	R	ЗП	ЗП '10'(М13)	PLIB	13	10	memory								unobserved
+bemsh/library.be	49	24015	R	ЗП	ЗП '11'(М13)	PLIB	13	11	memory								unobserved
+bemsh/library.be	51	24016	R	ЗП	ЗП '60'(М13)	PLIB	13	60	memory								unobserved
+bemsh/library.be	76	24032	L	СЧ	СЧ '55'(М13)	PLIB	13	55	memory								unobserved
+bemsh/library.be	82	24035	L	СЧ	СЧ '57'(М13)	PLIB	13	57	memory								unobserved
+bemsh/library.be	93	24042	L	СЛИ	СЛИ '15'(М13)	PLIB	13	15	register-operation								register-operation
+bemsh/library.be	95	24043	L	СЧ	СЧ '55'(М13)	PLIB	13	55	memory								unobserved
+bemsh/library.be	103	24047	L	УИА	УИА '33'(М15)	PLIB	15	33	immediate								immediate
+bemsh/library.be	112	24053	L	СЛИ	СЛИ '15'(М13)	PLIB	13	15	register-operation								register-operation
+bemsh/library.be	114	24054	L	СЧ	СЧ '55'(М13)	PLIB	13	55	memory								unobserved
+bemsh/library.be	123	24060	L	УИА	УИА '34'(М15)	PLIB	15	34	immediate								immediate
+bemsh/library.be	140	24070	L	СЛ	СЛ '56'(М13)	PLIB	13	56	memory								unobserved
+bemsh/library.be	146	24073	L	СЧ	СЧ '10'(М13)	PLIB	13	10	memory								unobserved
+bemsh/library.be	154	24077	L	ЗП	ЗП '10'(М13)	PLIB	13	10	memory								unobserved
+bemsh/library.be	158	24101	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	159	24101	R	СЛИА	СЛИА '10'(М16)	PLIB	16	10	immediate								immediate
+bemsh/library.be	164	24104	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	165	24104	R	СЛИА	СЛИА '11'(М16)	PLIB	16	11	immediate								immediate
+bemsh/library.be	174	24111	L	ЗП	A24111 ЗП '60'(М13)	PLIB	13	60	memory								unobserved
+bemsh/library.be	186	24117	L	ЗП	ЗП '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	196	24123	R	ЗП	ЗП '62'(М13)	PLIB	13	62	memory								unobserved
+bemsh/library.be	197	24124	L	МОД	МОД '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	201	24126	L	СЧ	СЧ '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	203	24127	L	ЗП	ЗП '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	204	24127	R	СЧ	СЧ '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	206	24130	R	СЧ	СЧ '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	208	24131	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	209	24132	L	СЛИА	СЛИА '62'(М16)	PLIB	16	62	immediate								immediate
+bemsh/library.be	214	24134	R	ЗП	ЗП '64'(М13)	PLIB	13	64	memory								unobserved
+bemsh/library.be	215	24135	L	МОД	МОД '64'(М13)	PLIB	13	64	memory								unobserved
+bemsh/library.be	225	24141	R	ЗП	ЗП '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	226	24142	L	МОД	МОД '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	231	24144	R	СЧ	СЧ '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	233	24145	R	ЗП	ЗП '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	234	24146	L	МОД	МОД '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	238	24150	L	СЧ	СЧ '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	240	24151	L	ЗП	ЗП '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	241	24151	R	СЧ	СЧ '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	243	24152	R	СЧ	СЧ '63'(М13)	PLIB	13	63	memory								unobserved
+bemsh/library.be	246	24154	L	МОД	МОД '64'(М13)	PLIB	13	64	memory								unobserved
+bemsh/library.be	251	24156	R	СЧ	СЧ '64'(М13)	PLIB	13	64	memory								unobserved
+bemsh/library.be	253	24157	R	ЗП	ЗП '64'(М13)	PLIB	13	64	memory								unobserved
+bemsh/library.be	258	24161	R	УИИ	УИИ '15'(М4)	PLIB	4	15	register-operation								register-operation
+bemsh/library.be	266	24165	R	ЗП	ЗП '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	267	24166	L	СЧ	СЧ '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	269	24167	L	ЗП	ЗП '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	270	24167	R	УИИ	УИИ '16'(М5)	PLIB	5	16	register-operation								register-operation
+bemsh/library.be	274	24171	R	НТЖ	НТЖ '61'(М13)	PLIB	13	61	memory								unobserved
+bemsh/library.be	296	24204	L	СЧ	СЧ '60'(М13)	PLIB	13	60	memory								unobserved
+bemsh/library.be	300	24206	L	УИИ	УИИ '13'(М17)	PLIB	17	13	register-operation								register-operation
+bemsh/library.be	356	24241	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	405	24271	L	МОДА	A24271 МОДА '61'(М14)	PLIB	14	61	modifier								modifier
+bemsh/library.be	410	24273	R	УИИ	УИИ '15'(М4)	PLIB	4	15	register-operation								register-operation
+bemsh/library.be	413	24275	L	МОДА	МОДА '75'(М14)	PLIB	14	75	modifier								modifier
+bemsh/library.be	423	24301	R	УИА	УИА '10'(М16)	PLIB	16	10	immediate								immediate
+bemsh/library.be	424	24302	L	СЛИ	СЛИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	434	24307	L	УИА	A24307 УИА '34'(М15)	PLIB	15	34	immediate								immediate
+bemsh/library.be	435	24307	R	СЛИ	СЛИ '15'(М13)	PLIB	13	15	register-operation								register-operation
+bemsh/library.be	436	24310	L	УИА	УИА '17'(М16)	PLIB	16	17	immediate								immediate
+bemsh/library.be	437	24310	R	СЛИ	СЛИ '16'(М15)	PLIB	15	16	register-operation								register-operation
+bemsh/library.be	449	24317	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	450	24317	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	458	24323	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	460	24324	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	461	24324	R	ЗП	ЗП '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	463	24325	R	НТЖ	НТЖ '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	465	24326	R	НТЖ	НТЖ '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	466	24327	L	ЗП	ЗП '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	467	24327	R	СЧ	СЧ '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	469	24330	R	ЗП	ЗП '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	471	24331	R	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	473	24332	R	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	474	24333	L	ЗП	ЗП '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	475	24333	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	476	24334	L	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	479	24335	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	480	24336	L	СЛИА	СЛИА '10'(М16)	PLIB	16	10	immediate								immediate
+bemsh/library.be	493	24344	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	494	24344	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	501	24350	L	УИА	УИА '41'(М15)	PLIB	15	41	immediate								immediate
+bemsh/library.be	503	24351	L	СЧ	СЧ '36'(М13)	PLIB	13	36	memory								unobserved
+bemsh/library.be	506	24352	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	507	24353	L	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	511	24355	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	512	24355	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	527	24364	R	УИА	УИА '42'(М15)	PLIB	15	42	immediate								immediate
+bemsh/library.be	530	24366	L	УИИ	УИИ '15'(М4)	PLIB	4	15	register-operation								register-operation
+bemsh/library.be	542	24374	L	УИА	УИА '53'(М16)	PLIB	16	53	immediate								immediate
+bemsh/library.be	543	24374	R	СЛИ	СЛИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	555	24402	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	557	24403	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	558	24403	R	ЗП	ЗП '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	559	24404	L	СЧ	СЧ '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	561	24405	L	ЗП	ЗП '50'(М13)	PLIB	13	50	memory								unobserved
+bemsh/library.be	563	24406	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	565	24407	L	НТЖ	НТЖ '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	566	24407	R	ЗП	ЗП '46'(М13)	PLIB	13	46	memory								unobserved
+bemsh/library.be	567	24410	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	568	24410	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	571	24412	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	572	24412	R	СЛИА	СЛИА '53'(М16)	PLIB	16	53	immediate								immediate
+bemsh/library.be	586	24421	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	587	24421	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	594	24425	L	УИА	УИА '43'(М15)	PLIB	15	43	immediate								immediate
+bemsh/library.be	597	24426	R	СЛИ	СЛИ '15'(М13)	PLIB	13	15	register-operation								register-operation
+bemsh/library.be	598	24427	L	УИА	УИА '17'(М16)	PLIB	16	17	immediate								immediate
+bemsh/library.be	599	24427	R	СЛИ	СЛИ '16'(М15)	PLIB	15	16	register-operation								register-operation
+bemsh/library.be	611	24436	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	637	24452	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	641	24454	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	642	24455	L	СЛИА	СЛИА '10'(М16)	PLIB	16	10	immediate								immediate
+bemsh/library.be	655	24463	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	663	24467	L	УИА	УИА '44'(М15)	PLIB	15	44	immediate								immediate
+bemsh/library.be	668	24471	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	673	24474	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	689	24503	R	УИА	УИА '35'(М15)	PLIB	15	35	immediate								immediate
+bemsh/library.be	692	24505	L	УИИ	УИИ '15'(М4)	PLIB	4	15	register-operation								register-operation
+bemsh/library.be	705	24513	R	СЛИ	СЛИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	729	24527	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	733	24531	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	748	24540	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	756	24544	L	УИА	УИА '36'(М15)	PLIB	15	36	immediate								immediate
+bemsh/library.be	760	24546	L	СЧ	СЧ '36'(М13)	PLIB	13	36	memory								unobserved
+bemsh/library.be	763	24547	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	764	24550	L	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	768	24552	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	769	24552	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	774	24555	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	784	24561	R	УИА	УИА '47'(М15)	PLIB	15	47	immediate								immediate
+bemsh/library.be	809	24576	L	СЧ	A24576 СЧ '36'(М13)	PLIB	13	36	memory								unobserved
+bemsh/library.be	812	24577	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	814	24600	L	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	818	24602	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	819	24602	R	СЛИА	СЛИА '34'(М16)	PLIB	16	34	immediate								immediate
+bemsh/library.be	824	24605	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	915	24661	R	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	920	24664	L	УИИ	УИИ '16'(М13)	PLIB	13	16	register-operation								register-operation
+bemsh/library.be	933	24672	R	УИА	УИА '37'(М15)	PLIB	15	37	immediate								immediate
+bemsh/library.be	946	24701	L	УИА	УИА '40'(М15)	PLIB	15	40	immediate								immediate
+bemsh/library.be	988	24725	R	УИИ	УИИ '15'(М3)	PLIB	3	15	register-operation								register-operation
+bemsh/library.be	993	24730	L	СЛИ	СЛИ '16'(М4)	PLIB	4	16	register-operation								register-operation
+bemsh/library.be	1030	24752	L	ЗП	ЗП '13'(М16)	PLIB	16	13	memory								unobserved
+bemsh/library.be	1036	24755	L	УИИ	УИИ '13'(М17)	PLIB	17	13	register-operation								register-operation
+bemsh/library.be	1037	24755	R	СЛИА	СЛИА '14'(М17)	PLIB	17	14	immediate								immediate
+bemsh/library.be	1078	25001	L	УИА	УИА '50'(М15)	PLIB	15	50	immediate								immediate
+bemsh/library.be	1086	25005	L	ЗП	ЗП '10'(М13)	PLIB	13	10	memory								unobserved
+bemsh/library.be	1131	25033	L	СЛ	СЛ '10'(М13)	PLIB	13	10	memory								unobserved
+bemsh/library.be	1133	25034	L	УИИ	УИИ '15'(М3)	PLIB	3	15	register-operation								register-operation
+bemsh/library.be	1135	25035	L	СЛИ	СЛИ '16'(М15)	PLIB	15	16	register-operation								register-operation
+bemsh/compiler3.be	696	26127	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	697	26127	R	СЛИА	СЛИА '12'(М17)	PCMP3	17	12	immediate								immediate
+bemsh/compiler3.be	771	26172	R	НТЖ	НТЖ '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	773	26173	R	НТЖ	НТЖ '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	774	26174	L	ЗП	ЗП '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	778	26176	L	НТЖ	НТЖ '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	780	26177	L	НТЖ	НТЖ '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	781	26177	R	ЗП	ЗП '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	786	26201	R	ЗП	ЗП '15'(М16)	PCMP3	16	15	memory								unobserved
+bemsh/compiler3.be	823	26222	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	824	26222	R	СЛИА	СЛИА '14'(М17)	PCMP3	17	14	immediate								immediate
+bemsh/compiler3.be	904	26272	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	907	26273	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	909	26274	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	921	26302	L	МОДА	МОДА '57'(М14)	PCMP3	14	57	modifier								modifier
+bemsh/compiler3.be	930	26306	R	МОДА	МОДА '74'(М14)	PCMP3	14	74	modifier								modifier
+bemsh/compiler3.be	935	26311	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	936	26311	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	938	26312	R	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	946	26316	R	НТЖ	НТЖ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	956	26323	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	957	26323	R	СЛИА	СЛИА '14'(М17)	PCMP3	17	14	immediate								immediate
+bemsh/compiler3.be	994	26345	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	997	26346	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	999	26347	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	1004	26352	L	ЗП	ЗП '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1008	26354	L	СЧ	СЧ '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1019	26361	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1021	26362	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1022	26362	R	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1032	26367	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1034	26370	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1035	26371	L	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1073	26414	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1075	26415	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1076	26416	L	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1082	26420	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1084	26421	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1085	26422	L	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1092	26426	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1093	26426	R	СЛИА	СЛИА '14'(М17)	PCMP3	17	14	immediate								immediate
+bemsh/compiler3.be	1162	26471	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1165	26472	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1167	26473	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	1179	26501	L	МОДА	МОДА '51'(М14)	PCMP3	14	51	modifier								modifier
+bemsh/compiler3.be	1245	26542	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1246	26542	R	СЛИА	СЛИА '13'(М17)	PCMP3	17	13	immediate								immediate
+bemsh/compiler3.be	1278	26561	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1280	26562	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1281	26563	L	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1326	26611	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1328	26612	L	МОД	МОД '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1333	26614	R	ЗП	ЗП '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1334	26615	L	МОД	МОД '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1354	26626	R	МОД	МОД '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1363	26633	L	МОД	МОД '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1365	26634	L	МОД	МОД '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1371	26637	L	МОД	МОД '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1374	26640	L	МОД	МОД '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1384	26645	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1390	26650	L	УИИ	A26650 УИИ '15'(М3)	PCMP3	3	15	register-operation								register-operation
+bemsh/compiler3.be	1391	26650	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1397	26653	R	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1403	26656	R	ЗП	ЗП '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1404	26657	L	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1410	26661	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1413	26663	L	ЗП	ЗП '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1414	26663	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1416	26664	R	ИЛИ	ИЛИ '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	1417	26665	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1419	26666	L	МОД	A26666 МОД '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1423	26670	L	СЧ	СЧ '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1426	26671	R	СЧ	СЧ '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1430	26673	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	1431	26674	L	СЛИА	СЛИА '10'(М16)	PCMP3	16	10	immediate								immediate
+bemsh/compiler3.be	1440	26700	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1442	26701	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1443	26701	R	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1448	26704	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1450	26705	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1451	26705	R	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1458	26711	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1459	26711	R	СЛИА	СЛИА '12'(М17)	PCMP3	17	12	immediate								immediate
+bemsh/compiler3.be	1485	26725	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1487	26726	R	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1488	26727	L	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1512	26742	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	1518	26745	R	МОДА	МОДА '34'(М14)	PCMP3	14	34	modifier								modifier
+bemsh/compiler3.be	1529	26753	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1530	26753	R	СЛИА	СЛИА '13'(М17)	PCMP3	17	13	immediate								immediate
+bemsh/compiler3.be	1547	26763	L	УИА	A26763 УИА '77'(М15)	PCMP3	15	77	immediate								immediate
+bemsh/compiler3.be	1600	27031	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1601	27031	R	СЛИА	СЛИА '14'(М17)	PCMP3	17	14	immediate								immediate
+bemsh/compiler3.be	1656	27063	R	СЧ	СЧ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1658	27064	R	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1667	27071	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1669	27072	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1670	27073	L	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1679	27077	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1682	27100	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1683	27101	L	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1687	27103	L	СЧ	СЧ '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	1689	27104	L	ЗП	ЗП '14'(М16)	PCMP3	16	14	memory								unobserved
+bemsh/compiler3.be	1693	27106	L	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1695	27107	L	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1696	27107	R	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1699	27111	L	СЧ	СЧ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1701	27112	L	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1718	27122	L	МОДА	МОДА '72'(М14)	PCMP3	14	72	modifier								modifier
+bemsh/compiler3.be	1726	27126	L	МОДА	МОДА '74'(М14)	PCMP3	14	74	modifier								modifier
+bemsh/compiler3.be	1735	27132	R	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1742	27136	L	УМН	УМН '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1782	27161	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1784	27162	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1785	27162	R	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1787	27163	R	ЗП	ЗП '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	1794	27167	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1797	27170	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1799	27171	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	1800	27172	L	СЛИА	СЛИА '11'(М16)	PCMP3	16	11	immediate								immediate
+bemsh/compiler3.be	1817	27202	L	ЗП	ЗП '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1820	27203	R	СЧ	СЧ '10'(М13)	PCMP3	13	10	memory								unobserved
+bemsh/compiler3.be	1863	27250	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1864	27250	R	СЛИА	СЛИА '14'(М17)	PCMP3	17	14	immediate								immediate
+bemsh/compiler3.be	1908	27275	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1910	27276	R	НТЖ	НТЖ '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1911	27277	L	ЗП	ЗП '12'(М16)	PCMP3	16	12	memory								unobserved
+bemsh/compiler3.be	1957	27326	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1959	27327	L	НТЖ	НТЖ '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1960	27327	R	ЗП	ЗП '13'(М16)	PCMP3	16	13	memory								unobserved
+bemsh/compiler3.be	1993	27350	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	1994	27350	R	СЛИА	СЛИА '15'(М17)	PCMP3	17	15	immediate								immediate
+bemsh/compiler3.be	2047	27402	L	ЗП	ЗП '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	2050	27403	R	СЧ	СЧ '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	2289	27715	L	УИИ	УИИ '13'(М17)	PCMP3	17	13	register-operation								register-operation
+bemsh/compiler3.be	2290	27715	R	СЛИА	СЛИА '21'(М17)	PCMP3	17	21	immediate								immediate
+bemsh/compiler3.be	2350	27753	L	ЗП	ЗП '15'(М13)	PCMP3	13	15	memory								unobserved
+bemsh/compiler3.be	2353	27754	R	СЧ	СЧ '15'(М13)	PCMP3	13	15	memory								unobserved
+bemsh/compiler3.be	2355	27755	R	УИИ	УИИ '16'(М13)	PCMP3	13	16	register-operation								register-operation
+bemsh/compiler3.be	2361	27760	L	МОДА	МОДА '42'(М14)	PCMP3	14	42	modifier								modifier
+bemsh/compiler3.be	2365	27762	L	ЗП	ЗП '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	2370	27764	R	ЗП	ЗП '13'(М13)	PCMP3	13	13	memory								unobserved
+bemsh/compiler3.be	2371	27765	L	СЧ	СЧ '13'(М13)	PCMP3	13	13	memory								unobserved
+bemsh/compiler3.be	2374	27766	R	СЧ	СЧ '13'(М13)	PCMP3	13	13	memory								unobserved
+bemsh/compiler3.be	2379	27771	L	СЧ	A27771 СЧ '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	2381	27772	L	ЗП	ЗП '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/compiler3.be	2382	27772	R	СЧ	СЧ '12'(М13)	PCMP3	13	12	memory								unobserved
+bemsh/compiler3.be	2384	27773	R	ЗП	ЗП '14'(М13)	PCMP3	13	14	memory								unobserved
+bemsh/compiler3.be	2385	27774	L	СЧ	СЧ '14'(М13)	PCMP3	13	14	memory								unobserved
+bemsh/compiler3.be	2386	27774	R	СЛ	СЛ '13'(М13)	PCMP3	13	13	memory								unobserved
+bemsh/compiler3.be	2387	27775	L	ЗП	ЗП '14'(М13)	PCMP3	13	14	memory								unobserved
+bemsh/compiler3.be	2388	27775	R	СЧ	СЧ '14'(М13)	PCMP3	13	14	memory								unobserved
+bemsh/compiler3.be	2389	27776	L	МОД	МОД '11'(М13)	PCMP3	13	11	memory								unobserved
+bemsh/resident2.be	33	30004	R	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	35	30005	R	ЗП	ЗП '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	36	30006	L	МОД	МОД '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	41	30010	R	СЧ	СЧ '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	43	30011	R	ЗП	ЗП '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	44	30012	L	МОД	МОД '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	49	30014	R	СЧ	СЧ '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	51	30015	R	ЗП	ЗП '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	52	30016	L	МОД	МОД '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	57	30020	L	СЧ	СЧ '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	59	30021	L	ЗП	ЗП '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	60	30021	R	СЧ	СЧ '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	62	30022	R	СЧ	СЧ '17'(М13)	PDATA2	13	17	memory								unobserved
+bemsh/resident2.be	83	30035	L	ЗП	ЗП '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	86	30036	R	СЧ	СЧ '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	88	30037	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	94	30042	L	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	98	30044	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	100	30045	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	101	30045	R	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	108	30051	L	ЗП	ЗП '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	109	30051	R	СЧ	СЧ '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	116	30055	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	139	30070	L	ЗП	ЗП '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	142	30071	R	СЧ	СЧ '15'(М13)	PDATA2	13	15	memory								unobserved
+bemsh/resident2.be	144	30072	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	151	30076	L	СЧ	A30076 СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	153	30077	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	154	30077	R	МОД	МОД '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	161	30103	L	СЧ	A30103 СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	162	30103	R	СЛ	СЛ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	163	30104	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	170	30107	R	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	175	30112	L	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	177	30113	L	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	178	30113	R	ЗП	ЗП '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	179	30114	L	МОД	A30114 МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	185	30117	L	СЧ	СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	189	30120	R	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	191	30121	R	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	192	30122	L	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	193	30122	R	СЧ	СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	198	30125	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	199	30125	R	СЛИА	СЛИА '20'(М17)	PDATA2	17	20	immediate								immediate
+bemsh/resident2.be	236	30147	L	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	241	30151	R	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	242	30152	L	СЧ	A30152 СЧ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	245	30153	R	СЧ	СЧ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	288	30201	L	ЗП	ЗП '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	291	30202	R	СЧ	СЧ '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	293	30203	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	298	30206	L	МОДА	МОДА '60'(М14)	PDATA2	14	60	modifier								modifier
+bemsh/resident2.be	306	30212	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	307	30212	R	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	309	30213	R	СЛ	СЛ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	312	30215	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	323	30222	L	МОДА	МОДА '74'(М14)	PDATA2	14	74	modifier								modifier
+bemsh/resident2.be	327	30224	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	329	30225	L	СЛ	СЛ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	330	30225	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	332	30226	R	МОД	МОД '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	339	30232	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	343	30234	L	МОД	МОД '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	349	30237	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	360	30244	L	ЗП	ЗП '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	361	30244	R	СЧ	СЧ '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	367	30247	R	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	395	30265	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	397	30266	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	398	30266	R	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	407	30274	L	МОД	A30274 МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	422	30303	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	424	30304	L	СЛ	СЛ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	425	30304	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	426	30305	L	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	428	30306	L	СЛ	СЛ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	429	30306	R	МОД	МОД '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	431	30307	R	СЧ	СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	434	30311	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	436	30312	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	437	30312	R	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	438	30313	L	СЧ	СЧ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	441	30314	R	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	443	30315	R	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	444	30316	L	ЗП	ЗП '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	447	30317	R	СЧ	СЧ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	454	30322	R	ЗП	ЗП '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	455	30323	L	СЧ	СЧ '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	457	30324	L	ЗП	ЗП '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	458	30324	R	СЧ	СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	464	30327	R	НТЖ	НТЖ '14'(М13)	PDATA2	13	14	memory								unobserved
+bemsh/resident2.be	469	30332	L	СЧ	A30332 СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	504	30363	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	505	30363	R	СЛИА	СЛИА '11'(М17)	PDATA2	17	11	immediate								immediate
+bemsh/resident2.be	873	31043	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	874	31043	R	СЛИА	СЛИА '11'(М17)	PDATA2	17	11	immediate								immediate
+bemsh/resident2.be	902	31061	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	903	31061	R	СЛИА	СЛИА '14'(М17)	PDATA2	17	14	immediate								immediate
+bemsh/resident2.be	965	31120	L	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	968	31121	R	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	970	31122	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	976	31125	R	МОДА	МОДА '44'(М14)	PDATA2	14	44	modifier								modifier
+bemsh/resident2.be	983	31131	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	984	31131	R	МОД	МОД '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	1009	31146	L	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1012	31147	R	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1014	31150	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	1034	31162	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	1035	31162	R	СЛИА	СЛИА '14'(М17)	PDATA2	17	14	immediate								immediate
+bemsh/resident2.be	1097	31221	L	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1100	31222	R	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1102	31223	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	1108	31226	R	МОДА	МОДА '44'(М14)	PDATA2	14	44	modifier								modifier
+bemsh/resident2.be	1115	31232	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	1116	31232	R	МОД	МОД '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	1140	31246	R	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1143	31250	L	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1145	31251	L	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	1166	31263	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	1167	31263	R	СЛИА	СЛИА '13'(М17)	PDATA2	17	13	immediate								immediate
+bemsh/resident2.be	1235	31324	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1237	31325	L	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1238	31325	R	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1245	31331	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	1246	31331	R	СЛИА	СЛИА '36'(М17)	PDATA2	17	36	immediate								immediate
+bemsh/resident2.be	1276	31350	L	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1279	31351	R	СЧ	СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1284	31354	L	ЗП	ЗП '31'(М13)	PDATA2	13	31	memory								unobserved
+bemsh/resident2.be	1291	31357	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1295	31361	L	СЧ	СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1297	31362	L	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	1298	31362	R	СЛИА	СЛИА '31'(М16)	PDATA2	16	31	immediate								immediate
+bemsh/resident2.be	1306	31366	R	ЗП	ЗП '31'(М13)	PDATA2	13	31	memory								unobserved
+bemsh/resident2.be	1314	31372	R	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1326	31400	L	ВЧ	A31400 ВЧ '31'(М13)	PDATA2	13	31	memory								unobserved
+bemsh/resident2.be	1331	31402	R	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1333	31403	R	НТЖ	НТЖ '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1334	31404	L	ЗП	ЗП '13'(М16)	PDATA2	16	13	memory								unobserved
+bemsh/resident2.be	1344	31411	L	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	1346	31412	L	НТЖ	НТЖ '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	1347	31412	R	ЗП	ЗП '12'(М16)	PDATA2	16	12	memory								unobserved
+bemsh/resident2.be	1415	31455	L	ЗП	ЗП '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1429	31463	R	ЗП	ЗП '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1430	31464	L	СЧ	СЧ '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1432	31465	L	ЗП	ЗП '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1433	31465	R	СЧ	СЧ '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1435	31466	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1436	31467	L	ВЧОБ	ВЧОБ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1441	31472	L	СЧ	A31472 СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1442	31472	R	НТЖ	НТЖ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1447	31475	L	СЧ	A31475 СЧ '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1449	31476	L	ЗП	ЗП '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1450	31476	R	СЧ	СЧ '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1452	31477	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1454	31500	L	ВЧОБ	ВЧОБ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1459	31503	L	СЧ	A31503 СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1460	31503	R	НТЖ	НТЖ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1489	31521	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1490	31522	L	СЧ	СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1492	31523	L	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1493	31523	R	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	1499	31526	R	НТЖ	НТЖ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1524	31542	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1527	31544	L	СЧ	СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1569	31571	L	ЗП	ЗП '30'(М13)	PDATA2	13	30	memory								unobserved
+bemsh/resident2.be	1576	31574	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1579	31576	L	СЧ	СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1581	31577	L	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	1582	31577	R	СЛИА	СЛИА '30'(М16)	PDATA2	16	30	immediate								immediate
+bemsh/resident2.be	1601	31611	L	СЧ	A31611 СЧ '30'(М13)	PDATA2	13	30	memory								unobserved
+bemsh/resident2.be	1658	31646	L	ЗП	ЗП '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1671	31654	R	ЗП	ЗП '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1672	31655	L	СЧ	СЧ '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1674	31656	L	ЗП	ЗП '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1675	31656	R	СЧ	СЧ '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1677	31657	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1679	31660	L	ВЧОБ	ВЧОБ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1684	31663	L	СЧ	A31663 СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1685	31663	R	НТЖ	НТЖ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1690	31666	L	СЧ	A31666 СЧ '35'(М13)	PDATA2	13	35	memory								unobserved
+bemsh/resident2.be	1692	31667	L	ЗП	ЗП '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1693	31667	R	СЧ	СЧ '34'(М13)	PDATA2	13	34	memory								unobserved
+bemsh/resident2.be	1695	31670	R	ЗП	ЗП '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1696	31671	L	ВЧОБ	ВЧОБ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1701	31674	L	СЧ	A31674 СЧ '32'(М13)	PDATA2	13	32	memory								unobserved
+bemsh/resident2.be	1702	31674	R	НТЖ	НТЖ '33'(М13)	PDATA2	13	33	memory								unobserved
+bemsh/resident2.be	1739	31721	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	1740	31721	R	СЛИА	СЛИА '24'(М17)	PDATA2	17	24	immediate								immediate
+bemsh/resident2.be	1773	31741	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	1782	31746	L	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	1787	31750	R	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	1788	31751	L	СЧ	A31751 СЧ '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	1799	31757	L	ЗП	ЗП '20'(М13)	PDATA2	13	20	memory								unobserved
+bemsh/resident2.be	1803	31760	R	СЧ	СЧ '20'(М13)	PDATA2	13	20	memory								unobserved
+bemsh/resident2.be	2033	32274	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	2034	32274	R	СЛИА	СЛИА '16'(М17)	PDATA2	17	16	immediate								immediate
+bemsh/resident2.be	2064	32313	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2071	32317	L	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2074	32320	L	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2075	32320	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2079	32322	R	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2081	32323	R	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2082	32324	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2087	32327	L	СЧ	A32327 СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2106	32341	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2109	32342	R	СЧ	СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2111	32343	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	2112	32344	L	СЛИА	СЛИА '11'(М16)	PDATA2	16	11	immediate								immediate
+bemsh/resident2.be	2117	32346	R	МОДА	МОДА '51'(М14)	PDATA2	14	51	modifier								modifier
+bemsh/resident2.be	2128	32354	L	МОДА	МОДА '56'(М14)	PDATA2	14	56	modifier								modifier
+bemsh/resident2.be	2139	32361	L	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	2201	32420	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2204	32421	R	СЧ	СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2206	32422	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	2220	32431	R	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2230	32437	L	СЧ	СЧ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	2243	32445	L	ЗП	ЗП '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2246	32446	R	СЧ	СЧ '12'(М13)	PDATA2	13	12	memory								unobserved
+bemsh/resident2.be	2248	32447	R	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	2249	32450	L	СЛИА	СЛИА '10'(М16)	PDATA2	16	10	immediate								immediate
+bemsh/resident2.be	2262	32456	R	НТЖ	НТЖ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2388	32572	L	УИИ	УИИ '13'(М17)	PDATA2	17	13	register-operation								register-operation
+bemsh/resident2.be	2389	32572	R	СЛИА	СЛИА '15'(М17)	PDATA2	17	15	immediate								immediate
+bemsh/resident2.be	2503	32662	L	УИИ	A32662 УИИ '15'(М3)	PDATA2	3	15	register-operation								register-operation
+bemsh/resident2.be	2508	32664	R	СЛИ	СЛИ '16'(М5)	PDATA2	5	16	register-operation								register-operation
+bemsh/resident2.be	2525	32675	L	ЗП	ЗП '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	2526	32675	R	УИИ	УИИ '15'(М3)	PDATA2	3	15	register-operation								register-operation
+bemsh/resident2.be	2532	32700	L	СЛИ	СЛИ '16'(М6)	PDATA2	6	16	register-operation								register-operation
+bemsh/resident2.be	2549	32710	R	НТЖ	НТЖ '10'(М13)	PDATA2	13	10	memory								unobserved
+bemsh/resident2.be	2562	32717	L	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	2565	32720	L	МОД	МОД '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	2580	32727	R	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2587	32733	L	СЧ	СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2589	32734	L	УИИ	УИИ '16'(М13)	PDATA2	13	16	register-operation								register-operation
+bemsh/resident2.be	2604	32743	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2605	32743	R	УИИ	УИИ '15'(М3)	PDATA2	3	15	register-operation								register-operation
+bemsh/resident2.be	2610	32746	L	СЛИ	СЛИ '16'(М5)	PDATA2	5	16	register-operation								register-operation
+bemsh/resident2.be	2626	32756	L	СЧ	СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2644	32766	R	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	2646	32767	R	МОД	МОД '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	2664	33000	L	УИИ	A33000 УИИ '15'(М3)	PDATA2	3	15	register-operation								register-operation
+bemsh/resident2.be	2669	33002	R	СЛИ	СЛИ '16'(М5)	PDATA2	5	16	register-operation								register-operation
+bemsh/resident2.be	2686	33013	L	ЗП	ЗП '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2687	33013	R	УИИ	УИИ '15'(М3)	PDATA2	3	15	register-operation								register-operation
+bemsh/resident2.be	2692	33016	L	СЛИ	СЛИ '16'(М5)	PDATA2	5	16	register-operation								register-operation
+bemsh/resident2.be	2709	33026	L	СЧ	СЧ '11'(М13)	PDATA2	13	11	memory								unobserved
+bemsh/resident2.be	2716	33031	R	ЗП	ЗП '13'(М13)	PDATA2	13	13	memory								unobserved
+bemsh/resident2.be	2717	33032	L	МОД	МОД '13'(М13)	PDATA2	13	13	memory								unobserved

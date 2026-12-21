@@ -582,3 +582,9 @@ The [entry matrix](docs/reports/bemsh-code-audit.md) records 187 independently
 analyzed roots. These static discoveries do not imply new observed call counts
 or additional C++ semantic dispatch coverage. Both BEMSH variants now spell
 the established code as instructions; their machine words remain unchanged.
+
+The subsequent named-indexed-operand pass added static entries `03766`,
+`05140`, `05353`, `11413`, and `11417`, exposing seven more code words.
+POPMESS metadata at `12553..12563` and farewell buffers at `20536..20553`
+are data. No new runtime call counts or C++ semantic conversions are claimed.
+See [the current BEMSH verification summary](docs/reports/bemsh-rebuild.md).

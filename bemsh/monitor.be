@@ -1,6 +1,8 @@
 * POPLAN 00000..00777: Frozen resident snapshot (archive only)
 * Labels mark the original words; module placement is fixed.
 PMON СТАРТ '1'
+ М
+ Б
 * 00000
 A00000 КОНД В'7404000254000227'
 A00001 КОНД В'7727070700000000'

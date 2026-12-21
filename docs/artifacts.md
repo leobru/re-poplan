@@ -29,7 +29,7 @@ Expected size: 92,160 bytes.
 ## BEMSH Modules And Monitor Library
 
 The editable recovered sources are tracked under [bemsh/](../bemsh/README.md).
-`make bemsh` assembles all 41 through historical Monitor `*BEMSH` and creates
+`make bemsh` assembles all 34 through historical Monitor `*BEMSH` and creates
 `build/bemsh/poplan.perso.bin`, the byte-identical reconstructed `poplan.bin`,
 per-module decks/listings, and `verification.json`. All build artifacts can be
 recreated by that Make target. Both BEMSH targets also assemble the shared
@@ -38,7 +38,8 @@ recreated by that Make target. Both BEMSH targets also assemble the shared
 verification records confirm the default entry without a `*MAIN` card.
 `make bemsh-recover` explicitly overwrites the
 tracked sources from the image and annotated listing; it is not part of an
-ordinary build.
+ordinary build. The system macro package is read from volume `2099`, zone
+`0070`; its hash is included in the build verification record.
 
 `make bemsh-test` saves historical comparisons and a load audit under
 `artifacts/bemsh-tests/`. Ad-hoc terminal runs use `artifacts/bemsh/run-*/`.

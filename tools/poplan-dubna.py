@@ -42,9 +42,9 @@ def search_dirs() -> list[Path]:
     return result
 
 
-def source_volumes() -> dict[str, Path]:
+def source_volumes(names=('2048', '2148')) -> dict[str, Path]:
     result = {}
-    for name in ['2048', '2148']:
+    for name in names:
         for directory in search_dirs():
             if (directory / name).is_file():
                 result[name] = (directory / name).resolve()
@@ -93,8 +93,9 @@ class Session:
                 raise RuntimeError(f'source volume {name} was modified')
 
     def deck(self, body: str, tele: bool = False, writable: bool = False) -> str:
+        macros = '44(2099)' if '2099' in self.volumes else ''
         header = ('user 419900зс5^\n'
-                  f'dis 41(2048)42(2148)57(2157-wr)67(3776{"-wr" if writable else ""})^\n')
+                  f'dis 41(2048)42(2148)57(2157-wr){macros}67(3776{"-wr" if writable else ""})^\n')
         return header + ('tele^\n' if tele else '') + 'eeв1а3\n' + body
 
     def command(self, deck: Path, listing: Path | None = None,

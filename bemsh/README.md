@@ -1,7 +1,7 @@
 # Модульные исходные тексты ПОПЛАН 2.1 на БЕМШ
 
 Эти исходные тексты восстановлены из дизассемблированного образа ПОПЛАНа
-на томе `2148`. Комплект из 41 модуля ассемблируется историческим `*BEMSH` в
+на томе `2148`. Комплект из 34 модулей ассемблируется историческим `*BEMSH` в
 МС Дубна. Полученные стандартные массивы составляют библиотеку `*PERSO`;
 из их содержимого также восстанавливается побайтово исходный образ. В обе
 библиотеки добавляется пустой модуль Madlen
@@ -16,7 +16,7 @@
 
 ## Сборка и запуск
 
-Нужны `dispak`, `besmtool`, установленные исходные тома `2048`, `2148`, Python 3
+Нужны `dispak`, `besmtool`, установленные исходные тома `2048`, `2148`, `2099`, Python 3
 и GNU Make с поддержкой групповых целей. Используется МОНИТОР-80 3.7 с тома
 `2048`, ИПМ МАКРО-БЕМШ 06/78, АРАП 04/78 и загрузчик 12.78.
 
@@ -65,7 +65,7 @@ python3 tools/bemsh-poplan.py run
 Монитор по умолчанию выбирает пустой модуль `PROGRAM`, который импортирует
 `PSTART`. Карта `*MAIN` не требуется; `PROGRAM` не занимает слов, поэтому
 `PSTART` сохраняет адрес `01000`. В начале списка внешних ссылок `PSTART`
-перечислены все 38 остальных резидентных модулей в порядке размещения.
+перечислены все 31 остальных резидентных модулей в порядке размещения.
 Монитор обрабатывает очередь внешних ссылок в ширину; полный список удерживает
 исходное размещение при циклических вызовах и ссылках на данные.
 
@@ -76,9 +76,12 @@ python3 tools/bemsh-poplan.py run
 
 Адреса упакованы также в словаре и других данных, поэтому размещение модулей
 остаётся фиксированным. Все символические ссылки на другие модули оформлены
-через `ВНЕШН МОДУЛЬ.МЕТКА`; владелец объявляет внутреннюю метку через
+через системный макрос `ВНЕШ`, раскрывающийся в `ВНЕШН МОДУЛЬ.МЕТКА`;
+владелец объявляет внутреннюю метку через
 `ВХОДН`. Ссылка на начало модуля использует его неявный вход: например,
-`A05230 ВНЕШН PINIT.` вызывает начало `PINIT` без дублирующего `ВХОДН`.
+`PINIT ВНЕШ (PINIT,)` объявляет начало `PINIT` без дублирующего `ВХОДН`;
+команда использует само имя `PINIT`. Именованные входы группируются, например
+`PCALL ВНЕШ A03014,A03057,A03235`, без переименования меток.
 Определений адресов других модулей через `ЭКВ` нет. Оставшиеся
 числовые определения ниже `01000` относятся к фиксированным значениям и
 адресам резидента, который не входит в загружаемые модули ПОПЛАНа.
@@ -101,14 +104,22 @@ python3 tools/bemsh-poplan.py run
 
 ## Представление кода и данных
 
-Обычные инструкции записаны мнемониками БЕМШ, регистры определены через
-`ЭКВ` с восьмеричными значениями. `ДК` сохраняет поля нестандартных кодировок
+Обычные инструкции записаны мнемониками БЕМШ. Системные макросы `М` и `Б`
+подключаются из тома `2099`, зона `0070`, картой `ЧТКОМП440070`.
+Макрос `М` задаёт регистры; нулевой регистр записан числом `0`. Фиксированные
+низкие адреса группируются через `ЭКВИВ`. `ДК` сохраняет поля нестандартных кодировок
 и левых экстракодов: обычная запись экстракода в БЕМШ выравнивает его вправо.
 `КОНК` сохраняет отдельные полусловные данные, `КОНД` — целые слова данных.
 Заполнитель `КОНК В'02200000'` перед меткой не записывается: метка
 выравнивает следующую команду или данные на начало слова, и БЕМШ сам
 дополняет предыдущее слово командой `МОДА` (`02200000`).
+Если база и цель — локальные метки, адреса оформлены через
+`УПОТР БАЗА(Мрегистр)` и обычный операнд `СЧ МЕТКА`. Перед абсолютной
+локальной ссылкой базирование отменяется директивой `ОТМЕН (Мрегистр)`.
+Разности с внешней базой или целью остаются явными. См.
+[проверку локального базирования](../docs/reports/bemsh-using.md).
 Для строк и упакованных имён по возможности сохранены комментарии листинга.
+Фиксированные обращения к данным дополнительно именованы разностями меток: 145 замен после анализа двух- и трёхзначных операндов. Построчная ведомость и основания находятся в [отчёте](../docs/reports/bemsh-data-differences.md).
 Словарные записи заканчиваются в `02737`. Вспомогательная функция
 `02745..02747`, расположенная в том же модуле, записана командами.
 
@@ -139,7 +150,7 @@ make bemsh-recover
 
 ## Состав модулей
 
-Границы в таблице восьмеричные, обе включены. Помимо этих 41 модулей БЕМШ,
+Границы в таблице восьмеричные, обе включены. Помимо этих 34 модулей БЕМШ,
 в `*PERSO` входит нулевой модуль `PROGRAM`, собираемый историческим `*ASSEM`
 из трёх строк Madlen. Восстановленный образ его не содержит, поскольку
 он не занимает памяти.
@@ -148,42 +159,48 @@ make bemsh-recover
 |---|---|---|---|
 | PMON | [monitor.be](monitor.be) | `00000..00777` | Frozen resident snapshot (archive only) |
 | PSTART | [entry.be](entry.be) | `01000..01177` | Startup and word lookup |
-| PDICT | [dictionary.be](dictionary.be) | `01200..01602` | Dictionary buckets and resident word records |
-| DICT02 | [dictionary-02.be](dictionary-02.be) | `01603..02023` | Dictionary buckets and resident word records |
-| DICT03 | [dictionary-03.be](dictionary-03.be) | `02024..02232` | Dictionary buckets and resident word records |
-| DICT04 | [dictionary-04.be](dictionary-04.be) | `02233..02342` | Dictionary buckets and resident word records |
-| DICT05 | [dictionary-05.be](dictionary-05.be) | `02343..02747` | Dictionary buckets and resident word records |
-| PCALL | [calls.be](calls.be) | `02750..03272` | Callable dispatch, errors, bindings and stacks |
-| CALL02 | [calls-02.be](calls-02.be) | `03273..03460` | Callable dispatch, errors, bindings and stacks |
+| PDICT | [dictionary.be](dictionary.be) | `01200..01636` | Dictionary buckets and resident word records |
+| DICT02 | [dictionary-02.be](dictionary-02.be) | `01637..02132` | Dictionary buckets and resident word records |
+| DICT03 | [dictionary-03.be](dictionary-03.be) | `02133..02331` | Dictionary buckets and resident word records |
+| DICT04 | [dictionary-04.be](dictionary-04.be) | `02332..02747` | Dictionary buckets and resident word records |
+| PCALL | [calls.be](calls.be) | `02750..03274` | Callable dispatch, errors, bindings and stacks |
+| CALL02 | [calls-02.be](calls-02.be) | `03275..03460` | Callable dispatch, errors, bindings and stacks |
 | PCMP1 | [compiler1.be](compiler1.be) | `03461..04213` | Compiler and intermediate operations, part 1 |
 | PCMP2 | [compiler2.be](compiler2.be) | `04214..05006` | Compiler and intermediate operations, part 2 |
-| PCODE | [codegen.be](codegen.be) | `05007..05227` | Function finalization and code emission |
-| PINIT | [initialize.be](initialize.be) | `05230..05427` | Cold start and runtime initialization |
-| PHEAP | [heap.be](heap.be) | `05430..06342` | Allocation, collection and runtime helpers |
-| PREAD | [reader.be](reader.be) | `06343..06747` | Item reader and character/runtime helpers |
-| READ02 | [reader-02.be](reader-02.be) | `06750..07513` | Item reader and character/runtime helpers |
+| PCODE | [codegen.be](codegen.be) | `05007..06342` | Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| PREAD | [reader.be](reader.be) | `06343..06670` | Item reader and character/runtime helpers |
+| READ02 | [reader-02.be](reader-02.be) | `06671..07513` | Item reader and character/runtime helpers |
 | PRUN1 | [runtime1.be](runtime1.be) | `07514..07777` | Resident routines 07514..07777 |
-| PRUN2 | [runtime2.be](runtime2.be) | `10000..10137` | Resident routines 10000..10777 |
-| RUN202 | [runtime2-02.be](runtime2-02.be) | `10140..10777` | Resident routines 10000..10777 |
-| PRUN3 | [runtime3.be](runtime3.be) | `11000..11777` | Resident routines 11000..11777 |
-| PFILE | [files.be](files.be) | `12000..12043` | POPMESS and adjacent resident functions |
-| FILE02 | [files-02.be](files-02.be) | `12044..12777` | POPMESS and adjacent resident functions |
+| PRUN2 | [runtime2.be](runtime2.be) | `10000..10050` | Resident routines 10000..10777 |
+| RUN202 | [runtime2-02.be](runtime2-02.be) | `10051..10051` | Resident routines 10000..10777 |
+| RUN203 | [runtime2-03.be](runtime2-03.be) | `10052..11777` | Resident routines 10000..10777; Resident routines 11000..11777 |
+| PFILE | [files.be](files.be) | `12000..12044` | POPMESS and adjacent resident functions |
+| FILE02 | [files-02.be](files-02.be) | `12045..12777` | POPMESS and adjacent resident functions |
 | PRUN4 | [runtime4.be](runtime4.be) | `13000..13777` | Resident routines 13000..13777 |
-| PRUN5 | [runtime5.be](runtime5.be) | `14000..14227` | Resident routines 14000..14777 |
-| RUN502 | [runtime5-02.be](runtime5-02.be) | `14230..14457` | Resident routines 14000..14777 |
-| RUN503 | [runtime5-03.be](runtime5-03.be) | `14460..14777` | Resident routines 14000..14777 |
-| PRUN6 | [runtime6.be](runtime6.be) | `15000..15777` | Resident routines 15000..15777 |
-| PRECS | [records.be](records.be) | `16000..16777` | Record shifting and runtime functions |
-| PWORK | [work.be](work.be) | `17000..17253` | Compiler work stacks and continuations |
-| WORK02 | [work-02.be](work-02.be) | `17254..17471` | Compiler work stacks and continuations |
-| WORK03 | [work-03.be](work-03.be) | `17472..17774` | Compiler work stacks and continuations |
-| PSUP | [supervisor.be](supervisor.be) | `17775..20665` | Supervisor, activation and console services |
-| SUPV02 | [supervisor-02.be](supervisor-02.be) | `20666..21257` | Supervisor, activation and console services |
-| PCHAR | [characters.be](characters.be) | `21260..21777` | Character conversion, tables and buffers |
-| PDIAG | [diagnostics.be](diagnostics.be) | `22000..23777` | Resident helper code and associated data |
+| PRUN5 | [runtime5.be](runtime5.be) | `14000..14220` | Resident routines 14000..14777 |
+| RUN502 | [runtime5-02.be](runtime5-02.be) | `14221..14401` | Resident routines 14000..14777 |
+| RUN503 | [runtime5-03.be](runtime5-03.be) | `14402..14777` | Resident routines 14000..14777 |
+| PRUN6 | [runtime6.be](runtime6.be) | `15000..16777` | Resident routines 15000..15777; Record shifting and runtime functions |
+| PWORK | [work.be](work.be) | `17000..17076` | Compiler work stacks and continuations |
+| WORK02 | [work-02.be](work-02.be) | `17077..17565` | Compiler work stacks and continuations |
+| WORK03 | [work-03.be](work-03.be) | `17566..17774` | Compiler work stacks and continuations |
+| PSUP | [supervisor.be](supervisor.be) | `17775..20714` | Supervisor, activation and console services |
+| SUPV02 | [supervisor-02.be](supervisor-02.be) | `20715..21257` | Supervisor, activation and console services |
+| PCHAR | [characters.be](characters.be) | `21260..23777` | Character conversion, tables and buffers; Resident helper code and associated data |
 | PLIB | [library.be](library.be) | `24000..25420` | Library loading and associated storage |
-| PCMP3 | [compiler3.be](compiler3.be) | `25421..26377` | Compiler continuation cluster |
-| PDATA1 | [resident1.be](resident1.be) | `26400..27777` | Remaining resident image, part 1 |
-| PDATA2 | [resident2.be](resident2.be) | `30000..31777` | Remaining resident image, part 2 |
-| PDATA3 | [resident3.be](resident3.be) | `32000..33063` | Remaining resident image, part 3 |
+| PCMP3 | [compiler3.be](compiler3.be) | `25421..27777` | Compiler continuation cluster; Remaining resident image, part 1 |
+| PDATA2 | [resident2.be](resident2.be) | `30000..33063` | Remaining resident image, part 2; Remaining resident image, part 3 |
 | PTAIL | [snapshot.be](snapshot.be) | `33064..35777` | Trailing saved image (archive only) |
+
+Системные имена Madlen `READ*`, `MONCARD*`, `STOP*` в адаптере сохраняют
+локальные алиасы `RD`, `MC`, `ST` через `ВНЕШД`: звёздочка недопустима
+в локальном выражении БЕМШ. Для обычных межмодульных входов алиасы не нужны.
+
+Ссылки на код через внешнюю метку со смещением запрещены: целевое слово
+должно иметь собственную метку `ВХОДН`, импортируемую по имени. Проверка
+сборки отклоняет арифметику над именами из `ВНЕШ`, `ВНЕШН`, `ВНЕШД`.
+
+Числовые операнды индексных переходов запрещены. Статическое смещение
+записывается через метку целевого слова и метку базы, например
+`ПЕ A02762-A02745(М10)`. Для таблицы с переменным индексом указывается
+её метка, например `ПБ A16351(М15)`. Машинное полуслово сохраняется.

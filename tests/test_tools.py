@@ -35,6 +35,62 @@ show_poplib_catalog = load_module(
 make_poplib = load_module("make_poplib", ROOT / "tools" / "make-poplib.py")
 
 
+bemsh_poplan = load_module("bemsh_poplan", ROOT / "tools" / "bemsh-poplan.py")
+
+
+class BemshExternalEntryTests(unittest.TestCase):
+    def test_local_using_preserves_absolute_and_external_operands(self):
+        source = ['TEST СТАРТ 0', 'OWNER ВНЕШ EXTERNAL',
+                  'BASE УИА BASE(М10)', ' СЧ CELL-BASE(М10)',
+                  ' ЗП EXTERNAL-BASE(М10)', ' МОДА CELL',
+                  ' СЧ CELL-BASE(М10)', ' СЛИА CELL-BASE(М10)',
+                  'CELL КОНД 0', ' ФИНИШ']
+        result = bemsh_poplan.local_using(source)
+        self.assertIn(' УПОТР BASE(М10)', result)
+        self.assertEqual(result.count(' СЧ CELL'), 2)
+        self.assertIn(' ЗП EXTERNAL-BASE(М10)', result)
+        self.assertIn(' СЛИА CELL-BASE(М10)', result)
+        self.assertEqual(result[result.index(' МОДА CELL')-1], ' ОТМЕН (М10)')
+        self.assertEqual(result[result.index('CELL КОНД 0')-1], ' ОТМЕН (М10)')
+        self.assertEqual(bemsh_poplan.local_using(result), result)
+
+    def test_rejects_offsets_for_macro_and_native_imports(self):
+        declarations = ["OWNER ВНЕШ ENTRY,(ALIAS,OTHER)",
+                        "ENTRY ВНЕШН OWNER.ENTRY", "ENTRY ВНЕШД ENTRY*"]
+        for declaration in declarations:
+            for expression in ["ENTRY+3", "ENTRY-'3'", "3+ENTRY"]:
+                with self.subTest(declaration=declaration, expression=expression):
+                    with self.assertRaisesRegex(ValueError, 'named external entry'):
+                        bemsh_poplan.check_external_offsets(
+                            declaration+'\n ПБ '+expression+'\n', 'fixture.be')
+        with self.assertRaises(ValueError):
+            bemsh_poplan.check_external_offsets(
+                'OWNER ВНЕШ (LOCAL,ENTRY)\n ПБ LOCAL+1\n', 'alias.be')
+
+    def test_accepts_named_entries_and_local_data_offsets(self):
+        bemsh_poplan.check_external_offsets(
+            'OWNER ВНЕШ (OWNER,),ENTRY\n ПБ ENTRY\n ПБ OWNER\n'
+            ' МОДА BUFFER+13\n СДА 64+24\n* ENTRY+3\n', 'fixture.be')
+
+    def test_rejects_external_register_base_and_numeric_branch(self):
+        with self.assertRaisesRegex(ValueError, 'external register base'):
+            bemsh_poplan.check_external_offsets(
+                "OWNER ВНЕШ BASE\n УИА BASE(М1)\n НТЖ VALUE\n ПБ '15'(М1)\n", 'indexed.be')
+        bemsh_poplan.check_external_offsets(
+            "OWNER ВНЕШ BASE\n УИА BASE(М1)\n ПБ TARGET-BASE(М1)\n", 'named.be')
+
+    def test_rejects_numeric_branch_with_a_local_or_unknown_base(self):
+        for prefix in ['', 'LOCAL УИА LOCAL(М2)\n']:
+            with self.subTest(prefix=prefix):
+                with self.assertRaisesRegex(ValueError, 'indexed target'):
+                    bemsh_poplan.check_external_offsets(prefix+" ПЕ '230'(М2)\n", 'local.be')
+
+    def test_all_checked_in_sources_use_named_external_entries(self):
+        for path in (ROOT/'bemsh').rglob('*.be'):
+            with self.subTest(source=path):
+                bemsh_poplan.check_external_offsets(path.read_text(), str(path))
+
+
 class NormalizeOutputTests(unittest.TestCase):
     def test_removes_session_framing(self):
         text = (

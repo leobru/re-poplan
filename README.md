@@ -43,7 +43,7 @@ Generated files are written under `build/`:
 Individual targets are available as `make image`, `make trace`,
 `make listing`, `make calls`, and `make dictionary`.
 
-The recovered [BEMSH sources](bemsh/README.md) are split into 41 modules and
+The recovered [BEMSH sources](bemsh/README.md) are split into 34 modules and
 assemble under historical Monitor Dubna, producing a native `*PERSO` library
 and a byte-identical reconstruction of the full 92,160-byte image:
 
@@ -57,7 +57,7 @@ Both BEMSH libraries include a zero-length Madlen
 [PROGRAM](src/bemsh-program.madlen) importing `PSTART`; `*EXECUTE` loads
 them directly without a `*MAIN` card.
 
-This requires the installed Monitor volume `2048` as well as `2148`.
+This requires the installed Monitor volumes `2048`, `2148` and the system macro package on `2099`.
 The [verification report](docs/reports/bemsh-rebuild.md) records the assembly,
 load audit and historical execution comparisons. `make bemsh-code-audit` checks
 that established executable words are written as instructions in both source

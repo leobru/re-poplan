@@ -2,32 +2,17 @@
 * Fixed entries: 33064 startup, 33065 card input, 33066 exit.
 * MONCARD* is resolved by the Monitor linker, never by address.
 PBRIDG СТАРТ '33064'
-М1 ЭКВ '1'
-М2 ЭКВ '2'
-М3 ЭКВ '3'
-М4 ЭКВ '4'
-М5 ЭКВ '5'
-М6 ЭКВ '6'
-М7 ЭКВ '7'
-М10 ЭКВ '10'
-М11 ЭКВ '11'
-М12 ЭКВ '12'
-М13 ЭКВ '13'
-М14 ЭКВ '14'
-М15 ЭКВ '15'
-М16 ЭКВ '16'
-М17 ЭКВ '17'
+ М
+ Б
+PSTART ВНЕШ A01002
+PDICT ВНЕШ A01513,A01563
+PCODE ВНЕШ A05230
+READ02 ВНЕШ A07473
+FILE02 ВНЕШ A12553
+PSUP ВНЕШ A20377,A20666
 RD ВНЕШД READ*
 MC ВНЕШД MONCARD*
 ST ВНЕШД STOP*
-A01002 ВНЕШН PSTART.A01002
-A01513 ВНЕШН PDICT.A01513
-A01563 ВНЕШН PDICT.A01563
-A05230 ВНЕШН PINIT.
-A07473 ВНЕШН READ02.A07473
-A12553 ВНЕШН FILE02.A12553
-A20377 ВНЕШН PSUP.A20377
-A20666 ВНЕШН SUPV02.
  ВХОДН PLST
  ВХОДН PLREAD
  ВХОДН PLXIT

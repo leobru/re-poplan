@@ -372,3 +372,23 @@ test log as passing without checking the command's final exit status.
 Consult `subroutines-from-trace.md` rather than duplicating its full evolving
 address catalog here. Treat historical profile counts in documentation as
 measurements tied to their stated corpus and revision, not current truth.
+
+Use the system `М` and `Б` macros; load the compiled package from volume
+2099 zone 0070 with `ЧТКОМП440070` before translation. The build mounts it
+read-only on unit 44 and verifies its hash. Do not clear that package with
+`БЛМАК`/`БТМАЛФ` after loading it. `М` does not define М0: write zero as 0.
+Group ordinary imports with `OWNER ВНЕШ ENTRY1,ENTRY2`; preserve external
+names when there is no local conflict. Use `OWNER ВНЕШ (OWNER,)` for its
+implicit first-word entry. Group fixed low-address definitions with `ЭКВИВ`.
+The bridge still needs `ВНЕШД` aliases for Madlen names containing `*`.
+
+Never address executable entries as an imported symbol plus a constant.
+Export and import a label on the actual destination word. BEMSH builds
+reject arithmetic on external symbols, including grouped ВНЕШ imports.
+
+Numeric indexed branches are forbidden even after loading a fixed external
+base into a register. Name the target and express its displacement as
+TARGET-BASE(index), retaining the original word. Use named table bases
+for variable indexed dispatch. Saved GOST buffers and POPMESS descriptors
+are data even when their bytes resemble branches. See the named-entry
+report in docs/reports/bemsh-rebuild.md for evidence and remaining data offsets.
