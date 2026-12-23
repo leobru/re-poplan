@@ -74,17 +74,33 @@ class BemshProcedureSurveyTests(unittest.TestCase):
         self.assertEqual((by_name['PSEL']['first'], by_name['PSEL']['end']),
                          ('07107', '07142'))
         self.assertEqual((by_name['PREAD']['first'], by_name['PREAD']['end']),
-                         ('06130', '06600'))
+                         ('06130', '06410'))
         self.assertEqual(by_name['P17624']['end'], '20073')
         self.assertEqual(by_name['PSUP']['first'], '20073')
         self.assertEqual((by_name['P16341']['first'], by_name['P16341']['end']),
-                         ('16341', '17000'))
+                         ('16341', '16421'))
+        self.assertEqual((by_name['P20110']['first'], by_name['P20110']['end']),
+                         ('20110', '20144'))
+        self.assertEqual(by_name['WORK03']['first'], '17571')
         self.assertEqual({r['base']: r['module'] for r in scopes
                           if r['base'] in {'05213', '07107'}},
                          {'05213': 'PCONS', '07107': 'PSEL'})
         entry = next(r for r in calls if r['entry'] == '03316')
         self.assertEqual(entry['classification'], 'POPLAN POP_ACC')
         self.assertIn('function-shaped word; provenance requires review', entry['reasons'])
+
+    def test_reviewed_data_and_executable_zero_word_are_distinguished(self):
+        modules, _, _ = bemsh_procedures.analyze()
+        rows = {r['slot']: r for m in modules for r in bemsh_procedures.source_rows(m)
+                if r['op'] != 'УПОТР'}
+        for first, end in bemsh_poplan.REVIEWED_DATA_POOLS:
+            for address in range(first, end):
+                self.assertEqual(rows[address*2]['op'], 'КОНД', f'{address:05o}')
+        for text in bemsh_poplan.DATA_INVENTORY['retained_code']:
+            self.assertNotIn(rows[int(text, 8)*2]['op'], {'КОНД', 'КОНК', 'ПАМ'}, text)
+        self.assertEqual(rows[0o15553*2]['op'], 'ЗП')
+        self.assertEqual(rows[0o15553*2+1]['op'], 'ЗП')
+        self.assertEqual(rows[0o20142*2]['operand'], "В'0000000000077777'")
 
     def test_reviewed_calls_keep_real_bases_and_dynamic_continuations(self):
         data = bemsh_poplan.image(ROOT/'build/poplan.bin')

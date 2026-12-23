@@ -297,7 +297,7 @@ def main():
     pairs = modifier_branches(modules, [r for r in rows+shared_rows if r['form'] == 'direct'])
     args.directory.mkdir(parents=True,exist_ok=True)
     hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc']+[
+              for p in [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc', ROOT/'bemsh/data-pools.json']+[
                   ROOT/'bemsh'/m['file'] for m in modules]}
     counts = {}
     for module in modules:

@@ -20,6 +20,10 @@ SOURCE = ROOT / 'bemsh'
 BUILD = ROOT / 'build/bemsh'
 PROGRAM_SOURCE = ROOT / 'src/bemsh-program.madlen'
 MACROS_SOURCE = SOURCE / 'macros.inc'
+DATA_POOLS_SOURCE = SOURCE / 'data-pools.json'
+DATA_INVENTORY = json.loads(DATA_POOLS_SOURCE.read_text())
+REVIEWED_DATA_POOLS = [(int(p['first'], 8), int(p['end'], 8))
+                       for p in DATA_INVENTORY['pools']]
 SHA = HOST['SOURCE_SHA256']
 LATIN = HOST['LATIN']
 
@@ -203,7 +207,7 @@ def image(path):
     return HOST['words'](raw)
 
 
-def read_listing(path, data):
+def read_listing(path, data, *, apply_reviewed_data=True):
     halves, comments, labels = {}, {}, {}
     address = None
     for line in path.read_text().splitlines():
@@ -275,6 +279,11 @@ def read_listing(path, data):
         for address in range(first, end):
             halves.pop(address*2, None)
             halves.pop(address*2+1, None)
+    if apply_reviewed_data:
+        for first, end in REVIEWED_DATA_POOLS:
+            for address in range(first, end):
+                halves.pop(address*2, None)
+                halves.pop(address*2+1, None)
     return halves, comments, labels
 
 
@@ -519,12 +528,12 @@ def based_branches(data, halves, units, partition=False):
     return result
 
 
-def linked_units(data, halves):
+def linked_units(data, halves, legacy_halves=None):
     """Partition resident modules to fit BEMSH's 19 explicit-entry slots."""
     # Retain the established partition while adding the newly recovered
     # computed-dispatch bodies. merge_based_units below recomputes actual
     # interfaces with every decoded instruction, checking the 19-entry limit.
-    legacy_halves = dict(halves)
+    legacy_halves = dict(halves if legacy_halves is None else legacy_halves)
     legacy_halves.update(PARTITION_ONLY_DATA)
     partition_halves = {slot: op for slot, op in legacy_halves.items()
                         if not (0o5347 <= slot//2 < 0o5353 or
@@ -757,10 +766,26 @@ def merge_based_units(data, halves, units, entry_sets):
             combined.add('P16341')
         else:
             regrouped.append((name, filename, first, end, purpose))
+    extracted = []
+    for name, filename, first, end, purpose in regrouped:
+        if name == 'P17150':
+            end = 0o17571
+        elif name == 'WORK03':
+            first = 0o17571
+        cuts = tuple(int(a, 8) for a in DATA_INVENTORY['procedure_cuts'].get(name, []))
+        if any(not first < a < end for a in cuts):
+            raise ValueError(f'{name}: reviewed data-pool cut outside its module')
+        starts = (first,)+cuts
+        for index, (a, b) in enumerate(zip(starts, starts[1:]+(end,))):
+            entry = name if index == 0 else f'P{a:05o}'
+            source = filename if index == 0 else f'p{a:05o}'
+            extracted.append((entry, source, a, b, purpose))
+            if cuts:
+                combined.add(entry)
     merged = [(name, filename, first, end,
                re.sub(r'^Procedure group [0-7]{5}\.\.[0-7]{5}',
                       f'Procedure group {first:05o}..{end-1:05o}', purpose))
-              for name, filename, first, end, purpose in regrouped]
+              for name, filename, first, end, purpose in extracted]
     combined.update({'P05447', 'PREAD', 'P17624', 'PSUP', 'P22246'})
     owners = {a: name for name, _, first, end, _ in merged
               if 0o1000 <= first < 0o33064 for a in range(first, end)}
@@ -1037,7 +1062,10 @@ def dictionary_property_constants(address, word):
 def recover(args):
     data = image(args.image)
     halves, notes, labels = read_listing(args.listing, data)
-    units, owners, exported = linked_units(data, halves)
+    # Keep the old coarse partition stable. New data classifications affect
+    # emitted source and interfaces, not the historical partition heuristic.
+    legacy_halves, _, _ = read_listing(args.listing, data, apply_reviewed_data=False)
+    units, owners, exported = linked_units(data, halves, legacy_halves)
     exported = {name: {data_structure_address(address)[0] for address in addresses}
                 for name, addresses in exported.items()}
     based = based_branches(data, halves, units)
@@ -1111,7 +1139,10 @@ def recover(args):
                 elif "п'" in note or "д'" in note:
                     body += comment(note)
                 if text is None and pointers is None and scalar is None:
-                    word_lines += [f" КОНД В'{data[address]:016o}'"]
+                    if data[address] == 0 and any(a <= address < b for a, b in REVIEWED_DATA_POOLS):
+                        word_lines += [" КОНД В'0'"]
+                    else:
+                        word_lines += [f" КОНД В'{data[address]:016o}'"]
             if address in unit_destinations:
                 word_lines[0] = f'A{address:05o}' + word_lines[0]
             body += word_lines
@@ -1123,9 +1154,9 @@ def recover(args):
             header += comment('Tags: 640 integer, 644 word, 650 UNDEF, 660 function, 664 special function, 720 list. 654 is the initial TERMIN value.')
             header += comment('Property halfwords: M15V supplies nine property bits; A supplies the collision link. F literals are decimal integers or syntax codes.')
         definitions = [f"М{r} ЭКВ '{r}'" for r in sorted(registers, key=lambda x: int(x, 8))]
-        if name == 'P16341':
-            definitions.append('RBASE ЭКВ P16341+2000')
-            header += comment('M1 coordinate is P16341+2000 (decimal), not a dependency on code at 22261.')
+        if 0o16341 <= first < 0o17000:
+            definitions.append(f'RBASE ЭКВ {name}+{0o22261-first}')
+            header += comment(f'M1 coordinate is {name}+{0o22261-first} (decimal), not a dependency on code at 22261.')
         diagnostics = {int(n, 8) for line in body for n in re.findall(r'\bE([0-7]{5})\b', line)}
         definitions += [f"E{n:05o} ЭКВ '{n:o}'" for n in sorted(diagnostics)]
         # Monitor queues imports breadth first. Queue the complete placement
@@ -1148,7 +1179,7 @@ def recover(args):
             first <= a < end for a in unit_destinations) + 1
         if name == 'PSTART':
             symbols += len(core)-1
-        if name == 'P16341':
+        if 0o16341 <= first < 0o17000:
             symbols += 1  # local virtual-coordinate alias RBASE
         if symbols >= 1000:
             raise ValueError(f'{name}: split this unit ({symbols} symbols)')

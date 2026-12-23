@@ -1,0 +1,3887 @@
+{
+  "image_sha256": "98307635094cc68ed6e4a6e733de3fd5c32d363dfeb2b6ee179ed131f5d88ef9",
+  "pools": [
+    {
+      "first": "03013",
+      "end": "03014",
+      "role": "Callable-dispatch scratch after the descriptor pool",
+      "next_entry": "03014",
+      "words": [
+        {
+          "address": "03013",
+          "value": "0000000000000000",
+          "source": "bemsh/calls.be:89",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "03175",
+      "end": "03206",
+      "role": "Error-formatting saved registers and scratch",
+      "next_entry": "03206",
+      "words": [
+        {
+          "address": "03175",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:235",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03176",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:236",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03177",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:237",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03200",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:238",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03201",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:239",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03202",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:240",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03203",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:241",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03204",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:242",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03205",
+          "value": "0000000000000000",
+          "source": "bemsh/p03014.be:243",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "03451",
+      "end": "03456",
+      "role": "Numeric-update saved operand, exponent mask, tag masks",
+      "next_entry": "03461",
+      "words": [
+        {
+          "address": "03451",
+          "value": "0000000000000000",
+          "source": "bemsh/calls-02.be:225",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03452",
+          "value": "0560000000000000",
+          "source": "bemsh/calls-02.be:226",
+          "legacy_opcodes": [
+            "\u041a\u041a",
+            null
+          ]
+        },
+        {
+          "address": "03453",
+          "value": "6400000000000000",
+          "source": "bemsh/calls-02.be:227",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03454",
+          "value": "7740000000000000",
+          "source": "bemsh/calls-02.be:228",
+          "legacy_opcodes": [
+            "\u041f\u0418\u041e",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03455",
+          "value": "7200000000000000",
+          "source": "bemsh/calls-02.be:229",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "03504",
+      "end": "03506",
+      "role": "Compiler IR head and append state",
+      "next_entry": "03506",
+      "words": [
+        {
+          "address": "03504",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:77",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03505",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:78",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "03637",
+      "end": "03673",
+      "role": "Compiler state and dictionary VALOF-address table after nonreturning ERROR_DISPATCH",
+      "next_entry": "03673",
+      "words": [
+        {
+          "address": "03637",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:260",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03640",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:261",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03641",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:262",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03642",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:263",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03643",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:264",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03644",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:265",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03645",
+          "value": "0000000000000001",
+          "source": "bemsh/compiler1.be:266",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03646",
+          "value": "0000000000000001",
+          "source": "bemsh/compiler1.be:267",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03647",
+          "value": "0000000000002317",
+          "source": "bemsh/compiler1.be:268",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03650",
+          "value": "0000000000002427",
+          "source": "bemsh/compiler1.be:269",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03651",
+          "value": "0000000000002447",
+          "source": "bemsh/compiler1.be:270",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03652",
+          "value": "0000000000002273",
+          "source": "bemsh/compiler1.be:271",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03653",
+          "value": "0000000000002247",
+          "source": "bemsh/compiler1.be:272",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03654",
+          "value": "0000000000002303",
+          "source": "bemsh/compiler1.be:273",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03655",
+          "value": "0000000000002443",
+          "source": "bemsh/compiler1.be:274",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03656",
+          "value": "0000000000002237",
+          "source": "bemsh/compiler1.be:275",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03657",
+          "value": "0000000000002307",
+          "source": "bemsh/compiler1.be:276",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03660",
+          "value": "0000000000002227",
+          "source": "bemsh/compiler1.be:277",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03661",
+          "value": "0000000000002253",
+          "source": "bemsh/compiler1.be:278",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03662",
+          "value": "0000000000002327",
+          "source": "bemsh/compiler1.be:279",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03663",
+          "value": "0000000000002333",
+          "source": "bemsh/compiler1.be:280",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03664",
+          "value": "0000000000002337",
+          "source": "bemsh/compiler1.be:281",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03665",
+          "value": "0000000000002343",
+          "source": "bemsh/compiler1.be:282",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03666",
+          "value": "0000000000002347",
+          "source": "bemsh/compiler1.be:283",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03667",
+          "value": "0000000000002353",
+          "source": "bemsh/compiler1.be:284",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03670",
+          "value": "0000000000002363",
+          "source": "bemsh/compiler1.be:285",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03671",
+          "value": "0000000000002367",
+          "source": "bemsh/compiler1.be:286",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "03672",
+          "value": "0000000000002433",
+          "source": "bemsh/compiler1.be:287",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "04362",
+      "end": "04377",
+      "role": "Compiler state, code-emission masks and scratch",
+      "next_entry": "04426",
+      "words": [
+        {
+          "address": "04362",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:905",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04363",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:906",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04364",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:907",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "04365",
+          "value": "0000000000000001",
+          "source": "bemsh/compiler1.be:908",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04366",
+          "value": "2400000000000000",
+          "source": "bemsh/compiler1.be:909",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04367",
+          "value": "0000000000002377",
+          "source": "bemsh/compiler1.be:910",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04370",
+          "value": "0000000000002223",
+          "source": "bemsh/compiler1.be:911",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04371",
+          "value": "0010000000000000",
+          "source": "bemsh/compiler1.be:912",
+          "legacy_opcodes": [
+            "\u0421\u0427",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04372",
+          "value": "0000000000002233",
+          "source": "bemsh/compiler1.be:913",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04373",
+          "value": "0000000000002067",
+          "source": "bemsh/compiler1.be:914",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04374",
+          "value": "0120000000000000",
+          "source": "bemsh/compiler1.be:915",
+          "legacy_opcodes": [
+            "\u0421\u0411\u0420",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04375",
+          "value": "0000000000002243",
+          "source": "bemsh/compiler1.be:916",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04376",
+          "value": "2200000000000000",
+          "source": "bemsh/compiler1.be:917",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "04463",
+      "end": "04465",
+      "role": "Compiler IR chain head and append location; 04462 is executable",
+      "next_entry": "",
+      "words": [
+        {
+          "address": "04463",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1006",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04464",
+          "value": "0000000000004462",
+          "source": "bemsh/compiler1.be:1007",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "04505",
+      "end": "04507",
+      "role": "Compiler temporary values following terminal transfer",
+      "next_entry": "04507",
+      "words": [
+        {
+          "address": "04505",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1056",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04506",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1057",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "04617",
+      "end": "04623",
+      "role": "Compiler scratch following nonreturning ERROR_DISPATCH",
+      "next_entry": "04623",
+      "words": [
+        {
+          "address": "04617",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1260",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04620",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1261",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04621",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1262",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "04622",
+          "value": "0000000000000000",
+          "source": "bemsh/compiler1.be:1263",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "05204",
+      "end": "05207",
+      "role": "Code-builder state after constant pool",
+      "next_entry": "05207",
+      "words": [
+        {
+          "address": "05204",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen.be:273",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05205",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen.be:274",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05206",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen.be:275",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "05371",
+      "end": "05374",
+      "role": "Cold-start callback descriptors and zero state",
+      "next_entry": "05405",
+      "words": [
+        {
+          "address": "05371",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:209",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05372",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:210",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05373",
+          "value": "6600000000000000",
+          "source": "bemsh/codegen-02.be:211",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "05376",
+      "end": "05405",
+      "role": "Cold-start state and saved values",
+      "next_entry": "05405",
+      "words": [
+        {
+          "address": "05376",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:215",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05377",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:216",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05400",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:217",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05401",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:218",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05402",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:219",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05403",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:220",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05404",
+          "value": "0000000000000000",
+          "source": "bemsh/codegen-02.be:221",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "05502",
+      "end": "05523",
+      "role": "COREUSED/heap bounds and size-indexed free-list heads",
+      "next_entry": "05523",
+      "words": [
+        {
+          "address": "05502",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:65",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05503",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:66",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05504",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:67",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05505",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:68",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05506",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:69",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05507",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:70",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05510",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:71",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05511",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:72",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05512",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:73",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05513",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:74",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05514",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:75",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05515",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:76",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05516",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:77",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05517",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:78",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05520",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:79",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05521",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:80",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "05522",
+          "value": "0000000000000000",
+          "source": "bemsh/p05447.be:81",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "06405",
+      "end": "06410",
+      "role": "Reader saved value and tagged word values 06406/06407",
+      "next_entry": "06410",
+      "words": [
+        {
+          "address": "06405",
+          "value": "0000000000000000",
+          "source": "bemsh/reader.be:232",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06406",
+          "value": "6440000000002410",
+          "source": "bemsh/reader.be:233",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06407",
+          "value": "6440000000002044",
+          "source": "bemsh/reader.be:234",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "06503",
+      "end": "06526",
+      "role": "Reader tagged list links and word values, including NIL-valued elements",
+      "next_entry": "06526",
+      "words": [
+        {
+          "address": "06503",
+          "value": "7200000000006506",
+          "source": "bemsh/p06424.be:118",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06504",
+          "value": "6440000000002044",
+          "source": "bemsh/p06424.be:119",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "06505",
+          "value": "7200000000006524",
+          "source": "bemsh/p06424.be:120",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06506",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:121",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06507",
+          "value": "7200000000006510",
+          "source": "bemsh/p06424.be:122",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06510",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:123",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06511",
+          "value": "7200000000006512",
+          "source": "bemsh/p06424.be:124",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06512",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:125",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06513",
+          "value": "7200000000006514",
+          "source": "bemsh/p06424.be:126",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06514",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:127",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06515",
+          "value": "7200000000006516",
+          "source": "bemsh/p06424.be:128",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06516",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:129",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06517",
+          "value": "7200000000006520",
+          "source": "bemsh/p06424.be:130",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06520",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:131",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06521",
+          "value": "7200000000006522",
+          "source": "bemsh/p06424.be:132",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06522",
+          "value": "6440000000000000",
+          "source": "bemsh/p06424.be:133",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06523",
+          "value": "7200000000006524",
+          "source": "bemsh/p06424.be:134",
+          "legacy_opcodes": [
+            "\u041a\u041e\u041d\u041a",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "06524",
+          "value": "0000000064400000",
+          "source": "bemsh/p06424.be:135",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0423\u0418"
+          ]
+        },
+        {
+          "address": "06525",
+          "value": "6440000000002044",
+          "source": "bemsh/p06424.be:136",
+          "legacy_opcodes": [
+            "\u0423\u0418",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "07757",
+      "end": "07761",
+      "role": "Packed-string printer saved values",
+      "next_entry": "07761",
+      "words": [
+        {
+          "address": "07757",
+          "value": "0000000000000000",
+          "source": "bemsh/runtime1.be:327",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "07760",
+          "value": "0000000000000000",
+          "source": "bemsh/runtime1.be:328",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "11421",
+      "end": "11432",
+      "role": "List-constructor state, masks, limits and saved registers",
+      "next_entry": "11432",
+      "words": [
+        {
+          "address": "11421",
+          "value": "0000000000000000",
+          "source": "bemsh/p11102.be:403",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "11422",
+          "value": "0000000000000000",
+          "source": "bemsh/p11102.be:404",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "11423",
+          "value": "0000000000000000",
+          "source": "bemsh/p11102.be:405",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "11424",
+          "value": "7777777777777777",
+          "source": "bemsh/p11102.be:406",
+          "legacy_opcodes": [
+            "\u0426\u0418\u041a\u041b",
+            "\u0426\u0418\u041a\u041b"
+          ]
+        },
+        {
+          "address": "11425",
+          "value": "0000000000077727",
+          "source": "bemsh/p11102.be:407",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0412\u0427\u0410\u0411"
+          ]
+        },
+        {
+          "address": "11426",
+          "value": "0000000000077717",
+          "source": "bemsh/p11102.be:408",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0412\u0427\u0410\u0411"
+          ]
+        },
+        {
+          "address": "11427",
+          "value": "0000000000000060",
+          "source": "bemsh/p11102.be:409",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "11430",
+          "value": "0000000000000000",
+          "source": "bemsh/p11102.be:410",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "11431",
+          "value": "0000000000000000",
+          "source": "bemsh/p11102.be:411",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "13450",
+      "end": "13451",
+      "role": "Runtime temporary after function descriptors",
+      "next_entry": "13451",
+      "words": [
+        {
+          "address": "13450",
+          "value": "0000000000000000",
+          "source": "bemsh/p13362.be:122",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "16237",
+      "end": "16254",
+      "role": "Record/array builder saved values and scratch",
+      "next_entry": "16254",
+      "words": [
+        {
+          "address": "16237",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:308",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16240",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:309",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16241",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:310",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16242",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:311",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16243",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:312",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16244",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:313",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16245",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:314",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16246",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:315",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16247",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:316",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16250",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:317",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16251",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:318",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16252",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:319",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16253",
+          "value": "0000000000000000",
+          "source": "bemsh/p16005.be:320",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "16310",
+      "end": "16313",
+      "role": "Number traversal scratch after numeric constants",
+      "next_entry": "16313",
+      "words": [
+        {
+          "address": "16310",
+          "value": "0000000000000000",
+          "source": "bemsh/p16254.be:61",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16311",
+          "value": "0000000000000000",
+          "source": "bemsh/p16254.be:62",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16312",
+          "value": "0000000000000000",
+          "source": "bemsh/p16254.be:63",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "16435",
+      "end": "16457",
+      "role": "Saved tagged byte and byte-indexed character classification table",
+      "next_entry": "16457",
+      "words": [
+        {
+          "address": "16435",
+          "value": "0000000000000000",
+          "source": "bemsh/p16421.be:38",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16436",
+          "value": "0000000000000000",
+          "source": "bemsh/p16421.be:39",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16437",
+          "value": "1515151515151515",
+          "source": "bemsh/p16421.be:40",
+          "legacy_opcodes": [
+            "\u0418\u041b\u0418",
+            "\u0418\u041b\u0418"
+          ]
+        },
+        {
+          "address": "16440",
+          "value": "1515141515151515",
+          "source": "bemsh/p16421.be:41",
+          "legacy_opcodes": [
+            "\u0418\u041b\u0418",
+            "\u0418\u041b\u0418"
+          ]
+        },
+        {
+          "address": "16441",
+          "value": "1515151515151515",
+          "source": "bemsh/p16421.be:42",
+          "legacy_opcodes": [
+            "\u0418\u041b\u0418",
+            "\u0418\u041b\u0418"
+          ]
+        },
+        {
+          "address": "16442",
+          "value": "0115151515151515",
+          "source": "bemsh/p16421.be:43",
+          "legacy_opcodes": [
+            "\u0418\u041b\u0418",
+            "\u0418\u041b\u0418"
+          ]
+        },
+        {
+          "address": "16443",
+          "value": "0003041512060310",
+          "source": "bemsh/p16421.be:44",
+          "legacy_opcodes": [
+            "\u0421\u0427\u041c",
+            "\u041a\u041e\u041d\u041a"
+          ]
+        },
+        {
+          "address": "16444",
+          "value": "0504030304030703",
+          "source": "bemsh/p16421.be:45",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16445",
+          "value": "0202020202020202",
+          "source": "bemsh/p16421.be:46",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16446",
+          "value": "0202030403030340",
+          "source": "bemsh/p16421.be:47",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16447",
+          "value": "1501010101010101",
+          "source": "bemsh/p16421.be:48",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16450",
+          "value": "0101010101010101",
+          "source": "bemsh/p16421.be:49",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16451",
+          "value": "0101010101010101",
+          "source": "bemsh/p16421.be:50",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16452",
+          "value": "0101010515041311",
+          "source": "bemsh/p16421.be:51",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16453",
+          "value": "0101010101010101",
+          "source": "bemsh/p16421.be:52",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16454",
+          "value": "0101010101010101",
+          "source": "bemsh/p16421.be:53",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16455",
+          "value": "0101010101010101",
+          "source": "bemsh/p16421.be:54",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "16456",
+          "value": "0101010101010115",
+          "source": "bemsh/p16421.be:55",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "first": "16555",
+      "end": "16605",
+      "role": "Mutable record descriptor, buffer and descriptor-advance sentinel",
+      "next_entry": "16605",
+      "words": [
+        {
+          "address": "16555",
+          "value": "1400000000016557",
+          "source": "bemsh/p16457.be:142",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "16556",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:143",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16557",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:144",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16560",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:145",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16561",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:146",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16562",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:147",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16563",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:148",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16564",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:149",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16565",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:150",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16566",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:151",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16567",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:152",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16570",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:153",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16571",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:154",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16572",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:155",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16573",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:156",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16574",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:157",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16575",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:158",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16576",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:159",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16577",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:160",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16600",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:161",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16601",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:162",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16602",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:163",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16603",
+          "value": "0000000000000000",
+          "source": "bemsh/p16457.be:164",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "16604",
+          "value": "1400000000016604",
+          "source": "bemsh/p16457.be:165",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f\u041c"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "17174",
+      "end": "17175",
+      "role": "Numeric/stack helper temporary after numeric constants",
+      "next_entry": "17175",
+      "words": [
+        {
+          "address": "17174",
+          "value": "0000000000000000",
+          "source": "bemsh/p17150.be:50",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "17234",
+      "end": "17240",
+      "role": "Function-finalization saved registers and result",
+      "next_entry": "17240",
+      "words": [
+        {
+          "address": "17234",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:108",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17235",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:109",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17236",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:110",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17237",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:111",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "17354",
+      "end": "17417",
+      "role": "Stack state and 32-word work array",
+      "next_entry": "17417",
+      "words": [
+        {
+          "address": "17354",
+          "value": "0000000000000001",
+          "source": "bemsh/p17175.be:253",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17355",
+          "value": "0000000000017377",
+          "source": "bemsh/p17175.be:254",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "17356",
+          "value": "0000000000000001",
+          "source": "bemsh/p17175.be:255",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17357",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:256",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17360",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:257",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17361",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:258",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17362",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:259",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17363",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:260",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17364",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:261",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17365",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:262",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17366",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:263",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17367",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:264",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17370",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:265",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17371",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:266",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17372",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:267",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17373",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:268",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17374",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:269",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17375",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:270",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17376",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:271",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17377",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:272",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17400",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:273",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17401",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:274",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17402",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:275",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17403",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:276",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17404",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:277",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17405",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:278",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17406",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:279",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17407",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:280",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17410",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:281",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17411",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:282",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17412",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:283",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17413",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:284",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17414",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:285",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17415",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:286",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17416",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:287",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "17560",
+      "end": "17571",
+      "role": "Work-stack state, message and continuation state; data cross the old module cut",
+      "next_entry": "17571",
+      "words": [
+        {
+          "address": "17560",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:469",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17561",
+          "value": "0000000000017557",
+          "source": "bemsh/p17175.be:470",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "17562",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:471",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17563",
+          "value": "1242505212470117",
+          "source": "bemsh/p17175.be:473",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "17564",
+          "value": "2045205631042513",
+          "source": "bemsh/p17175.be:474",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "17565",
+          "value": "3302704010020040",
+          "source": "bemsh/p17175.be:475",
+          "legacy_opcodes": [
+            null,
+            null
+          ]
+        },
+        {
+          "address": "17566",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:476",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17567",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:477",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17570",
+          "value": "0000000000000000",
+          "source": "bemsh/p17175.be:478",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "17577",
+      "end": "17602",
+      "role": "Mutable work-stack descriptor and saved value",
+      "next_entry": "17602",
+      "words": [
+        {
+          "address": "17577",
+          "value": "0000000000000000",
+          "source": "bemsh/work-03.be:27",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "17600",
+          "value": "0000000000017576",
+          "source": "bemsh/work-03.be:28",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "17601",
+          "value": "0000000000000000",
+          "source": "bemsh/work-03.be:29",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20141",
+      "end": "20144",
+      "role": "Activation-end scratch, 077777 count mask and increment 1",
+      "next_entry": "20144",
+      "words": [
+        {
+          "address": "20141",
+          "value": "0000000000000000",
+          "source": "bemsh/p20110.be:59",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20142",
+          "value": "0000000000077777",
+          "source": "bemsh/p20110.be:60",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0412\u0427\u0410\u0411"
+          ]
+        },
+        {
+          "address": "20143",
+          "value": "0000000000000001",
+          "source": "bemsh/p20110.be:61",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20362",
+      "end": "20456",
+      "role": "Console readiness/state and packed input/output buffers",
+      "next_entry": "20456",
+      "words": [
+        {
+          "address": "20362",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:242",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20363",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:243",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20364",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:244",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20365",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:245",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20366",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:246",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20367",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:247",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20370",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:248",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20371",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:249",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20372",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:250",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20373",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:251",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20374",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:252",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20375",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:254",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20376",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:255",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20377",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:257",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20400",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:259",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20401",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:260",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20402",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:261",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20403",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:262",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20404",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:263",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20405",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:264",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20406",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:265",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20407",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:266",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20410",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:267",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20411",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:268",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20412",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:269",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20413",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:270",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20414",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:271",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20415",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:272",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20416",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:273",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20417",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:274",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20420",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:275",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20421",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:276",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20422",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:277",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20423",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:278",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20424",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:279",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20425",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:280",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20426",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:281",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20427",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:282",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20430",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:283",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20431",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:284",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20432",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:285",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20433",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:286",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20434",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:287",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20435",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:288",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20436",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:289",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20437",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:290",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20440",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:291",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20441",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:292",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20442",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:293",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20443",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:294",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20444",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:295",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20445",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:296",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20446",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:297",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20447",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:298",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20450",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:299",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20451",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:300",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20452",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:301",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20453",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:302",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20454",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:303",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20455",
+          "value": "0000000000000000",
+          "source": "bemsh/p20170.be:304",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20531",
+      "end": "20536",
+      "role": "Startup/farewell output storage and packed-string descriptor",
+      "next_entry": "20564",
+      "words": [
+        {
+          "address": "20531",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:97",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20532",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:98",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20533",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:99",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20534",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:100",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20535",
+          "value": "3640000000000000",
+          "source": "bemsh/p20456.be:101",
+          "legacy_opcodes": [
+            "\u0423\u0418\u0410",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20562",
+      "end": "20564",
+      "role": "Saved clock values",
+      "next_entry": "20564",
+      "words": [
+        {
+          "address": "20562",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:131",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20563",
+          "value": "0000000000000000",
+          "source": "bemsh/p20456.be:132",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20571",
+      "end": "20573",
+      "role": "E67 control words read by 20564/20566; not REG instructions",
+      "next_entry": "20573",
+      "words": [
+        {
+          "address": "20571",
+          "value": "0002056644000000",
+          "source": "bemsh/p20564.be:20",
+          "legacy_opcodes": [
+            "\u0420\u0415\u0413",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20572",
+          "value": "0002057040000000",
+          "source": "bemsh/p20564.be:21",
+          "legacy_opcodes": [
+            "\u0420\u0415\u0413",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20647",
+      "end": "20660",
+      "role": "Compiler frame formatter work buffer and saved value",
+      "next_entry": "20660",
+      "words": [
+        {
+          "address": "20647",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:89",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20650",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:90",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20651",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:91",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20652",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:92",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20653",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:93",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20654",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:94",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20655",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:95",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20656",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:96",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20657",
+          "value": "0000000000000000",
+          "source": "bemsh/p20573.be:97",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20666",
+      "end": "20667",
+      "role": "Current callable header; overwritten at startup, before executable 20667",
+      "next_entry": "20667",
+      "words": [
+        {
+          "address": "20666",
+          "value": "6500000000000000",
+          "source": "bemsh/p20666.be:9",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "20670",
+      "end": "20673",
+      "role": "Mutable generated-frame values; 20667 and 20673 remain executable",
+      "next_entry": "20673",
+      "words": [
+        {
+          "address": "20670",
+          "value": "6400000000000012",
+          "source": "bemsh/p20666.be:11",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20671",
+          "value": "6400000000000012",
+          "source": "bemsh/p20666.be:12",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "20672",
+          "value": "6400000000000012",
+          "source": "bemsh/p20666.be:13",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "21124",
+      "end": "21125",
+      "role": "Packed descriptor link and base after tag/stride constants",
+      "next_entry": "21125",
+      "words": [
+        {
+          "address": "21124",
+          "value": "7142112300021123",
+          "source": "bemsh/p21075.be:54",
+          "legacy_opcodes": [
+            "\u0421\u0427\u0418",
+            "\u0420\u0415\u0413"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "21263",
+      "end": "21264",
+      "role": "Character-wrapper saved link following register return",
+      "next_entry": "21264",
+      "words": [
+        {
+          "address": "21263",
+          "value": "0000000000000000",
+          "source": "bemsh/characters.be:36",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "21430",
+      "end": "21431",
+      "role": "Character-converter saved input following conversion tables",
+      "next_entry": "21431",
+      "words": [
+        {
+          "address": "21430",
+          "value": "0000000000000000",
+          "source": "bemsh/p21264.be:144",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "21533",
+      "end": "21536",
+      "role": "Buffered-character and descriptor-advance saved values",
+      "next_entry": "21536",
+      "words": [
+        {
+          "address": "21533",
+          "value": "0000000000000000",
+          "source": "bemsh/p21464.be:83",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "21534",
+          "value": "0000000000000000",
+          "source": "bemsh/p21464.be:84",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "21535",
+          "value": "0000000000000000",
+          "source": "bemsh/p21464.be:85",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "25530",
+      "end": "25532",
+      "role": "Compiler chain scanner saved state",
+      "next_entry": "25532",
+      "words": [
+        {
+          "address": "25530",
+          "value": "0000000000000000",
+          "source": "bemsh/p25427.be:129",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25531",
+          "value": "0000000000000000",
+          "source": "bemsh/p25427.be:130",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "25574",
+      "end": "25640",
+      "role": "Compiler state and packed two-word operation table; 25640 remains executable",
+      "next_entry": "25640",
+      "words": [
+        {
+          "address": "25574",
+          "value": "0000000000000000",
+          "source": "bemsh/p25556.be:40",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25575",
+          "value": "0000000000000020",
+          "source": "bemsh/p25556.be:41",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25576",
+          "value": "0000000000000002",
+          "source": "bemsh/p25556.be:42",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25577",
+          "value": "0000000000077777",
+          "source": "bemsh/p25556.be:43",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0412\u0427\u0410\u0411"
+          ]
+        },
+        {
+          "address": "25600",
+          "value": "2021010000001403",
+          "source": "bemsh/p25556.be:44",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25601",
+          "value": "0000663102200000",
+          "source": "bemsh/p25556.be:45",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25602",
+          "value": "2021010000001407",
+          "source": "bemsh/p25556.be:46",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25603",
+          "value": "0000662302200000",
+          "source": "bemsh/p25556.be:47",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25604",
+          "value": "2021010000001413",
+          "source": "bemsh/p25556.be:48",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25605",
+          "value": "0000663702200000",
+          "source": "bemsh/p25556.be:49",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25606",
+          "value": "2021010000001417",
+          "source": "bemsh/p25556.be:50",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25607",
+          "value": "0000664502200000",
+          "source": "bemsh/p25556.be:51",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25610",
+          "value": "2021010000001423",
+          "source": "bemsh/p25556.be:52",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25611",
+          "value": "0000673302200000",
+          "source": "bemsh/p25556.be:53",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25612",
+          "value": "2021010000001427",
+          "source": "bemsh/p25556.be:54",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25613",
+          "value": "0000674002200000",
+          "source": "bemsh/p25556.be:55",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25614",
+          "value": "2021010000001433",
+          "source": "bemsh/p25556.be:56",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25615",
+          "value": "0000674402200000",
+          "source": "bemsh/p25556.be:57",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25616",
+          "value": "2021010000001437",
+          "source": "bemsh/p25556.be:58",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25617",
+          "value": "0000675002200000",
+          "source": "bemsh/p25556.be:59",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25620",
+          "value": "2011202000001473",
+          "source": "bemsh/p25556.be:60",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25621",
+          "value": "0000711600007122",
+          "source": "bemsh/p25556.be:61",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25622",
+          "value": "2010010000001627",
+          "source": "bemsh/p25556.be:62",
+          "legacy_opcodes": [
+            "\u0421\u0427",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25623",
+          "value": "0002564002200000",
+          "source": "bemsh/p25556.be:63",
+          "legacy_opcodes": [
+            "\u0420\u0415\u0413",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25624",
+          "value": "2011202000001663",
+          "source": "bemsh/p25556.be:64",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25625",
+          "value": "0000711500007117",
+          "source": "bemsh/p25556.be:65",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25626",
+          "value": "2111212000001677",
+          "source": "bemsh/p25556.be:66",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25627",
+          "value": "0001701300017027",
+          "source": "bemsh/p25556.be:67",
+          "legacy_opcodes": [
+            "\u0417\u041f\u041c",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "25630",
+          "value": "2111010000001747",
+          "source": "bemsh/p25556.be:68",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25631",
+          "value": "0001035302200000",
+          "source": "bemsh/p25556.be:69",
+          "legacy_opcodes": [
+            "\u0417\u041f\u041c",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25632",
+          "value": "2011010000002063",
+          "source": "bemsh/p25556.be:70",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25633",
+          "value": "0001705402200000",
+          "source": "bemsh/p25556.be:71",
+          "legacy_opcodes": [
+            "\u0417\u041f\u041c",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        },
+        {
+          "address": "25634",
+          "value": "2111212000002203",
+          "source": "bemsh/p25556.be:72",
+          "legacy_opcodes": [
+            "\u0418",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25635",
+          "value": "0001702100017036",
+          "source": "bemsh/p25556.be:73",
+          "legacy_opcodes": [
+            "\u0417\u041f\u041c",
+            "\u0417\u041f\u041c"
+          ]
+        },
+        {
+          "address": "25636",
+          "value": "2021010000002673",
+          "source": "bemsh/p25556.be:74",
+          "legacy_opcodes": [
+            "\u0420\u0417\u0411",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25637",
+          "value": "0001023202200000",
+          "source": "bemsh/p25556.be:75",
+          "legacy_opcodes": [
+            "\u0417\u041f\u041c",
+            "\u041c\u041e\u0414\u0410"
+          ]
+        }
+      ]
+    },
+    {
+      "first": "25673",
+      "end": "25675",
+      "role": "Decimal formatting numeric scratch",
+      "next_entry": "25675",
+      "words": [
+        {
+          "address": "25673",
+          "value": "0000000000000000",
+          "source": "bemsh/p25641.be:59",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        },
+        {
+          "address": "25674",
+          "value": "0000000000000000",
+          "source": "bemsh/p25641.be:60",
+          "legacy_opcodes": [
+            "\u0417\u041f",
+            "\u0417\u041f"
+          ]
+        }
+      ]
+    }
+  ],
+  "retained_code": [
+    {
+      "address": "01000",
+      "source": "bemsh/entry.be:137"
+    },
+    {
+      "address": "04300",
+      "source": "bemsh/compiler1.be:811"
+    },
+    {
+      "address": "04310",
+      "source": "bemsh/compiler1.be:827"
+    },
+    {
+      "address": "04462",
+      "source": "bemsh/compiler1.be:1003"
+    },
+    {
+      "address": "06557",
+      "source": "bemsh/p06424.be:184"
+    },
+    {
+      "address": "06604",
+      "source": "bemsh/p06600.be:20"
+    },
+    {
+      "address": "07717",
+      "source": "bemsh/runtime1.be:269"
+    },
+    {
+      "address": "07727",
+      "source": "bemsh/runtime1.be:284"
+    },
+    {
+      "address": "07777",
+      "source": "bemsh/runtime1.be:358"
+    },
+    {
+      "address": "14234",
+      "source": "bemsh/runtime5-02.be:35"
+    },
+    {
+      "address": "14305",
+      "source": "bemsh/runtime5-02.be:115"
+    },
+    {
+      "address": "14365",
+      "source": "bemsh/runtime5-02.be:209"
+    },
+    {
+      "address": "15553",
+      "source": "bemsh/p15377.be:265"
+    },
+    {
+      "address": "17240",
+      "source": "bemsh/p17175.be:112"
+    },
+    {
+      "address": "20662",
+      "source": "bemsh/p20660.be:15"
+    },
+    {
+      "address": "20667",
+      "source": "bemsh/p20666.be:10"
+    },
+    {
+      "address": "20673",
+      "source": "bemsh/p20666.be:15"
+    },
+    {
+      "address": "25640",
+      "source": "bemsh/p25640.be:9"
+    },
+    {
+      "address": "25755",
+      "source": "bemsh/p25755.be:13"
+    },
+    {
+      "address": "26054",
+      "source": "bemsh/p26054.be:10"
+    }
+  ],
+  "executable_zero_words": [
+    "15553"
+  ],
+  "source_hashes": {
+    "bemsh/modules.json": "afce6192825894b839f14a456a2a42ccdb616e055725ccd93fdbd527e108ad19",
+    "bemsh/data-pools.json": "82eec582f320f34561c6652e91a0450f9097de1c866c542cff6310c08052e7df",
+    "tools/bemsh-poplan.py": "66fea0f652f4ef001660f5ad576b5f5b978176708364143aa678670f7f93d058",
+    "tools/audit-bemsh-data.py": "108893a6bc94bba6e2c0221afdaba01365a47c7154a9fc5bce53a7ffc931876a",
+    "bemsh/entry.be": "190ffca188258e4781f80b406463f4e17f0a30cf141fef04451b941c443022c1",
+    "bemsh/dictionary.be": "861e421ae1c40582a9df036944f2be6ccfe8eff7391fc28a9866f6e020b66d22",
+    "bemsh/calls.be": "748574f92a01d2aa276c84c73c1e5ad3cc2ec1fa9c0e8c4b9b92a43433ae94fc",
+    "bemsh/p03014.be": "ad26aa36cb8fea8d23805667886a0efea1e918a4b75f3034b10febfb1d8ab013",
+    "bemsh/p03206.be": "7cd7b02407f597ebb851bdc0dcb937d7defecebf211e8ac9f36350377d98ea0e",
+    "bemsh/calls-02.be": "614a01764a9dc8b8447f88901c6a806db6d7c91fb560aff579b29d168bcc3718",
+    "bemsh/compiler1.be": "ea3dda98eabf2c9fb4506a0641164f1c9aace5dbc2d473bd375e0da515a73a73",
+    "bemsh/codegen.be": "b04b17b27fa12e1ef6094cd4683ab229c6bfedf0b1badfd3438ac9bf42597ae9",
+    "bemsh/p05207.be": "c24b581f638a57ab4ca6dbd458c606f6e74c50510de055ff0d1ae1b1e5115ce0",
+    "bemsh/cons.be": "20501ff2752920d2d2d82df64132b1a026b2b6a80f6883566ac530642661ef48",
+    "bemsh/codegen-02.be": "c546b32ef72d48733e8d4e4ddd2ef8420863069a2eb9af5aa98d1b1b2d613db3",
+    "bemsh/p05405.be": "6104aa3a9667dcafb7389e90732ea0fd3b4bcd469354f8088d99c546d6959c1f",
+    "bemsh/p05447.be": "956d28a441dd4d4022db883b98fb41d1e57ca7a381724cb4b20b3ff5688faa57",
+    "bemsh/p05523.be": "b2238962077c3eb12536048ca312e89b0f2dba5d6d6ce0e017a0702b6cab0fad",
+    "bemsh/reader.be": "88fff7c57e329dacc3fafae79ac5275f0efa77e914fb43199c46ee43da5eb1d2",
+    "bemsh/p06410.be": "e5f6fe0aa45a8ddee172936b65027d982e93a450ccbe24d9a37ef88dc082f483",
+    "bemsh/p06424.be": "f732d0408274ed37a74264a994a089c1738c578c2abea74524ee9467c8367f6d",
+    "bemsh/p06600.be": "b9a691c8d7f7a34c5a4cb2136492c9178af3e89edb7dc548597ad186b39aeebb",
+    "bemsh/reader-02.be": "5999cd5e2e77e0a7f1daf7f5b42279fe2db70f31dd7bb65a0c3e6c172dacc4ac",
+    "bemsh/p06712.be": "41eba93af3fb8911311987cc3daabb98a623be5b1fd669908f5becde328e0e62",
+    "bemsh/p06757.be": "57eab503f7c931764f0c853fb82eb3fdf7dc4c38188e18840ca19370a1cfb70f",
+    "bemsh/selectors.be": "0ae12fd956f5e2b8b47c5885034aebef9383d520cad6d37baa9e82b90e525556",
+    "bemsh/reader-03.be": "ab0c241050fe8d539bdf0b8fc9e4cb2fbe982adb6f9cbf19afe154008223fbe8",
+    "bemsh/p07472.be": "c1adcf380e59519108b4397103a9434d7a300687f94edfc32ea7025112177014",
+    "bemsh/runtime1.be": "34354b745fd55bf7456ee18565f1ecf0f38c26773992979cd53b84b9c3cd9f0f",
+    "bemsh/runtime2-03.be": "a9c53ce21797693229ca120431c379131de106d061a918ee7268dfc0cd8475ab",
+    "bemsh/p10305.be": "35931919f98097065526ff9a6b8809ff52e3163d9e84d800a87d7f37503a8a70",
+    "bemsh/p10527.be": "005e8deda65bd1a094289502e94e388a1cb388a01ede4809d40648f60f63083a",
+    "bemsh/p10725.be": "169c72382a9e432e5f3c3b0e2160dc6a341dd8c835fbe1a578054c6475123865",
+    "bemsh/p10737.be": "8219d777208506857b40f3b95758af39c42f314aa4443b87ee182efce55eeb65",
+    "bemsh/p11053.be": "c31ff44bc970782bd5435d7fd126838469da5be1c40b29b3244a98a42768901f",
+    "bemsh/p11102.be": "676575068b6eb40af406bd3c9f2ffc3d15250f7411c8b36a8db538bfbd854d13",
+    "bemsh/files.be": "d29ddd2aba3ba0cdfae220753442ee707fe7ecb198dab1da4c7d7f8d72538bfb",
+    "bemsh/files-02.be": "4ce9a4123e96abb0a3cbf8a4121fe93a1af18adae66e1b359e54239790cb4368",
+    "bemsh/files-03.be": "d0d1af4ce6cb743380071d67cd19af8d78c71590f8e652740b6c63d60935c3b9",
+    "bemsh/p12164.be": "b254893f3422e5e072698a18615ad95d7be6c97f64af0f57d1fa7c67ecc7e2bf",
+    "bemsh/p12246.be": "46e5dd1170f05dd7571ce95413d86dc60824412d31567c9bde74981390021c69",
+    "bemsh/p12304.be": "bf3809cffbc6993bab0e5a6b4789728802fcbb94a7e2c5ad30fe75cef5c997bc",
+    "bemsh/runtime4.be": "7b96d90b082692c053a72d702ddeebfcc11a2db2c2dec20d5f81c813255da0ae",
+    "bemsh/p13362.be": "e57f0915136acf62a2d7c59bc0fb755912e86a91c0377df1135cfa0c9dee36c5",
+    "bemsh/p13454.be": "4498feca5174af39945852c48ab34820668a58f79a65516c124572f51258b501",
+    "bemsh/runtime5.be": "ae7d51b09d8bb7366f07c247e36e4b867a4478ac7b06aa00bb4602dcfbc822c7",
+    "bemsh/runtime5-02.be": "b5d1952d72b6387533d7787ac9740c5b24e515680bed16a7b17a93e7a8f9cf0f",
+    "bemsh/runtime5-03.be": "d17fd85106efcf4a8fa979cd61bb417493d66d239bf24927cfc3914d61e2fe95",
+    "bemsh/runtime5-04.be": "668d713fd1d983bbe968aaf661d3959a96bdadcd3c8f91dc890152b782881782",
+    "bemsh/runtime6.be": "5e0bf0e293a0eec522923e5e78f49a76492c066ebe0acea4495230a0fca84b86",
+    "bemsh/p15314.be": "87bb0476f670d0ace7dba8b350acfee605aa2172236859de88de348959da31dc",
+    "bemsh/p15354.be": "3fd47277f1660c32a702df27d47dcd25c66c2db30ae158dde47fe526718295c7",
+    "bemsh/p15377.be": "ab1caf4fa229e3dacadea32f481f38bc387adda8b7aaec428f4035690b612b21",
+    "bemsh/p15667.be": "db699c9809a156b368b986ab6b6afdf6c867d32df2b82d1eef92c01c747bc0d0",
+    "bemsh/p15712.be": "f27ded9fa273c5140f1d54f687a3bf8a73aedb9c315bf217b07e1be8781375ed",
+    "bemsh/p15765.be": "eac84efba8da70fe6cd8f03d50c816b368b14d831da2a7d973ae2c7085288547",
+    "bemsh/p16005.be": "b1837e35d0f03c77c7bcea2c03709ffc9f35e99785cbc2b9f22b0c735f7009d4",
+    "bemsh/p16254.be": "34b34b1edbcdcb746ddff93ea68ac2156b64d63a23e6b9b360dab1cfa6238750",
+    "bemsh/p16313.be": "8a200448fa8e97a5a3100b9dcdcf44a85c7eaf9e4b005d40e2cf51cd2b04c552",
+    "bemsh/p16341.be": "6f86e856bdf100764cde72ad1c59ebeee464b766a9fd4758e3d0f4c39b742143",
+    "bemsh/p16421.be": "8fb966f34a1cc68957a49a17200d4bf82427305e30a1a1df47048beee8427a34",
+    "bemsh/p16457.be": "258c0560909784f953932e2805f8564c57474f5006bf3fb9905ffb391d380046",
+    "bemsh/p16605.be": "f5b58725a0372a16fb8e72b1183f5b3303e78f26d76d4c11dac38770210d3bd7",
+    "bemsh/work.be": "54b40c4ec54e66e9ae7a32d4210ca13fa4352a284ca5a6c2e920d31355133b7b",
+    "bemsh/work-02.be": "37708342a544ec5e462fff6188c66f67d3138746e81e6e42743569bd700c058c",
+    "bemsh/p17122.be": "f9af2fc83f06878f1cc15cc5c817e930eea416e92ee4e11d4631e9076879b8f6",
+    "bemsh/p17150.be": "70dc80d7948d68e541ba24b2fdbaa3862c2323c838e72796903e99cd3f2d297b",
+    "bemsh/p17175.be": "79b6d7478f5911652e88be62688ea2b00012f6b500f7798c20ca110fef97a947",
+    "bemsh/work-03.be": "e198a6187f2842ed2c08628903d0261bd52f796929820671afe1525b90959d67",
+    "bemsh/p17624.be": "cbd624118ccbceab922e1b8d6101eb35558132fe20a2b28c6ac7e863dff2d27a",
+    "bemsh/supervisor.be": "651a2afc4d6913e49b3fae081f7b8ed36356d48e87f3ee462fa766fe89f8c1e2",
+    "bemsh/p20110.be": "399c975b92c7df9676efac970b6c5714e06d66a3658990d5d73c36737793fa07",
+    "bemsh/p20144.be": "41bb9021152f6fcf2e7ebb918fbae2b68523058bd9dd593adb56a41e9628553c",
+    "bemsh/p20170.be": "8fbb0318189fe4c4f39f579ebd6ba1b28252bbf2df56234a5ce1efb97f2afc74",
+    "bemsh/p20456.be": "fbdd5691dcd8ab3ef74023cd5251355f2faac936e9b319afab53e07482f0768a",
+    "bemsh/p20564.be": "fc01f447dec9e2c072464085dad43f7f94394f56bc3307530d7149bcdcb4d4e9",
+    "bemsh/p20573.be": "02197cc370659ad8de218b322aac9f12526cb14efca5d6144f6edce0e1ab7259",
+    "bemsh/p20660.be": "2393e0312587ab9b1adfc6d56734601ef6a499c9661e8b566fe907075d1bdd96",
+    "bemsh/p20666.be": "ac1eca184bbb3c6da96ec284e432703359bd9d2c6e61dc8cd0464884ebc956af",
+    "bemsh/p20674.be": "fee6cb04e247fbc1857a4cc5c2e30e8aafd16bbcd11c3db3108e00e4e3d75e36",
+    "bemsh/supervisor-02.be": "8aa07e4211281fd935b2a679f864d64c85f197ba2c3ffa144e0cad912b4e60c0",
+    "bemsh/p20724.be": "73414b4e8081b6ed4699ddb02e93371019cee05283550d1c3c0fbae902f4bc46",
+    "bemsh/p21075.be": "f244cc3a97bc7a339ab086ca08233357ddce6dd7b8e3362938bab6c509514161",
+    "bemsh/p21141.be": "bf2df84513deca1b9b024c98d799cae8444082c0a2d6d34971958372cc91f6ce",
+    "bemsh/p21202.be": "f2c42042b36c600d8bbb5cf31f00bfc23d4eb9ea2dd88722c7a5c4dca1884b21",
+    "bemsh/p21216.be": "ef14ba39749803c551e3748ef1b4b54be03e39737aad0df8e4ce22b7a92b546c",
+    "bemsh/characters.be": "8eeeea12159e1fc2822a6e1f426388a0e2fa533f1a28a5d0ac9cecd8a4e25fd7",
+    "bemsh/p21264.be": "9e1e8b8a0ae4efb13a2cd4533064efc87f656783fbae69eb5460b5d537db6ada",
+    "bemsh/p21431.be": "7ea6fe846ee7d6f5f65a0ea7506ad86407a73a34bd1700dd13dcd7bfc0b2745c",
+    "bemsh/p21464.be": "308a3e395655ba59266f5eea90e8703c01515fb8835d0b70b0ce985fc15d5f05",
+    "bemsh/p21536.be": "fc571dd101380a020a756ac9545aceb4c35503ef833c0b78faa1ce3393c4d78c",
+    "bemsh/p21631.be": "b2561dddbd7284fa913543622e298e879c13a85c4f8af1bb8f02e15c48718529",
+    "bemsh/p22246.be": "56a6d8a90da39a21be3938c31958397d3c428eb9e2567d72b67d45c77cbd5e93",
+    "bemsh/p22365.be": "5137aa3bf79d644838a2c4b81b5f2ce568c4d3a226f7560fb118ecf94e43af06",
+    "bemsh/p22446.be": "a47d29fa5c6326cdfe39f6997fe822dfa8c060761b04d56708c1c7918edae757",
+    "bemsh/p23616.be": "ddc819fe15cd65c7c09239e3cd085e2c6bc9ef591e8585892f5c5d80408a8fa3",
+    "bemsh/p23666.be": "47543f9c22685afd50b3ee09cd4d2bdd378af27f2429c20f89f85a5a5d6f0cc9",
+    "bemsh/library.be": "a559bcb2ed685e593a088fdae2a590c61f3852cacc65b7b97f078f4f725484d5",
+    "bemsh/p25231.be": "5aa65a449fd9f77e4659c65eccd6b9691696a6065df770186174f915772916a0",
+    "bemsh/p25346.be": "dc377f204c7e2d49aac569d4ba6bb26676e37bfa68b93dfc274428f3b2098380",
+    "bemsh/compiler3.be": "0605d108f0f906e21deeffcbcc6342c81efdce077c44651806db5cbfc0e67a60",
+    "bemsh/p25427.be": "4bc467b8bdd19970a54a3e319a5856205752e2a7c350635ce0572b4ef3ddd96d",
+    "bemsh/p25532.be": "44d07511feffcf534d9aefcb319954555b046acf6bb705b809da0a08b8eb7338",
+    "bemsh/p25556.be": "13577639ec335eb772b497bb3b8dd5f411bbc57214616051563ccec69443f211",
+    "bemsh/p25640.be": "cfeeaf352b7563681fb68efe77c55b44170e3261adf8161942d1521a078b5da8",
+    "bemsh/p25641.be": "22cd793669595b2365c70449913c1b3e5f5df88e5dd3c0122c68002e67803396",
+    "bemsh/p25675.be": "8b7f1cbe923963185049016a986be9bc4b53a9519c4ec7bf27aa50d73ea77dde",
+    "bemsh/p25730.be": "4555e8c36b03c93d797b3aa3ac5e149847d7038bd62be056079032ff87ceda4f",
+    "bemsh/p25755.be": "550eb5a962400504e60050307d811927556d96b04f447bd2e1401ea05cf3bffe",
+    "bemsh/p26054.be": "df7fee6a72c51946591219c035ef80931961fc6ead8105ba5d96a08202299845",
+    "bemsh/p26125.be": "6fda69c0dabbaf0f6091657805e92293f7d7b8d429aec50df88565542df53865",
+    "bemsh/p26220.be": "d64bc9ed2616299eec2fc98cccc2985a151e3b519b3f7b4ebde7b0ad3a728bba",
+    "bemsh/p27027.be": "8f3b3730963bd4bb3c183ca3463103e06d6fb5693a011cb98184fe430eaf7091",
+    "bemsh/p27713.be": "ac706c2776d5b4ccdbaad65452abbe94a55e022171047ff6c26770e46dafaa31",
+    "bemsh/p30361.be": "ca1e7d8b70760d52626955fbedf3c3a8b5c9f3fe92fd4b8a98be8842dd7db080",
+    "bemsh/p31041.be": "b4ee7cd25ebbec7caa781e58a479be16c25a7f582806007c299e66bc4ec70ca9",
+    "bemsh/p31057.be": "170bcaea92da855ac5589d88ade49ca428c3d22b7ce553f53463c99eaa1fd081",
+    "bemsh/p32535.be": "72b21bfaa001f7eca7298d6d185f63d8473dfce6156550ae6f19065bbc0d0990",
+    "bemsh/p32553.be": "9a47063d0460da70826c8cf108232744c420a512788af6569dd5c96226c1d253",
+    "bemsh/p32570.be": "2c5061d8dba4cfe90446f17b8b15ba48fd6fe0070d1960f88e0c24c3f53b8d43"
+  }
+}

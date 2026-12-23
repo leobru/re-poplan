@@ -15,7 +15,7 @@
       "end": "01200",
       "origin": "01000",
       "words": 128,
-      "symbols": 162,
+      "symbols": 188,
       "archive": false,
       "exports": [
         "A01002",
@@ -43,21 +43,47 @@
       "name": "PCALL",
       "file": "../calls.be",
       "first": "02745",
-      "end": "03275",
+      "end": "03014",
       "origin": "02745",
-      "words": 216,
-      "symbols": 97,
+      "words": 39,
+      "symbols": 29,
       "archive": false,
       "exports": [
         "A02750",
         "A02764",
         "A02767",
         "A02770",
-        "A02774",
-        "A03014",
+        "A02774"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks"
+    },
+    {
+      "name": "P03014",
+      "file": "../p03014.be",
+      "first": "03014",
+      "end": "03206",
+      "origin": "03014",
+      "words": 122,
+      "symbols": 60,
+      "archive": false,
+      "exports": [
         "A03057",
-        "A03175",
+        "A03175"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks"
+    },
+    {
+      "name": "P03206",
+      "file": "../p03206.be",
+      "first": "03206",
+      "end": "03275",
+      "origin": "03206",
+      "words": 55,
+      "symbols": 27,
+      "archive": false,
+      "exports": [
         "A03235",
+        "A03261",
         "A03272",
         "A03273"
       ],
@@ -70,7 +96,7 @@
       "end": "03461",
       "origin": "03275",
       "words": 116,
-      "symbols": 46,
+      "symbols": 45,
       "archive": false,
       "exports": [
         "A03277",
@@ -121,14 +147,26 @@
       "name": "PCODE",
       "file": "../codegen.be",
       "first": "05007",
-      "end": "05213",
+      "end": "05207",
       "origin": "05007",
-      "words": 132,
-      "symbols": 55,
+      "words": 128,
+      "symbols": 53,
       "archive": false,
       "exports": [
-        "A05010",
-        "A05207",
+        "A05010"
+      ],
+      "purpose": "Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
+    },
+    {
+      "name": "P05207",
+      "file": "../p05207.be",
+      "first": "05207",
+      "end": "05213",
+      "origin": "05207",
+      "words": 4,
+      "symbols": 5,
+      "archive": false,
+      "exports": [
         "A05211"
       ],
       "purpose": "Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
@@ -151,54 +189,111 @@
       "name": "PCOD02",
       "file": "../codegen-02.be",
       "first": "05230",
-      "end": "05447",
+      "end": "05405",
       "origin": "05230",
-      "words": 143,
-      "symbols": 101,
+      "words": 109,
+      "symbols": 79,
       "archive": false,
       "exports": [
-        "A05347",
-        "A05405",
+        "A05347"
+      ],
+      "purpose": "Procedure group 05230..05404; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
+    },
+    {
+      "name": "P05405",
+      "file": "../p05405.be",
+      "first": "05405",
+      "end": "05447",
+      "origin": "05405",
+      "words": 34,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
         "A05410",
         "A05430"
       ],
-      "purpose": "Procedure group 05230..05446; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
+      "purpose": "Procedure group 05405..05446; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
     },
     {
       "name": "P05447",
       "file": "../p05447.be",
       "first": "05447",
-      "end": "06130",
+      "end": "05523",
       "origin": "05447",
-      "words": 305,
-      "symbols": 95,
+      "words": 44,
+      "symbols": 21,
       "archive": false,
       "exports": [
         "A05502",
-        "A05504",
-        "A05523"
+        "A05504"
       ],
-      "purpose": "Procedure group 05447..06127; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
+      "purpose": "Procedure group 05447..05522; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
+    },
+    {
+      "name": "P05523",
+      "file": "../p05523.be",
+      "first": "05523",
+      "end": "06130",
+      "origin": "05523",
+      "words": 261,
+      "symbols": 84,
+      "archive": false,
+      "exports": [
+        "A06102",
+        "A06103",
+        "A06104"
+      ],
+      "purpose": "Procedure group 05523..06127; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers"
     },
     {
       "name": "PREAD",
       "file": "../reader.be",
       "first": "06130",
-      "end": "06600",
+      "end": "06410",
       "origin": "06130",
-      "words": 296,
-      "symbols": 86,
+      "words": 176,
+      "symbols": 40,
       "archive": false,
       "exports": [
         "A06134",
         "A06143",
         "A06343",
-        "A06407",
-        "A06424",
-        "A06526",
-        "A06557"
+        "A06407"
       ],
-      "purpose": "Procedure group 06130..06577; Item reader and character/runtime helpers"
+      "purpose": "Procedure group 06130..06407; Item reader and character/runtime helpers"
+    },
+    {
+      "name": "P06410",
+      "file": "../p06410.be",
+      "first": "06410",
+      "end": "06424",
+      "origin": "06410",
+      "words": 12,
+      "symbols": 15,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 06410..06423; Item reader and character/runtime helpers"
+    },
+    {
+      "name": "P06424",
+      "file": "../p06424.be",
+      "first": "06424",
+      "end": "06600",
+      "origin": "06424",
+      "words": 108,
+      "symbols": 53,
+      "archive": false,
+      "exports": [
+        "A06504",
+        "A06526",
+        "A06566",
+        "A06567",
+        "A06570",
+        "A06571",
+        "A06572",
+        "A06573"
+      ],
+      "purpose": "Procedure group 06424..06577; Item reader and character/runtime helpers"
     },
     {
       "name": "P06600",
@@ -209,13 +304,7 @@
       "words": 57,
       "symbols": 35,
       "archive": false,
-      "exports": [
-        "A06604",
-        "A06623",
-        "A06631",
-        "A06637",
-        "A06645"
-      ],
+      "exports": [],
       "purpose": "Procedure group 06600..06670; Item reader and character/runtime helpers"
     },
     {
@@ -257,12 +346,7 @@
       "symbols": 33,
       "archive": false,
       "exports": [
-        "A07003",
-        "A07013",
-        "A07021",
-        "A07027",
-        "A07036",
-        "A07054"
+        "A07003"
       ],
       "purpose": "Procedure group 06757..07106; Item reader and character/runtime helpers"
     },
@@ -293,7 +377,6 @@
       "symbols": 85,
       "archive": false,
       "exports": [
-        "A07377",
         "A07421"
       ],
       "purpose": "Procedure group 07142..07471; Item reader and character/runtime helpers"
@@ -323,14 +406,9 @@
       "archive": false,
       "exports": [
         "A07533",
-        "A07557",
-        "A07576",
         "A07601",
         "A07667",
         "A07673",
-        "A07717",
-        "A07727",
-        "A07777",
         "A10000",
         "A10001",
         "A10002",
@@ -447,7 +525,7 @@
       "end": "12000",
       "origin": "11102",
       "words": 446,
-      "symbols": 124,
+      "symbols": 121,
       "archive": false,
       "exports": [
         "A11464",
@@ -790,10 +868,10 @@
       "name": "P16005",
       "file": "../p16005.be",
       "first": "16005",
-      "end": "16341",
+      "end": "16254",
       "origin": "16005",
-      "words": 220,
-      "symbols": 92,
+      "words": 167,
+      "symbols": 60,
       "archive": false,
       "exports": [
         "A16030",
@@ -803,23 +881,104 @@
         "A16116",
         "A16145",
         "A16151",
-        "A16237",
-        "A16254",
-        "A16313"
+        "A16237"
       ],
-      "purpose": "Procedure group 16005..16340; Resident routines 15000..15777; Record shifting and runtime functions"
+      "purpose": "Procedure group 16005..16253; Resident routines 15000..15777; Record shifting and runtime functions"
+    },
+    {
+      "name": "P16254",
+      "file": "../p16254.be",
+      "first": "16254",
+      "end": "16313",
+      "origin": "16254",
+      "words": 31,
+      "symbols": 21,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 16254..16312; Resident routines 15000..15777; Record shifting and runtime functions"
+    },
+    {
+      "name": "P16313",
+      "file": "../p16313.be",
+      "first": "16313",
+      "end": "16341",
+      "origin": "16313",
+      "words": 22,
+      "symbols": 22,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 16313..16340; Resident routines 15000..15777; Record shifting and runtime functions"
     },
     {
       "name": "P16341",
       "file": "../p16341.be",
       "first": "16341",
-      "end": "17000",
+      "end": "16421",
       "origin": "16341",
-      "words": 287,
-      "symbols": 102,
+      "words": 48,
+      "symbols": 46,
       "archive": false,
       "exports": [
-        "A16553"
+        "A16374",
+        "A16376",
+        "A16417"
+      ],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16421",
+      "file": "../p16421.be",
+      "first": "16421",
+      "end": "16457",
+      "origin": "16421",
+      "words": 30,
+      "symbols": 16,
+      "archive": false,
+      "exports": [],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16457",
+      "file": "../p16457.be",
+      "first": "16457",
+      "end": "16605",
+      "origin": "16457",
+      "words": 86,
+      "symbols": 39,
+      "archive": false,
+      "exports": [
+        "A16477",
+        "A16505",
+        "A16511",
+        "A16513",
+        "A16522",
+        "A16530",
+        "A16553",
+        "A16554",
+        "A16555",
+        "A16556"
+      ],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16605",
+      "file": "../p16605.be",
+      "first": "16605",
+      "end": "17000",
+      "origin": "16605",
+      "words": 123,
+      "symbols": 54,
+      "archive": false,
+      "exports": [
+        "A16616",
+        "A16745",
+        "A16752",
+        "A16756",
+        "A16757",
+        "A16760",
+        "A16761",
+        "A16762",
+        "A16763"
       ],
       "purpose": "Record processing with local virtual base and pool"
     },
@@ -880,13 +1039,24 @@
       "name": "P17150",
       "file": "../p17150.be",
       "first": "17150",
-      "end": "17566",
+      "end": "17175",
       "origin": "17150",
-      "words": 270,
-      "symbols": 138,
+      "words": 21,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17150..17174; Compiler work stacks and continuations"
+    },
+    {
+      "name": "P17175",
+      "file": "../p17175.be",
+      "first": "17175",
+      "end": "17571",
+      "origin": "17175",
+      "words": 252,
+      "symbols": 128,
       "archive": false,
       "exports": [
-        "A17175",
         "A17242",
         "A17253",
         "A17254",
@@ -900,30 +1070,30 @@
         "A17355",
         "A17417",
         "A17472",
-        "A17560"
+        "A17560",
+        "A17566",
+        "A17567",
+        "A17570"
       ],
-      "purpose": "Procedure group 17150..17565; Compiler work stacks and continuations"
+      "purpose": "Procedure group 17175..17570; Compiler work stacks and continuations"
     },
     {
       "name": "WORK03",
       "file": "../work-03.be",
-      "first": "17566",
+      "first": "17571",
       "end": "17624",
-      "origin": "17566",
-      "words": 30,
-      "symbols": 21,
+      "origin": "17571",
+      "words": 27,
+      "symbols": 17,
       "archive": false,
       "exports": [
-        "A17567",
-        "A17570",
-        "A17571",
         "A17577",
         "A17600",
         "A17602",
         "A17614",
         "A17623"
       ],
-      "purpose": "Procedure group 17566..17623; Compiler work stacks and continuations"
+      "purpose": "Procedure group 17571..17623; Compiler work stacks and continuations"
     },
     {
       "name": "P17624",
@@ -941,25 +1111,48 @@
       "name": "PSUP",
       "file": "../supervisor.be",
       "first": "20073",
-      "end": "20170",
+      "end": "20110",
       "origin": "20073",
-      "words": 61,
-      "symbols": 34,
+      "words": 13,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20073..20107; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20110",
+      "file": "../p20110.be",
+      "first": "20110",
+      "end": "20144",
+      "origin": "20110",
+      "words": 28,
+      "symbols": 16,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20110..20143; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20144",
+      "file": "../p20144.be",
+      "first": "20144",
+      "end": "20170",
+      "origin": "20144",
+      "words": 20,
+      "symbols": 18,
       "archive": false,
       "exports": [
-        "A20144",
         "A20150"
       ],
-      "purpose": "Procedure group 20073..20167; Supervisor, activation and console services"
+      "purpose": "Procedure group 20144..20167; Supervisor, activation and console services"
     },
     {
       "name": "P20170",
       "file": "../p20170.be",
       "first": "20170",
-      "end": "20674",
+      "end": "20456",
       "origin": "20170",
-      "words": 324,
-      "symbols": 157,
+      "words": 182,
+      "symbols": 79,
       "archive": false,
       "exports": [
         "A20245",
@@ -967,20 +1160,79 @@
         "A20372",
         "A20375",
         "A20376",
-        "A20377",
-        "A20456",
-        "A20475",
-        "A20564",
+        "A20377"
+      ],
+      "purpose": "Procedure group 20170..20455; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20456",
+      "file": "../p20456.be",
+      "first": "20456",
+      "end": "20564",
+      "origin": "20456",
+      "words": 70,
+      "symbols": 37,
+      "archive": false,
+      "exports": [
+        "A20475"
+      ],
+      "purpose": "Procedure group 20456..20563; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20564",
+      "file": "../p20564.be",
+      "first": "20564",
+      "end": "20573",
+      "origin": "20564",
+      "words": 7,
+      "symbols": 7,
+      "archive": false,
+      "exports": [
         "A20571",
-        "A20572",
-        "A20573",
+        "A20572"
+      ],
+      "purpose": "Procedure group 20564..20572; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20573",
+      "file": "../p20573.be",
+      "first": "20573",
+      "end": "20660",
+      "origin": "20573",
+      "words": 53,
+      "symbols": 34,
+      "archive": false,
+      "exports": [
         "A20575",
-        "A20647",
-        "A20660",
-        "A20666",
+        "A20647"
+      ],
+      "purpose": "Procedure group 20573..20657; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20660",
+      "file": "../p20660.be",
+      "first": "20660",
+      "end": "20666",
+      "origin": "20660",
+      "words": 6,
+      "symbols": 7,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20660..20665; Supervisor, activation and console services"
+    },
+    {
+      "name": "P20666",
+      "file": "../p20666.be",
+      "first": "20666",
+      "end": "20674",
+      "origin": "20666",
+      "words": 6,
+      "symbols": 8,
+      "archive": false,
+      "exports": [
         "A20673"
       ],
-      "purpose": "Procedure group 20170..20673; Supervisor, activation and console services"
+      "purpose": "Procedure group 20666..20673; Supervisor, activation and console services"
     },
     {
       "name": "P20674",
@@ -1079,35 +1331,70 @@
       "name": "PCHAR",
       "file": "../characters.be",
       "first": "21251",
-      "end": "21464",
+      "end": "21264",
       "origin": "21251",
-      "words": 139,
-      "symbols": 36,
+      "words": 11,
+      "symbols": 13,
       "archive": false,
       "exports": [
-        "A21255",
+        "A21255"
+      ],
+      "purpose": "Procedure group 21251..21263; Character conversion, tables and buffers; Resident helper code and associated data"
+    },
+    {
+      "name": "P21264",
+      "file": "../p21264.be",
+      "first": "21264",
+      "end": "21431",
+      "origin": "21264",
+      "words": 101,
+      "symbols": 16,
+      "archive": false,
+      "exports": [
         "A21274",
-        "A21275",
-        "A21431",
+        "A21275"
+      ],
+      "purpose": "Procedure group 21264..21430; Character conversion, tables and buffers; Resident helper code and associated data"
+    },
+    {
+      "name": "P21431",
+      "file": "../p21431.be",
+      "first": "21431",
+      "end": "21464",
+      "origin": "21431",
+      "words": 27,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
         "A21441",
         "A21443",
         "A21455"
       ],
-      "purpose": "Procedure group 21251..21463; Character conversion, tables and buffers; Resident helper code and associated data"
+      "purpose": "Procedure group 21431..21463; Character conversion, tables and buffers; Resident helper code and associated data"
     },
     {
       "name": "P21464",
       "file": "../p21464.be",
       "first": "21464",
-      "end": "21631",
+      "end": "21536",
       "origin": "21464",
-      "words": 101,
-      "symbols": 58,
+      "words": 42,
+      "symbols": 29,
       "archive": false,
-      "exports": [
-        "A21536"
-      ],
-      "purpose": "Procedure group 21464..21630; Character conversion, tables and buffers; Resident helper code and associated data"
+      "exports": [],
+      "purpose": "Procedure group 21464..21535; Character conversion, tables and buffers; Resident helper code and associated data"
+    },
+    {
+      "name": "P21536",
+      "file": "../p21536.be",
+      "first": "21536",
+      "end": "21631",
+      "origin": "21536",
+      "words": 59,
+      "symbols": 34,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21536..21630; Character conversion, tables and buffers; Resident helper code and associated data"
     },
     {
       "name": "P21631",
@@ -1243,43 +1530,75 @@
       "name": "P25427",
       "file": "../p25427.be",
       "first": "25427",
-      "end": "25556",
+      "end": "25532",
       "origin": "25427",
-      "words": 87,
-      "symbols": 57,
+      "words": 67,
+      "symbols": 44,
       "archive": false,
-      "exports": [
-        "A25532"
-      ],
-      "purpose": "Procedure group 25427..25555; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+      "exports": [],
+      "purpose": "Procedure group 25427..25531; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+    },
+    {
+      "name": "P25532",
+      "file": "../p25532.be",
+      "first": "25532",
+      "end": "25556",
+      "origin": "25532",
+      "words": 20,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25532..25555; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
     },
     {
       "name": "P25556",
       "file": "../p25556.be",
       "first": "25556",
-      "end": "25641",
+      "end": "25640",
       "origin": "25556",
-      "words": 51,
-      "symbols": 43,
+      "words": 50,
+      "symbols": 18,
       "archive": false,
       "exports": [
         "A25575"
       ],
-      "purpose": "Procedure group 25556..25640; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+      "purpose": "Procedure group 25556..25637; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+    },
+    {
+      "name": "P25640",
+      "file": "../p25640.be",
+      "first": "25640",
+      "end": "25641",
+      "origin": "25640",
+      "words": 1,
+      "symbols": 4,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25640..25640; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
     },
     {
       "name": "P25641",
       "file": "../p25641.be",
       "first": "25641",
-      "end": "25730",
+      "end": "25675",
       "origin": "25641",
-      "words": 55,
-      "symbols": 31,
+      "words": 28,
+      "symbols": 15,
       "archive": false,
-      "exports": [
-        "A25675"
-      ],
-      "purpose": "Procedure group 25641..25727; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+      "exports": [],
+      "purpose": "Procedure group 25641..25674; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
+    },
+    {
+      "name": "P25675",
+      "file": "../p25675.be",
+      "first": "25675",
+      "end": "25730",
+      "origin": "25675",
+      "words": 27,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25675..25727; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3"
     },
     {
       "name": "P25730",

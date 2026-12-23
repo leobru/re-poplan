@@ -430,3 +430,19 @@ immediately calls that `B` again. Each repetition decrements the same captured
 `K`, but the two-slot rotation never removes `B`, so the computation has
 unbounded nesting. POPLAN was still running when interrupted after ten
 seconds.
+
+
+## Saved data over-disassembled as code
+
+The disassembler can set W_CODE and W_DATA on the same word and print
+`next insn used as data`. Such a warning also occurs on genuine executable
+words, so it cannot be treated as a blanket data classification.
+The reviewed [data inventory](reports/bemsh-data-pools.md) corrects 355
+instruction-shaped words in 42 pools: compiler state, masks, tagged lists,
+record descriptors, character tables and console buffers. The activation
+builder uses 20141 as saved storage, XORs the count with the 077777 mask
+at 20142 and adds 1 from 20143; none of those words is an instruction.
+In contrast, 15553 is an executable zero word, and 20667 is the real
+compiler-frame entry between its callable header and mutable frame values.
+The source split keeps these code/data distinctions and shared register
+coordinates explicit; the historical image retains every original word.

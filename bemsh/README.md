@@ -1,7 +1,7 @@
 # Модульные исходные тексты ПОПЛАН 2.1 на БЕМШ
 
 Эти исходные тексты восстановлены из дизассемблированного образа ПОПЛАНа
-на томе `2148`. Комплект из 92 модулей ассемблируется историческим `*BEMSH` в
+на томе `2148`. Комплект из 118 модулей ассемблируется историческим `*BEMSH` в
 МС Дубна. Полученные стандартные массивы составляют библиотеку `*PERSO`;
 из их содержимого также восстанавливается побайтово исходный образ. В обе
 библиотеки добавляется пустой модуль Madlen
@@ -75,7 +75,7 @@ python3 tools/bemsh-poplan.py run
 Монитор по умолчанию выбирает пустой модуль `PROGRAM`, который импортирует
 `PSTART`. Карта `*MAIN` не требуется; `PROGRAM` не занимает слов, поэтому
 `PSTART` сохраняет адрес `01000`. В начале списка внешних ссылок `PSTART`
-перечислены все 89 остальных резидентных модулей в порядке размещения.
+перечислены все 115 остальных резидентных модулей в порядке размещения.
 Монитор обрабатывает очередь внешних ссылок в ширину; полный список удерживает
 исходное размещение при циклических вызовах и ссылках на данные.
 
@@ -153,8 +153,12 @@ python3 tools/bemsh-poplan.py run
 `02745..02747` записана командами и включена в начало `PCALL`;
 словарный модуль `PDICT` заканчивается на `02744`.
 
-Классификация остальных участков следует аннотированному листингу
-`build/poplan.lst`. Проверка `make bemsh-code-audit` независимо проходит
+Классификация использует листинг `build/poplan.lst` и проверенный
+каталог [data-pools.json](data-pools.json). В 42 диапазонах исправлены
+355 слов, ошибочно представленных командами: рабочие ячейки, маски,
+списки и упакованные таблицы. `make bemsh-data-audit` проверяет оформление
+этих данных и сохранение настоящих команд, в том числе нулевого слова 15553.
+[Ведомость данных и разбиения процедур](../docs/reports/bemsh-data-pools.md). Проверка `make bemsh-code-audit` независимо проходит
 входы из дескрипторов функций, прологи процедур и подтверждённые трассой
 точки; она завершается ошибкой, если исполняемое слово осталось `КОНД`
 в любом из двух вариантов исходников. [Отчёт](../docs/reports/bemsh-code-audit.md)
@@ -200,7 +204,7 @@ make bemsh-recover
 
 ## Состав модулей
 
-Границы в таблице восьмеричные, обе включены. Помимо 92 модулей БЕМШ,
+Границы в таблице восьмеричные, обе включены. Помимо 118 модулей БЕМШ,
 в `*PERSO` входит нулевой модуль `PROGRAM`, собираемый историческим `*ASSEM`
 из трёх строк Madlen. Восстановленный образ его не содержит, поскольку
 он не занимает памяти.
@@ -210,14 +214,21 @@ make bemsh-recover
 | PMON | [monitor.be](monitor.be) | `00000..00777` | Frozen resident snapshot (archive only) |
 | PSTART | [entry.be](entry.be) | `01000..01177` | Startup and word lookup |
 | PDICT | [dictionary.be](dictionary.be) | `01200..02744` | Dictionary buckets and resident word records |
-| PCALL | [calls.be](calls.be) | `02745..03274` | Callable dispatch, errors, bindings and stacks |
+| PCALL | [calls.be](calls.be) | `02745..03013` | Callable dispatch, errors, bindings and stacks |
+| P03014 | [p03014.be](p03014.be) | `03014..03205` | Callable dispatch, errors, bindings and stacks |
+| P03206 | [p03206.be](p03206.be) | `03206..03274` | Callable dispatch, errors, bindings and stacks |
 | CALL02 | [calls-02.be](calls-02.be) | `03275..03460` | Callable dispatch, errors, bindings and stacks |
 | PCMP1 | [compiler1.be](compiler1.be) | `03461..05006` | Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2 |
-| PCODE | [codegen.be](codegen.be) | `05007..05212` | Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| PCODE | [codegen.be](codegen.be) | `05007..05206` | Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| P05207 | [p05207.be](p05207.be) | `05207..05212` | Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
 | PCONS | [cons.be](cons.be) | `05213..05227` | Pair/list allocation and local tag constants |
-| PCOD02 | [codegen-02.be](codegen-02.be) | `05230..05446` | Procedure group 05230..05446; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
-| P05447 | [p05447.be](p05447.be) | `05447..06127` | Procedure group 05447..06127; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
-| PREAD | [reader.be](reader.be) | `06130..06577` | Procedure group 06130..06577; Item reader and character/runtime helpers |
+| PCOD02 | [codegen-02.be](codegen-02.be) | `05230..05404` | Procedure group 05230..05404; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| P05405 | [p05405.be](p05405.be) | `05405..05446` | Procedure group 05405..05446; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| P05447 | [p05447.be](p05447.be) | `05447..05522` | Procedure group 05447..05522; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| P05523 | [p05523.be](p05523.be) | `05523..06127` | Procedure group 05523..06127; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers |
+| PREAD | [reader.be](reader.be) | `06130..06407` | Procedure group 06130..06407; Item reader and character/runtime helpers |
+| P06410 | [p06410.be](p06410.be) | `06410..06423` | Procedure group 06410..06423; Item reader and character/runtime helpers |
+| P06424 | [p06424.be](p06424.be) | `06424..06577` | Procedure group 06424..06577; Item reader and character/runtime helpers |
 | P06600 | [p06600.be](p06600.be) | `06600..06670` | Procedure group 06600..06670; Item reader and character/runtime helpers |
 | READ02 | [reader-02.be](reader-02.be) | `06671..06711` | Procedure group 06671..06711; Item reader and character/runtime helpers |
 | P06712 | [p06712.be](p06712.be) | `06712..06756` | Procedure group 06712..06756; Item reader and character/runtime helpers |
@@ -253,16 +264,29 @@ make bemsh-recover
 | P15667 | [p15667.be](p15667.be) | `15667..15711` | Procedure group 15667..15711; Resident routines 15000..15777; Record shifting and runtime functions |
 | P15712 | [p15712.be](p15712.be) | `15712..15764` | Procedure group 15712..15764; Resident routines 15000..15777; Record shifting and runtime functions |
 | P15765 | [p15765.be](p15765.be) | `15765..16004` | Procedure group 15765..16004; Resident routines 15000..15777; Record shifting and runtime functions |
-| P16005 | [p16005.be](p16005.be) | `16005..16340` | Procedure group 16005..16340; Resident routines 15000..15777; Record shifting and runtime functions |
-| P16341 | [p16341.be](p16341.be) | `16341..16777` | Record processing with local virtual base and pool |
+| P16005 | [p16005.be](p16005.be) | `16005..16253` | Procedure group 16005..16253; Resident routines 15000..15777; Record shifting and runtime functions |
+| P16254 | [p16254.be](p16254.be) | `16254..16312` | Procedure group 16254..16312; Resident routines 15000..15777; Record shifting and runtime functions |
+| P16313 | [p16313.be](p16313.be) | `16313..16340` | Procedure group 16313..16340; Resident routines 15000..15777; Record shifting and runtime functions |
+| P16341 | [p16341.be](p16341.be) | `16341..16420` | Record processing with local virtual base and pool |
+| P16421 | [p16421.be](p16421.be) | `16421..16456` | Record processing with local virtual base and pool |
+| P16457 | [p16457.be](p16457.be) | `16457..16604` | Record processing with local virtual base and pool |
+| P16605 | [p16605.be](p16605.be) | `16605..16777` | Record processing with local virtual base and pool |
 | PWORK | [work.be](work.be) | `17000..17076` | Compiler work stacks and continuations |
 | WORK02 | [work-02.be](work-02.be) | `17077..17121` | Procedure group 17077..17121; Compiler work stacks and continuations |
 | P17122 | [p17122.be](p17122.be) | `17122..17147` | Procedure group 17122..17147; Compiler work stacks and continuations |
-| P17150 | [p17150.be](p17150.be) | `17150..17565` | Procedure group 17150..17565; Compiler work stacks and continuations |
-| WORK03 | [work-03.be](work-03.be) | `17566..17623` | Procedure group 17566..17623; Compiler work stacks and continuations |
+| P17150 | [p17150.be](p17150.be) | `17150..17174` | Procedure group 17150..17174; Compiler work stacks and continuations |
+| P17175 | [p17175.be](p17175.be) | `17175..17570` | Procedure group 17175..17570; Compiler work stacks and continuations |
+| WORK03 | [work-03.be](work-03.be) | `17571..17623` | Procedure group 17571..17623; Compiler work stacks and continuations |
 | P17624 | [p17624.be](p17624.be) | `17624..20072` | Procedure group 17624..20072; Compiler work stacks and continuations |
-| PSUP | [supervisor.be](supervisor.be) | `20073..20167` | Procedure group 20073..20167; Supervisor, activation and console services |
-| P20170 | [p20170.be](p20170.be) | `20170..20673` | Procedure group 20170..20673; Supervisor, activation and console services |
+| PSUP | [supervisor.be](supervisor.be) | `20073..20107` | Procedure group 20073..20107; Supervisor, activation and console services |
+| P20110 | [p20110.be](p20110.be) | `20110..20143` | Procedure group 20110..20143; Supervisor, activation and console services |
+| P20144 | [p20144.be](p20144.be) | `20144..20167` | Procedure group 20144..20167; Supervisor, activation and console services |
+| P20170 | [p20170.be](p20170.be) | `20170..20455` | Procedure group 20170..20455; Supervisor, activation and console services |
+| P20456 | [p20456.be](p20456.be) | `20456..20563` | Procedure group 20456..20563; Supervisor, activation and console services |
+| P20564 | [p20564.be](p20564.be) | `20564..20572` | Procedure group 20564..20572; Supervisor, activation and console services |
+| P20573 | [p20573.be](p20573.be) | `20573..20657` | Procedure group 20573..20657; Supervisor, activation and console services |
+| P20660 | [p20660.be](p20660.be) | `20660..20665` | Procedure group 20660..20665; Supervisor, activation and console services |
+| P20666 | [p20666.be](p20666.be) | `20666..20673` | Procedure group 20666..20673; Supervisor, activation and console services |
 | P20674 | [p20674.be](p20674.be) | `20674..20714` | Procedure group 20674..20714; Supervisor, activation and console services |
 | SUPV02 | [supervisor-02.be](supervisor-02.be) | `20715..20723` | Procedure group 20715..20723; Supervisor, activation and console services |
 | P20724 | [p20724.be](p20724.be) | `20724..21074` | Procedure group 20724..21074; Supervisor, activation and console services |
@@ -270,8 +294,11 @@ make bemsh-recover
 | P21141 | [p21141.be](p21141.be) | `21141..21201` | Procedure group 21141..21201; Supervisor, activation and console services |
 | P21202 | [p21202.be](p21202.be) | `21202..21215` | Procedure group 21202..21215; Supervisor, activation and console services |
 | P21216 | [p21216.be](p21216.be) | `21216..21250` | Procedure group 21216..21250; Supervisor, activation and console services |
-| PCHAR | [characters.be](characters.be) | `21251..21463` | Procedure group 21251..21463; Character conversion, tables and buffers; Resident helper code and associated data |
-| P21464 | [p21464.be](p21464.be) | `21464..21630` | Procedure group 21464..21630; Character conversion, tables and buffers; Resident helper code and associated data |
+| PCHAR | [characters.be](characters.be) | `21251..21263` | Procedure group 21251..21263; Character conversion, tables and buffers; Resident helper code and associated data |
+| P21264 | [p21264.be](p21264.be) | `21264..21430` | Procedure group 21264..21430; Character conversion, tables and buffers; Resident helper code and associated data |
+| P21431 | [p21431.be](p21431.be) | `21431..21463` | Procedure group 21431..21463; Character conversion, tables and buffers; Resident helper code and associated data |
+| P21464 | [p21464.be](p21464.be) | `21464..21535` | Procedure group 21464..21535; Character conversion, tables and buffers; Resident helper code and associated data |
+| P21536 | [p21536.be](p21536.be) | `21536..21630` | Procedure group 21536..21630; Character conversion, tables and buffers; Resident helper code and associated data |
 | P21631 | [p21631.be](p21631.be) | `21631..22245` | Procedure group 21631..22245; Character conversion, tables and buffers; Resident helper code and associated data |
 | P22246 | [p22246.be](p22246.be) | `22246..22364` | Procedure group 22246..22364; Character conversion, tables and buffers; Resident helper code and associated data |
 | P22365 | [p22365.be](p22365.be) | `22365..22445` | Procedure group 22365..22445; Character conversion, tables and buffers; Resident helper code and associated data |
@@ -282,9 +309,12 @@ make bemsh-recover
 | P25231 | [p25231.be](p25231.be) | `25231..25345` | Procedure group 25231..25345; Library loading and associated storage |
 | P25346 | [p25346.be](p25346.be) | `25346..25420` | Procedure group 25346..25420; Library loading and associated storage |
 | PCMP3 | [compiler3.be](compiler3.be) | `25421..25426` | Procedure group 25421..25426; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
-| P25427 | [p25427.be](p25427.be) | `25427..25555` | Procedure group 25427..25555; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
-| P25556 | [p25556.be](p25556.be) | `25556..25640` | Procedure group 25556..25640; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
-| P25641 | [p25641.be](p25641.be) | `25641..25727` | Procedure group 25641..25727; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25427 | [p25427.be](p25427.be) | `25427..25531` | Procedure group 25427..25531; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25532 | [p25532.be](p25532.be) | `25532..25555` | Procedure group 25532..25555; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25556 | [p25556.be](p25556.be) | `25556..25637` | Procedure group 25556..25637; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25640 | [p25640.be](p25640.be) | `25640..25640` | Procedure group 25640..25640; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25641 | [p25641.be](p25641.be) | `25641..25674` | Procedure group 25641..25674; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
+| P25675 | [p25675.be](p25675.be) | `25675..25727` | Procedure group 25675..25727; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
 | P25730 | [p25730.be](p25730.be) | `25730..25754` | Procedure group 25730..25754; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
 | P25755 | [p25755.be](p25755.be) | `25755..26053` | Procedure group 25755..26053; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
 | P26054 | [p26054.be](p26054.be) | `26054..26124` | Procedure group 26054..26124; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3 |
@@ -342,8 +372,8 @@ PCOD02 и READ03. [Инвентаризация и проверка ФОРТРА
 адаптера после `make bemsh-recover`.
 
 
-После проверки внешних баз перегруппированы PREAD (06130..06577) и
-P17624 (17624..20072); PSUP начинается с 20073. Выделен P16341 с локальной
+При предыдущей перегруппировке PREAD включал 06130..06577;
+P17624 сохраняет 17624..20072, PSUP начинается с 20073. Выделен P16341 с локальной
 виртуальной базой RBASE=P16341+2000 (десятичное смещение). Исправлены базы
 сравнений и ссылки возврата; отчёт содержит 0 групп внешнего базирования.
 [Внедрение и проверка](../docs/reports/bemsh-external-base-review.md).

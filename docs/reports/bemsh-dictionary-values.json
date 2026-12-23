@@ -1,8 +1,9 @@
 {
   "source_hashes": {
     "bemsh/dictionary.be": "861e421ae1c40582a9df036944f2be6ccfe8eff7391fc28a9866f6e020b66d22",
-    "tools/bemsh-poplan.py": "c6e302fca9cc7e0fa61f02f421da035f77faba0c4410d46a1f250a96089fa852",
-    "bemsh/macros.inc": "8d0357806aab79c74ad4ea2538d994b1285b72f56b3bba5e29d9d5009733f19b"
+    "tools/bemsh-poplan.py": "66fea0f652f4ef001660f5ad576b5f5b978176708364143aa678670f7f93d058",
+    "bemsh/macros.inc": "8d0357806aab79c74ad4ea2538d994b1285b72f56b3bba5e29d9d5009733f19b",
+    "bemsh/data-pools.json": "82eec582f320f34561c6652e91a0450f9097de1c866c542cff6310c08052e7df"
   },
   "image_sha256": "98307635094cc68ed6e4a6e733de3fd5c32d363dfeb2b6ee179ed131f5d88ef9",
   "records": [

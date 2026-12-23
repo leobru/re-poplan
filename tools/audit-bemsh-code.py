@@ -127,6 +127,11 @@ def analyze(image, listing, directory):
         for entry in span:
             roots[entry].append(dict(kind='reviewed 15377 computed-dispatch code'))
 
+    # A data override must never hide an independently established entry.
+    for entry in roots:
+        if any(first <= entry < end for first, end in BEMSH['REVIEWED_DATA_POOLS']):
+            raise ValueError(f'{entry:05o}: executable root was classified as data')
+
     directory.mkdir(parents=True, exist_ok=True)
     discovered = defaultdict(set)
     # Analyze each strong entry independently. A known first instruction

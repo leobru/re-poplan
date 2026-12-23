@@ -100,7 +100,8 @@ def main():
     parser.add_argument('--directory', type=Path, default=ROOT/'docs/reports')
     args = parser.parse_args()
     modules, own, left = analyze()
-    paths = [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc', ROOT/'tools/bemsh-poplan.py', Path(__file__)]+[
+    paths = [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc', B['DATA_POOLS_SOURCE'],
+             ROOT/'tools/bemsh-poplan.py', Path(__file__)]+[
         ROOT/'bemsh'/m['file'] for m in modules]
     inventory = []
     for module in modules:

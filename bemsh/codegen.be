@@ -1,4 +1,4 @@
-* POPLAN 05007..05212: Function finalization and code emission;
+* POPLAN 05007..05206: Function finalization and code emission;
 * Cold start and runtime initialization; Allocation, collection
 * and runtime helpers
 * Labels mark the original words; module placement is fixed.
@@ -6,14 +6,12 @@ PCODE СТАРТ '5007'
  М
  Б
 PCMP1 ВНЕШ A03504,A03531,A03645,A04462,A04463
-PCOD02 ВНЕШ A05430
+P05405 ВНЕШ A05430
 P11102 ВНЕШ A11464
-P17150 ВНЕШ A17560
+P17175 ВНЕШ A17560
 WORK03 ВНЕШ A17577,A17614,A17623
 P17624 ВНЕШ (P17624,)
  ВХОДН A05010
- ВХОДН A05207
- ВХОДН A05211
 A05007 СЧИМ М1
  СЧИМ М15
 A05010 СЧИМ М2
@@ -272,17 +270,7 @@ A05201 КОНД В'6600000000000000'
 * конд п'1'
 A05202 КОНД В'0000000000000001'
 A05203 КОНД В'0000000000000000'
-A05204 ЗП
- ЗП
-A05205 ЗП
- ЗП
-A05206 ЗП
- ЗП
-A05207 УИ М16
- СЧ (М16)
- ПБ (М15)
-A05211 УИ М16
- СЧ '1'(М16)
- ПБ (М15)
- ПАМ 0
+A05204 КОНД В'0'
+A05205 КОНД В'0'
+A05206 КОНД В'0'
  ФИНИШ
