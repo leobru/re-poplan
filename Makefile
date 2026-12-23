@@ -24,7 +24,7 @@ COVERAGE_CORPUS := docs/reports/coverage-corpus.md
 .PHONY: bemsh bemsh-recover bemsh-test
 bemsh: $(BUILD_DIR)/bemsh/verification.json $(BUILD_DIR)/bemsh/poplan.bin $(BUILD_DIR)/bemsh/poplan.perso.bin
 
-$(BUILD_DIR)/bemsh/verification.json $(BUILD_DIR)/bemsh/poplan.bin $(BUILD_DIR)/bemsh/poplan.perso.bin &: $(IMAGE) bemsh/modules.json bemsh/macros.inc bemsh/data-pools.json $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
+$(BUILD_DIR)/bemsh/verification.json $(BUILD_DIR)/bemsh/poplan.bin $(BUILD_DIR)/bemsh/poplan.perso.bin &: $(IMAGE) bemsh/modules.json bemsh/macros.inc bemsh/data-pools.json bemsh/call-procedures.json $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
 	python3 tools/bemsh-poplan.py build --image $(IMAGE) --directory $(BUILD_DIR)/bemsh
 
 bemsh-recover: $(IMAGE) $(LISTING)
@@ -41,13 +41,17 @@ bemsh-code-audit: $(IMAGE) $(LISTING)
 bemsh-data-audit: $(IMAGE) $(LISTING)
 	python3 tools/audit-bemsh-data.py
 
+.PHONY: bemsh-call-layout
+bemsh-call-layout: $(IMAGE) $(LISTING)
+	python3 tools/analyze-bemsh-callstyle.py
+
 .PHONY: bemsh-dubna bemsh-dubna-test bemsh-dubna-recover
 bemsh-dubna-recover:
 	python3 tools/bemsh-poplan.py recover-dubna
 
 bemsh-dubna: $(BUILD_DIR)/bemsh-dubna/poplan.perso.bin $(BUILD_DIR)/bemsh-dubna/poplan.perso.json
 
-$(BUILD_DIR)/bemsh-dubna/poplan.perso.bin $(BUILD_DIR)/bemsh-dubna/poplan.perso.json &: $(IMAGE) bemsh/dubna/modules.json bemsh/macros.inc bemsh/data-pools.json $(wildcard bemsh/dubna/*.be) $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
+$(BUILD_DIR)/bemsh-dubna/poplan.perso.bin $(BUILD_DIR)/bemsh-dubna/poplan.perso.json &: $(IMAGE) bemsh/dubna/modules.json bemsh/macros.inc bemsh/data-pools.json bemsh/call-procedures.json $(wildcard bemsh/dubna/*.be) $(wildcard bemsh/*.be) src/bemsh-program.madlen tools/bemsh-poplan.py tools/poplan-dubna.py tools/run-dispak.sh
 	python3 tools/bemsh-poplan.py build-dubna --directory $(BUILD_DIR)/bemsh-dubna
 
 bemsh-dubna-test: bemsh-dubna

@@ -29,7 +29,7 @@ Expected size: 92,160 bytes.
 ## BEMSH Modules And Monitor Library
 
 The editable recovered sources are tracked under [bemsh/](../bemsh/README.md).
-`make bemsh` assembles all 118 through historical Monitor `*BEMSH` and creates
+`make bemsh` assembles all 140 through historical Monitor `*BEMSH` and creates
 `build/bemsh/poplan.perso.bin`, the byte-identical reconstructed `poplan.bin`,
 per-module decks/listings, and `verification.json`. All build artifacts can be
 recreated by that Make target. Both BEMSH targets also assemble the shared

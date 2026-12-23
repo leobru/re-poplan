@@ -40,9 +40,24 @@ make_poplib = load_module("make_poplib", ROOT / "tools" / "make-poplib.py")
 bemsh_poplan = load_module("bemsh_poplan", ROOT / "tools" / "bemsh-poplan.py")
 bemsh_merges = load_module("bemsh_merges", ROOT / "tools" / "analyze-bemsh-merges.py")
 bemsh_procedures = load_module("bemsh_procedures", ROOT / "tools" / "analyze-bemsh-procedures.py")
+bemsh_calls = load_module("bemsh_calls", ROOT / "tools" / "analyze-bemsh-callstyle.py")
 
 
 class BemshProcedureSurveyTests(unittest.TestCase):
+    def test_call_placement_separates_procedures_without_losing_shared_metadata(self):
+        survey = bemsh_calls.survey()
+        modules = {m['name']: m for m in survey['modules']}
+        for name in ['P03506', 'P11027', 'P12630', 'P13526', 'P17417']:
+            self.assertTrue(modules[name]['left'], name)
+            self.assertFalse(modules[name]['padded_right'], name)
+        for name in ['P07057', 'P07073', 'P07426', 'P10456']:
+            self.assertFalse(modules[name]['left'], name)
+            self.assertTrue(modules[name]['padded_right'], name)
+        self.assertEqual((modules['P07057']['first'], modules['P07057']['end']),
+                         ('07057', '07073'))
+        self.assertEqual(modules['P10456']['end'], '10527')
+        self.assertTrue(modules['PSTART']['mixed'])
+
     def test_call_macro_preserves_left_and_right_image_calls(self):
         data = bemsh_poplan.image(ROOT/'build/poplan.bin')
         halves, _, _ = bemsh_poplan.read_listing(ROOT/'build/poplan.lst', data)
@@ -156,7 +171,10 @@ class BemshModifierBranchTests(unittest.TestCase):
 
     def test_shared_pool_is_excluded_from_code_bases_but_targets_are_retained(self):
         _, dependencies, rows, _, candidates, shared = bemsh_merges.analyze()
-        self.assertEqual(len(shared), 118)
+        self.assertEqual(len(shared), 120)
+        saved = [r for r in shared if r['base_address'] == '17560']
+        self.assertEqual({r['target_address'] for r in saved}, {'17561', '17562'})
+        self.assertTrue(all(r['access'] == 'data' for r in saved))
         self.assertFalse(any(bemsh_merges.shared_data_anchor(r) for r in rows))
         self.assertIn(0o15117, dependencies['RUN503'])
         self.assertIn(0o1200, dependencies['PREAD'])

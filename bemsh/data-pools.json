@@ -335,11 +335,10 @@
     "26054"
   ],
   "retained_groups": {
-    "PCMP1": "Compiler continuations share actual register coordinates 03536/04426 and state across interleaved pools.",
     "PREAD": "06134 and reader 06343 use the same hash workspace coordinate M5=06143.",
     "P06424": "The pointer walker and symbol scanner 06526 share M10=06444 and mutable list values.",
     "P11102": "Later helpers inherit the actual M1=11102 activation and return through its continuations.",
-    "P17175": "Finalization and work-stack helpers share saved arguments based at 17560.",
-    "WORK03": "17571 and updater 17602 share the mutable descriptor at 17577."
+    "WORK03": "17571 and updater 17602 share the mutable descriptor at 17577.",
+    "P03536": "Compiler continuations share actual register coordinates 03536/04426 and state across interleaved pools."
   }
 }

@@ -1,0 +1,181 @@
+{
+  "procedure_cuts": {
+    "PSTART": [
+      "01107"
+    ],
+    "PCMP1": [
+      "03506",
+      "03536"
+    ],
+    "P06757": [
+      "07057",
+      "07073"
+    ],
+    "READ03": [
+      "07426"
+    ],
+    "P10305": [
+      "10350",
+      "10365",
+      "10402",
+      "10416",
+      "10421",
+      "10456"
+    ],
+    "P10737": [
+      "11027"
+    ],
+    "P12304": [
+      "12630"
+    ],
+    "P13454": [
+      "13526"
+    ],
+    "P16605": [
+      "16616",
+      "16651",
+      "16742"
+    ],
+    "P17175": [
+      "17240",
+      "17254",
+      "17417",
+      "17472"
+    ]
+  },
+  "evidence": {
+    "PSTART": "01107 starts a separate hash/interner entry after 01066..01106 constants; 01117 falls through into 01120, so those entries stay together.",
+    "PCMP1": "03506..03535 is the independent heap/list-field helper family; the compiler activation at 03536 retains the coupled compiler continuations and pools.",
+    "P06757": "07057 and 07073 start complete five-word function metadata blocks followed by getters/updaters 07064/07067 and 07100/07103.",
+    "READ03": "07426 begins the function metadata for 07433, which establishes its own M1=07426 and owns constants 07465..07471.",
+    "P10305": "10350 and 10365 establish independent M10 coordinates; 10402, 10416 and 10421 have separate terminal transfers. 10456 begins shared getter/updater metadata for 10463/10513.",
+    "P10737": "11027 begins a complete stack-manipulation function after the tagged list ending at 11026; 11040..11050 metadata and 11051 continuation stay with it.",
+    "P12304": "12630 is an independent stack-function adapter after the strip constructor pool ending at 12627.",
+    "P13454": "13526 begins the independent dictionary-driven reader helper; it does not use the M1=13454 activation of preceding procedures.",
+    "P16605": "16616 and 16651 begin complete record operations after data 16615 and 16647..16650. 16742 begins lookup wrappers after 16736..16741. Each file retains a local representation of M1=22261.",
+    "P17175": "Separate finalizer 17175, selector 17242, segmented-stack helpers 17254, constructor 17417 and work-stack operation 17472. 17560..17562 is a shared three-word saved-state record, not a code base."
+  },
+  "retained_mixed": {
+    "PSTART": "01023L and 01024R are successive calls within the same top-level compiler path.",
+    "P03536": "Compiler continuations share the M2=03536 activation and M13=04426 state; e.g. 04120L is in the same compiler subsystem as 04114R.",
+    "P05523": "The collector continues the M4=05523 supervisor activation into 05543 and its mark/traversal helpers; M4-relative constants lie at 06102..06127.",
+    "PREAD": "06132L and 06140R occur in the same reader/interner wrapper, and the reader shares its hash workspace M5=06143.",
+    "PRUN1": "Printer helpers share M5=07514 and packed state across the whole scope; 07514L and 07526R occur within one printing procedure.",
+    "RUN203": "Stack primitives and their type/error continuations share M14=10052; 10152L and 10156R belong to one type-dispatch path.",
+    "P11102": "Later list-constructor helpers inherit M1=11102 and return through its continuations, including code at 11506 and beyond.",
+    "P15314": "15324L and 15335R belong to the same parameter-reading loop and its M5=15314 state.",
+    "P16341": "16346L and 16405R are cases within one saved compiler frame with the restoration at 16376.",
+    "P16616": "16616R and 16630L are in one record-comparison operation using the same incoming saved frame."
+  },
+  "shared_records": {
+    "17560": {
+      "words": 3,
+      "evidence": "17216..17221 stores three consecutive saved values after UIA 17560(M3); work-stack procedures restore/read this state."
+    }
+  },
+  "baseline_revision": "c869cd1",
+  "baseline_modules": [
+    {
+      "name": "PSTART",
+      "first": "01000",
+      "end": "01200",
+      "file": "entry.be"
+    },
+    {
+      "name": "PCMP1",
+      "first": "03461",
+      "end": "05007",
+      "file": "compiler1.be"
+    },
+    {
+      "name": "P05523",
+      "first": "05523",
+      "end": "06130",
+      "file": "p05523.be"
+    },
+    {
+      "name": "PREAD",
+      "first": "06130",
+      "end": "06410",
+      "file": "reader.be"
+    },
+    {
+      "name": "P06757",
+      "first": "06757",
+      "end": "07107",
+      "file": "p06757.be"
+    },
+    {
+      "name": "READ03",
+      "first": "07142",
+      "end": "07472",
+      "file": "reader-03.be"
+    },
+    {
+      "name": "PRUN1",
+      "first": "07514",
+      "end": "10052",
+      "file": "runtime1.be"
+    },
+    {
+      "name": "RUN203",
+      "first": "10052",
+      "end": "10305",
+      "file": "runtime2-03.be"
+    },
+    {
+      "name": "P10305",
+      "first": "10305",
+      "end": "10527",
+      "file": "p10305.be"
+    },
+    {
+      "name": "P10737",
+      "first": "10737",
+      "end": "11053",
+      "file": "p10737.be"
+    },
+    {
+      "name": "P11102",
+      "first": "11102",
+      "end": "12000",
+      "file": "p11102.be"
+    },
+    {
+      "name": "P12304",
+      "first": "12304",
+      "end": "12635",
+      "file": "p12304.be"
+    },
+    {
+      "name": "P13454",
+      "first": "13454",
+      "end": "14000",
+      "file": "p13454.be"
+    },
+    {
+      "name": "P15314",
+      "first": "15314",
+      "end": "15354",
+      "file": "p15314.be"
+    },
+    {
+      "name": "P16341",
+      "first": "16341",
+      "end": "16421",
+      "file": "p16341.be"
+    },
+    {
+      "name": "P16605",
+      "first": "16605",
+      "end": "17000",
+      "file": "p16605.be"
+    },
+    {
+      "name": "P17175",
+      "first": "17175",
+      "end": "17571",
+      "file": "p17175.be"
+    }
+  ]
+}

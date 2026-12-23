@@ -112,7 +112,7 @@ class Session:
 
     def captured_job(self, name: str, body: str, *, tele: bool = False,
                      writable: bool = False, terminal: str = '', trace: bool = False,
-                     printer: bool = False):
+                     printer: bool = False, timeout: int = 90):
         path = self.directory / (name + '.b6')
         path.write_text(self.deck(body, tele, writable))
         with (self.directory / (name + '.out')).open('w') as out, \
@@ -122,7 +122,7 @@ class Session:
                 command.insert(1, '-p')
             result = subprocess.run(command, input=terminal,
                                     text=True, stdout=out, stderr=err, env=self.env,
-                                    cwd=ROOT, timeout=90)
+                                    cwd=ROOT, timeout=timeout)
         if result.returncode:
             raise RuntimeError(f'{name}: DISPAK failed ({result.returncode})')
         return (self.directory / (name + '.out')).read_text(encoding='utf-8-sig')

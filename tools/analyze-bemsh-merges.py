@@ -24,6 +24,7 @@ SHARED_DATA_ANCHORS = {
     0o1200: 'shared dictionary buckets and word records (PDICT)',
     0o1400: 'shared resident dictionary record array (PDICT)',
     0o15117: 'shared POPLAN constants and workspace',
+    0o17560: 'shared three-word saved compiler/work-stack record',
 }
 
 
@@ -297,7 +298,8 @@ def main():
     pairs = modifier_branches(modules, [r for r in rows+shared_rows if r['form'] == 'direct'])
     args.directory.mkdir(parents=True,exist_ok=True)
     hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc', ROOT/'bemsh/data-pools.json']+[
+              for p in [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc', ROOT/'bemsh/data-pools.json',
+                        ROOT/'bemsh/call-procedures.json']+[
                   ROOT/'bemsh'/m['file'] for m in modules]}
     counts = {}
     for module in modules:

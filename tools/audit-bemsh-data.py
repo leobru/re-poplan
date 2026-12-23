@@ -46,7 +46,8 @@ def audit():
         raise ValueError(f'unreviewed zero words emitted as code: {zero_code}')
     for module in modules:
         B['check_module_boundary']((ROOT/'bemsh'/module['file']).read_text(), module['file'])
-    paths = [ROOT/'bemsh/modules.json', B['DATA_POOLS_SOURCE'], ROOT/'tools/bemsh-poplan.py',
+    paths = [ROOT/'bemsh/modules.json', B['DATA_POOLS_SOURCE'], B['CALL_PROCEDURES_SOURCE'],
+             ROOT/'tools/bemsh-poplan.py',
              Path(__file__)]+[ROOT/'bemsh'/m['file'] for m in modules]
     return dict(image_sha256=B['SHA'], pools=pools, retained_code=retained,
                 executable_zero_words=[f'{a:05o}' for a in zero_code],

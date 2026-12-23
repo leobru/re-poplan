@@ -2,7 +2,7 @@
 
 ## Recovered BEMSH modules (2026-12-22)
 
-[The recovered source tree](../bemsh/README.md) now contains 118 BEMSH modules.
+[The recovered source tree](../bemsh/README.md) now contains 140 BEMSH modules.
 `make bemsh` assembles them with historical Monitor Dubna `*BEMSH`, writes
 the native `*PERSO` library and verifies a byte-identical 15,360-word image.
 `make bemsh-test` compares 16 executions against original bootstrap POPLAN;

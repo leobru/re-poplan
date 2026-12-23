@@ -1,15 +1,13 @@
-* POPLAN 12304..12634: Procedure group 12304..12634; POPMESS and
+* POPLAN 12304..12627: Procedure group 12304..12627; POPMESS and
 * adjacent resident functions
 * Labels mark the original words; module placement is fixed.
 P12304 СТАРТ '12304'
  М
  Б
-PCALL ВНЕШ A02750,A02764
+PCALL ВНЕШ A02750
 P03014 ВНЕШ (P03014,)
 P03206 ВНЕШ A03235
-CALL02 ВНЕШ (CALL02,),A03277
 P05405 ВНЕШ A05430
-PRUN1 ВНЕШ A07667
 P11102 ВНЕШ A11464
 FILE02 ВНЕШ A12046
 RUN503 ВНЕШ A14471
@@ -391,11 +389,4 @@ A12624 КОНД В'0000000000000000'
 A12625 КОНД В'0000000000000000'
 A12626 КОНД В'0000000000000000'
 A12627 КОНД В'0000000000000000'
- ПВ A03277(М15)
- ПВ CALL02(М15)
- ПВ CALL02(М15)
- УИА A07667(М16)
- УИА A03235(М15)
- ПБ A02764
- ПАМ 0
  ФИНИШ

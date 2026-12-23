@@ -12,15 +12,27 @@
       "name": "PSTART",
       "file": "entry.be",
       "first": "01000",
-      "end": "01200",
+      "end": "01107",
       "origin": "01000",
-      "words": 128,
-      "symbols": 188,
+      "words": 71,
+      "symbols": 184,
       "archive": false,
       "exports": [
         "A01002",
-        "A01013",
-        "A01107",
+        "A01013"
+      ],
+      "purpose": "Startup and word lookup"
+    },
+    {
+      "name": "P01107",
+      "file": "../p01107.be",
+      "first": "01107",
+      "end": "01200",
+      "origin": "01107",
+      "words": 57,
+      "symbols": 35,
+      "archive": false,
+      "exports": [
         "A01167"
       ],
       "purpose": "Startup and word lookup"
@@ -115,17 +127,42 @@
       "name": "PCMP1",
       "file": "../compiler1.be",
       "first": "03461",
-      "end": "05007",
+      "end": "03506",
       "origin": "03461",
-      "words": 726,
-      "symbols": 311,
+      "words": 21,
+      "symbols": 20,
       "archive": false,
       "exports": [
-        "A03504",
-        "A03506",
+        "A03504"
+      ],
+      "purpose": "Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2"
+    },
+    {
+      "name": "P03506",
+      "file": "../p03506.be",
+      "first": "03506",
+      "end": "03536",
+      "origin": "03506",
+      "words": 24,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
         "A03516",
         "A03521",
-        "A03531",
+        "A03531"
+      ],
+      "purpose": "Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2"
+    },
+    {
+      "name": "P03536",
+      "file": "../p03536.be",
+      "first": "03536",
+      "end": "05007",
+      "origin": "03536",
+      "words": 681,
+      "symbols": 287,
+      "archive": false,
+      "exports": [
         "A03637",
         "A03641",
         "A03645",
@@ -340,15 +377,39 @@
       "name": "P06757",
       "file": "../p06757.be",
       "first": "06757",
-      "end": "07107",
+      "end": "07057",
       "origin": "06757",
-      "words": 88,
-      "symbols": 33,
+      "words": 64,
+      "symbols": 29,
       "archive": false,
       "exports": [
         "A07003"
       ],
-      "purpose": "Procedure group 06757..07106; Item reader and character/runtime helpers"
+      "purpose": "Procedure group 06757..07056; Item reader and character/runtime helpers"
+    },
+    {
+      "name": "P07057",
+      "file": "../p07057.be",
+      "first": "07057",
+      "end": "07073",
+      "origin": "07057",
+      "words": 12,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07057..07072; Item reader and character/runtime helpers"
+    },
+    {
+      "name": "P07073",
+      "file": "../p07073.be",
+      "first": "07073",
+      "end": "07107",
+      "origin": "07073",
+      "words": 12,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07073..07106; Item reader and character/runtime helpers"
     },
     {
       "name": "PSEL",
@@ -371,15 +432,27 @@
       "name": "READ03",
       "file": "../reader-03.be",
       "first": "07142",
-      "end": "07472",
+      "end": "07426",
       "origin": "07142",
-      "words": 216,
-      "symbols": 85,
+      "words": 180,
+      "symbols": 72,
       "archive": false,
       "exports": [
         "A07421"
       ],
-      "purpose": "Procedure group 07142..07471; Item reader and character/runtime helpers"
+      "purpose": "Procedure group 07142..07425; Item reader and character/runtime helpers"
+    },
+    {
+      "name": "P07426",
+      "file": "../p07426.be",
+      "first": "07426",
+      "end": "07472",
+      "origin": "07426",
+      "words": 36,
+      "symbols": 25,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07426..07471; Item reader and character/runtime helpers"
     },
     {
       "name": "P07472",
@@ -453,20 +526,102 @@
       "name": "P10305",
       "file": "../p10305.be",
       "first": "10305",
-      "end": "10527",
+      "end": "10350",
       "origin": "10305",
-      "words": 146,
-      "symbols": 71,
+      "words": 35,
+      "symbols": 25,
       "archive": false,
       "exports": [
         "A10310",
         "A10320",
         "A10330",
-        "A10340",
-        "A10353",
+        "A10340"
+      ],
+      "purpose": "Procedure group 10305..10347; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10350",
+      "file": "../p10350.be",
+      "first": "10350",
+      "end": "10365",
+      "origin": "10350",
+      "words": 13,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
+        "A10352",
+        "A10353"
+      ],
+      "purpose": "Procedure group 10350..10364; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10365",
+      "file": "../p10365.be",
+      "first": "10365",
+      "end": "10402",
+      "origin": "10365",
+      "words": 13,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10365..10401; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10402",
+      "file": "../p10402.be",
+      "first": "10402",
+      "end": "10416",
+      "origin": "10402",
+      "words": 12,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10402..10415; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10416",
+      "file": "../p10416.be",
+      "first": "10416",
+      "end": "10421",
+      "origin": "10416",
+      "words": 3,
+      "symbols": 7,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10416..10420; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10421",
+      "file": "../p10421.be",
+      "first": "10421",
+      "end": "10456",
+      "origin": "10421",
+      "words": 29,
+      "symbols": 24,
+      "archive": false,
+      "exports": [
+        "A10446",
+        "A10447",
+        "A10450",
+        "A10451",
+        "A10452",
+        "A10453"
+      ],
+      "purpose": "Procedure group 10421..10455; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P10456",
+      "file": "../p10456.be",
+      "first": "10456",
+      "end": "10527",
+      "origin": "10456",
+      "words": 41,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
         "A10463"
       ],
-      "purpose": "Procedure group 10305..10526; Resident routines 10000..10777; Resident routines 11000..11777"
+      "purpose": "Procedure group 10456..10526; Resident routines 10000..10777; Resident routines 11000..11777"
     },
     {
       "name": "P10527",
@@ -498,13 +653,25 @@
       "name": "P10737",
       "file": "../p10737.be",
       "first": "10737",
-      "end": "11053",
+      "end": "11027",
       "origin": "10737",
-      "words": 76,
-      "symbols": 24,
+      "words": 56,
+      "symbols": 20,
       "archive": false,
       "exports": [],
-      "purpose": "Procedure group 10737..11052; Resident routines 10000..10777; Resident routines 11000..11777"
+      "purpose": "Procedure group 10737..11026; Resident routines 10000..10777; Resident routines 11000..11777"
+    },
+    {
+      "name": "P11027",
+      "file": "../p11027.be",
+      "first": "11027",
+      "end": "11053",
+      "origin": "11027",
+      "words": 20,
+      "symbols": 11,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 11027..11052; Resident routines 10000..10777; Resident routines 11000..11777"
     },
     {
       "name": "P11053",
@@ -636,16 +803,28 @@
       "name": "P12304",
       "file": "../p12304.be",
       "first": "12304",
-      "end": "12635",
+      "end": "12630",
       "origin": "12304",
-      "words": 217,
-      "symbols": 78,
+      "words": 212,
+      "symbols": 74,
       "archive": false,
       "exports": [
         "A12553",
         "A12555"
       ],
-      "purpose": "Procedure group 12304..12634; POPMESS and adjacent resident functions"
+      "purpose": "Procedure group 12304..12627; POPMESS and adjacent resident functions"
+    },
+    {
+      "name": "P12630",
+      "file": "../p12630.be",
+      "first": "12630",
+      "end": "12635",
+      "origin": "12630",
+      "words": 5,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 12630..12634; POPMESS and adjacent resident functions"
     },
     {
       "name": "PRUN4",
@@ -682,15 +861,27 @@
       "name": "P13454",
       "file": "../p13454.be",
       "first": "13454",
-      "end": "14000",
+      "end": "13526",
       "origin": "13454",
-      "words": 212,
-      "symbols": 52,
+      "words": 42,
+      "symbols": 25,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 13454..13525; Resident routines 13000..13777"
+    },
+    {
+      "name": "P13526",
+      "file": "../p13526.be",
+      "first": "13526",
+      "end": "14000",
+      "origin": "13526",
+      "words": 170,
+      "symbols": 39,
       "archive": false,
       "exports": [
         "A13577"
       ],
-      "purpose": "Procedure group 13454..13777; Resident routines 13000..13777"
+      "purpose": "Procedure group 13526..13777; Resident routines 13000..13777"
     },
     {
       "name": "PRUN5",
@@ -964,13 +1155,55 @@
       "name": "P16605",
       "file": "../p16605.be",
       "first": "16605",
-      "end": "17000",
+      "end": "16616",
       "origin": "16605",
-      "words": 123,
-      "symbols": 54,
+      "words": 9,
+      "symbols": 11,
       "archive": false,
       "exports": [
-        "A16616",
+        "A16610"
+      ],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16616",
+      "file": "../p16616.be",
+      "first": "16616",
+      "end": "16651",
+      "origin": "16616",
+      "words": 27,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
+        "A16643",
+        "A16645"
+      ],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16651",
+      "file": "../p16651.be",
+      "first": "16651",
+      "end": "16742",
+      "origin": "16651",
+      "words": 57,
+      "symbols": 30,
+      "archive": false,
+      "exports": [
+        "A16675"
+      ],
+      "purpose": "Record processing with local virtual base and pool"
+    },
+    {
+      "name": "P16742",
+      "file": "../p16742.be",
+      "first": "16742",
+      "end": "17000",
+      "origin": "16742",
+      "words": 30,
+      "symbols": 21,
+      "archive": false,
+      "exports": [
         "A16745",
         "A16752",
         "A16756",
@@ -1051,31 +1284,80 @@
       "name": "P17175",
       "file": "../p17175.be",
       "first": "17175",
-      "end": "17571",
+      "end": "17240",
       "origin": "17175",
-      "words": 252,
-      "symbols": 128,
+      "words": 35,
+      "symbols": 27,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17175..17237; Compiler work stacks and continuations"
+    },
+    {
+      "name": "P17240",
+      "file": "../p17240.be",
+      "first": "17240",
+      "end": "17254",
+      "origin": "17240",
+      "words": 12,
+      "symbols": 14,
       "archive": false,
       "exports": [
         "A17242",
-        "A17253",
-        "A17254",
+        "A17253"
+      ],
+      "purpose": "Procedure group 17240..17253; Compiler work stacks and continuations"
+    },
+    {
+      "name": "P17254",
+      "file": "../p17254.be",
+      "first": "17254",
+      "end": "17417",
+      "origin": "17254",
+      "words": 99,
+      "symbols": 36,
+      "archive": false,
+      "exports": [
         "A17275",
         "A17330",
         "A17337",
         "A17340",
+        "A17341",
+        "A17342",
         "A17347",
         "A17350",
         "A17353",
-        "A17355",
-        "A17417",
-        "A17472",
+        "A17355"
+      ],
+      "purpose": "Procedure group 17254..17416; Compiler work stacks and continuations"
+    },
+    {
+      "name": "P17417",
+      "file": "../p17417.be",
+      "first": "17417",
+      "end": "17472",
+      "origin": "17417",
+      "words": 43,
+      "symbols": 38,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17417..17471; Compiler work stacks and continuations"
+    },
+    {
+      "name": "P17472",
+      "file": "../p17472.be",
+      "first": "17472",
+      "end": "17571",
+      "origin": "17472",
+      "words": 63,
+      "symbols": 42,
+      "archive": false,
+      "exports": [
         "A17560",
         "A17566",
         "A17567",
         "A17570"
       ],
-      "purpose": "Procedure group 17175..17570; Compiler work stacks and continuations"
+      "purpose": "Procedure group 17472..17570; Compiler work stacks and continuations"
     },
     {
       "name": "WORK03",

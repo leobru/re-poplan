@@ -22,6 +22,8 @@ PROGRAM_SOURCE = ROOT / 'src/bemsh-program.madlen'
 MACROS_SOURCE = SOURCE / 'macros.inc'
 DATA_POOLS_SOURCE = SOURCE / 'data-pools.json'
 DATA_INVENTORY = json.loads(DATA_POOLS_SOURCE.read_text())
+CALL_PROCEDURES_SOURCE = SOURCE / 'call-procedures.json'
+CALL_PROCEDURES = json.loads(CALL_PROCEDURES_SOURCE.read_text())
 REVIEWED_DATA_POOLS = [(int(p['first'], 8), int(p['end'], 8))
                        for p in DATA_INVENTORY['pools']]
 SHA = HOST['SOURCE_SHA256']
@@ -36,7 +38,8 @@ DATA_STRUCTURES = {0o1400: (0o2740-0o1400, 'array of 184 complete dictionary rec
                    0o1564: (4, 'CUCHOU'), 0o2020: (4, 'MAPLIS'),
                    0o2024: (4, 'MEANIN'), 0o2334: (4, 'ELSEIF'),
                    0o4463: (2, 'IR chain head and append location'),
-                   0o5504: (15, 'size-indexed free-list heads, sizes 2 through 16')}
+                   0o5504: (15, 'size-indexed free-list heads, sizes 2 through 16'),
+                   0o17560: (3, 'three saved compiler/work-stack values')}
 DATA_ADDRESS_OPS = {'СЧ', 'ЗП', 'СЧМ', 'ЗПМ', 'И', 'НТЖ', 'ИЛИ', 'СЛ',
                     'СЛЦ', 'ВЧ', 'ВЧОБ', 'ВЧАБ', 'ЗНАК', 'УМН', 'ДЕЛ',
                     'СБР', 'РЗБ', 'ЧЕД', 'НЕД', 'СЛП', 'ВЧП', 'СД', 'РЖ',
@@ -782,10 +785,22 @@ def merge_based_units(data, halves, units, entry_sets):
             extracted.append((entry, source, a, b, purpose))
             if cuts:
                 combined.add(entry)
+    call_procedures = []
+    for name, filename, first, end, purpose in extracted:
+        cuts = tuple(int(a, 8) for a in CALL_PROCEDURES['procedure_cuts'].get(name, []))
+        if any(not first < a < end for a in cuts):
+            raise ValueError(f'{name}: call-layout procedure cut outside its module')
+        starts = (first,)+cuts
+        for index, (a, b) in enumerate(zip(starts, starts[1:]+(end,))):
+            entry = name if index == 0 else f'P{a:05o}'
+            source = filename if index == 0 else f'p{a:05o}'
+            call_procedures.append((entry, source, a, b, purpose))
+            if cuts:
+                combined.add(entry)
     merged = [(name, filename, first, end,
                re.sub(r'^Procedure group [0-7]{5}\.\.[0-7]{5}',
                       f'Procedure group {first:05o}..{end-1:05o}', purpose))
-              for name, filename, first, end, purpose in extracted]
+              for name, filename, first, end, purpose in call_procedures]
     combined.update({'P05447', 'PREAD', 'P17624', 'PSUP', 'P22246'})
     owners = {a: name for name, _, first, end, _ in merged
               if 0o1000 <= first < 0o33064 for a in range(first, end)}
@@ -1466,7 +1481,7 @@ def load_bemsh(session, spec, *, monitor):
     body += ('2+2=>\n' if monitor else '') + HOST['END_JOB']
     text = session.captured_job('load-audit', body, tele=not monitor,
                                  terminal='' if monitor else '2+2=>\n^\n', trace=True,
-                                 printer=True)
+                                 printer=True, timeout=240)
     HOST['check_monitor'](text)
     if not re.search(r'\*\*\s+4\s*$', text, re.MULTILINE) or 'ВСЕГО ВАМ ДОБРОГО' not in text:
         raise ValueError('BEMSH/Monitor arithmetic smoke or farewell missing')
@@ -1656,7 +1671,8 @@ def test(args):
         command.insert(1, '-p')
         with (directory / 'monitor.out').open('w') as out, (directory / 'monitor.trace').open('w') as err:
             result = subprocess.run(command, input=source+'\n^\n', text=True,
-                                    stdout=out, stderr=err, cwd=ROOT, env=session.env, timeout=90)
+                                    stdout=out, stderr=err, cwd=ROOT, env=session.env,
+                                    timeout=240 if trace else 90)
         if result.returncode:
             raise ValueError(f'{name}: Monitor execution failed')
         text = (directory / 'monitor.out').read_text(encoding='utf-8-sig')

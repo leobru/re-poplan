@@ -1,0 +1,3733 @@
+{
+  "image_sha256": "98307635094cc68ed6e4a6e733de3fd5c32d363dfeb2b6ee179ed131f5d88ef9",
+  "baseline_revision": "c869cd1",
+  "baseline": [
+    {
+      "name": "PSTART",
+      "first": "01000",
+      "end": "01200",
+      "file": "entry.be",
+      "left": [
+        "01023",
+        "01050"
+      ],
+      "padded_right": [
+        "01001",
+        "01011",
+        "01022",
+        "01024",
+        "01044",
+        "01045",
+        "01137"
+      ],
+      "mixed": true,
+      "parts": [
+        "PSTART",
+        "P01107"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "PCMP1",
+      "first": "03461",
+      "end": "05007",
+      "file": "compiler1.be",
+      "left": [
+        "03527",
+        "03533",
+        "03713",
+        "04040",
+        "04120",
+        "04124",
+        "04125",
+        "04126",
+        "04130",
+        "04134",
+        "04136",
+        "04254",
+        "04255",
+        "04256",
+        "04437",
+        "04470",
+        "04521",
+        "04727"
+      ],
+      "padded_right": [
+        "03466",
+        "03544",
+        "03547",
+        "03561",
+        "03567",
+        "03572",
+        "03602",
+        "03607",
+        "03614",
+        "03624",
+        "03630",
+        "03675",
+        "03676",
+        "03705",
+        "03707",
+        "03725",
+        "03747",
+        "03762",
+        "03773",
+        "03774",
+        "04001",
+        "04002",
+        "04003",
+        "04007",
+        "04023",
+        "04044",
+        "04047",
+        "04053",
+        "04060",
+        "04077",
+        "04114",
+        "04163",
+        "04166",
+        "04217",
+        "04221",
+        "04227",
+        "04234",
+        "04252",
+        "04264",
+        "04267",
+        "04271",
+        "04277",
+        "04303",
+        "04305",
+        "04347",
+        "04454",
+        "04512",
+        "04560",
+        "04570",
+        "04575",
+        "04601",
+        "04604",
+        "04607",
+        "04614",
+        "04633",
+        "04634",
+        "04640",
+        "04644",
+        "04646",
+        "04650",
+        "04655",
+        "04714",
+        "04730",
+        "04735",
+        "04747"
+      ],
+      "mixed": true,
+      "parts": [
+        "PCMP1",
+        "P03506",
+        "P03536"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P05523",
+      "first": "05523",
+      "end": "06130",
+      "file": "p05523.be",
+      "left": [
+        "05621",
+        "05735"
+      ],
+      "padded_right": [
+        "05530",
+        "05727"
+      ],
+      "mixed": true,
+      "parts": [
+        "P05523"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "PREAD",
+      "first": "06130",
+      "end": "06410",
+      "file": "reader.be",
+      "left": [
+        "06132",
+        "06371",
+        "06373",
+        "06400"
+      ],
+      "padded_right": [
+        "06140"
+      ],
+      "mixed": true,
+      "parts": [
+        "PREAD"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P06757",
+      "first": "06757",
+      "end": "07107",
+      "file": "p06757.be",
+      "left": [
+        "06773",
+        "07022"
+      ],
+      "padded_right": [
+        "07064",
+        "07065",
+        "07100",
+        "07101"
+      ],
+      "mixed": true,
+      "parts": [
+        "P06757",
+        "P07057",
+        "P07073"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "READ03",
+      "first": "07142",
+      "end": "07472",
+      "file": "reader-03.be",
+      "left": [
+        "07142",
+        "07234",
+        "07247",
+        "07345",
+        "07347",
+        "07361",
+        "07372",
+        "07410",
+        "07421"
+      ],
+      "padded_right": [
+        "07441",
+        "07452"
+      ],
+      "mixed": true,
+      "parts": [
+        "READ03",
+        "P07426"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "PRUN1",
+      "first": "07514",
+      "end": "10052",
+      "file": "runtime1.be",
+      "left": [
+        "07514",
+        "07667"
+      ],
+      "padded_right": [
+        "07526",
+        "07635",
+        "07662",
+        "07705",
+        "07717",
+        "07721",
+        "07741",
+        "07765",
+        "10010"
+      ],
+      "mixed": true,
+      "parts": [
+        "PRUN1"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "RUN203",
+      "first": "10052",
+      "end": "10305",
+      "file": "runtime2-03.be",
+      "left": [
+        "10114",
+        "10144",
+        "10152",
+        "10242"
+      ],
+      "padded_right": [
+        "10052",
+        "10062",
+        "10134",
+        "10156",
+        "10161",
+        "10166",
+        "10257",
+        "10266",
+        "10272",
+        "10301"
+      ],
+      "mixed": true,
+      "parts": [
+        "RUN203"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P10305",
+      "first": "10305",
+      "end": "10527",
+      "file": "p10305.be",
+      "left": [
+        "10350",
+        "10351",
+        "10365",
+        "10435"
+      ],
+      "padded_right": [
+        "10463",
+        "10513"
+      ],
+      "mixed": true,
+      "parts": [
+        "P10305",
+        "P10350",
+        "P10365",
+        "P10402",
+        "P10416",
+        "P10421",
+        "P10456"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "P10737",
+      "first": "10737",
+      "end": "11053",
+      "file": "p10737.be",
+      "left": [
+        "11030",
+        "11033",
+        "11034",
+        "11035"
+      ],
+      "padded_right": [
+        "10750"
+      ],
+      "mixed": true,
+      "parts": [
+        "P10737",
+        "P11027"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "P11102",
+      "first": "11102",
+      "end": "12000",
+      "file": "p11102.be",
+      "left": [
+        "11352",
+        "11506",
+        "11524",
+        "11531",
+        "11534",
+        "11702"
+      ],
+      "padded_right": [
+        "11106",
+        "11111",
+        "11124",
+        "11125",
+        "11136",
+        "11137",
+        "11202",
+        "11255",
+        "11263",
+        "11470",
+        "11513",
+        "11563",
+        "11606",
+        "11607",
+        "11614",
+        "11622",
+        "11730"
+      ],
+      "mixed": true,
+      "parts": [
+        "P11102"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P12304",
+      "first": "12304",
+      "end": "12635",
+      "file": "p12304.be",
+      "left": [
+        "12630",
+        "12631",
+        "12632"
+      ],
+      "padded_right": [
+        "12313",
+        "12317",
+        "12330",
+        "12366",
+        "12410",
+        "12431",
+        "12436",
+        "12440"
+      ],
+      "mixed": true,
+      "parts": [
+        "P12304",
+        "P12630"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "P13454",
+      "first": "13454",
+      "end": "14000",
+      "file": "p13454.be",
+      "left": [
+        "13531",
+        "13533",
+        "13535",
+        "13541",
+        "13543",
+        "13546",
+        "13550"
+      ],
+      "padded_right": [
+        "13465"
+      ],
+      "mixed": true,
+      "parts": [
+        "P13454",
+        "P13526"
+      ],
+      "resolved": true
+    },
+    {
+      "name": "P15314",
+      "first": "15314",
+      "end": "15354",
+      "file": "p15314.be",
+      "left": [
+        "15324"
+      ],
+      "padded_right": [
+        "15335"
+      ],
+      "mixed": true,
+      "parts": [
+        "P15314"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P16341",
+      "first": "16341",
+      "end": "16421",
+      "file": "p16341.be",
+      "left": [
+        "16346",
+        "16372"
+      ],
+      "padded_right": [
+        "16405"
+      ],
+      "mixed": true,
+      "parts": [
+        "P16341"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P16605",
+      "first": "16605",
+      "end": "17000",
+      "file": "p16605.be",
+      "left": [
+        "16630",
+        "16633",
+        "16656",
+        "16660",
+        "16665",
+        "16666",
+        "16671",
+        "16676",
+        "16704",
+        "16710",
+        "16715",
+        "16716",
+        "16721",
+        "16743",
+        "16745"
+      ],
+      "padded_right": [
+        "16611",
+        "16616"
+      ],
+      "mixed": true,
+      "parts": [
+        "P16605",
+        "P16616",
+        "P16651",
+        "P16742"
+      ],
+      "resolved": false
+    },
+    {
+      "name": "P17175",
+      "first": "17175",
+      "end": "17571",
+      "file": "p17175.be",
+      "left": [
+        "17435"
+      ],
+      "padded_right": [
+        "17211",
+        "17215",
+        "17265",
+        "17305",
+        "17515",
+        "17525",
+        "17534"
+      ],
+      "mixed": true,
+      "parts": [
+        "P17175",
+        "P17240",
+        "P17254",
+        "P17417",
+        "P17472"
+      ],
+      "resolved": true
+    }
+  ],
+  "modules": [
+    {
+      "name": "PSTART",
+      "file": "entry.be",
+      "first": "01000",
+      "end": "01107",
+      "origin": "01000",
+      "words": 71,
+      "symbols": 184,
+      "archive": false,
+      "exports": [
+        "A01002",
+        "A01013"
+      ],
+      "purpose": "Startup and word lookup",
+      "left": [
+        "01023",
+        "01050"
+      ],
+      "padded_right": [
+        "01001",
+        "01011",
+        "01022",
+        "01024",
+        "01044",
+        "01045"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P01107",
+      "file": "p01107.be",
+      "first": "01107",
+      "end": "01200",
+      "origin": "01107",
+      "words": 57,
+      "symbols": 35,
+      "archive": false,
+      "exports": [
+        "A01167"
+      ],
+      "purpose": "Startup and word lookup",
+      "left": [],
+      "padded_right": [
+        "01137"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PDICT",
+      "file": "dictionary.be",
+      "first": "01200",
+      "end": "02745",
+      "origin": "01200",
+      "words": 869,
+      "symbols": 185,
+      "archive": false,
+      "exports": [
+        "A01400"
+      ],
+      "purpose": "Dictionary buckets and resident word records",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PCALL",
+      "file": "calls.be",
+      "first": "02745",
+      "end": "03014",
+      "origin": "02745",
+      "words": 39,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
+        "A02750",
+        "A02764",
+        "A02767",
+        "A02770",
+        "A02774"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks",
+      "left": [],
+      "padded_right": [
+        "02746",
+        "02772"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P03014",
+      "file": "p03014.be",
+      "first": "03014",
+      "end": "03206",
+      "origin": "03014",
+      "words": 122,
+      "symbols": 60,
+      "archive": false,
+      "exports": [
+        "A03057",
+        "A03175"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks",
+      "left": [],
+      "padded_right": [
+        "03036",
+        "03040",
+        "03051",
+        "03100",
+        "03111",
+        "03146"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P03206",
+      "file": "p03206.be",
+      "first": "03206",
+      "end": "03275",
+      "origin": "03206",
+      "words": 55,
+      "symbols": 27,
+      "archive": false,
+      "exports": [
+        "A03235",
+        "A03261",
+        "A03272",
+        "A03273"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "CALL02",
+      "file": "calls-02.be",
+      "first": "03275",
+      "end": "03461",
+      "origin": "03275",
+      "words": 116,
+      "symbols": 45,
+      "archive": false,
+      "exports": [
+        "A03277",
+        "A03301",
+        "A03303",
+        "A03305",
+        "A03330",
+        "A03337",
+        "A03371",
+        "A03413",
+        "A03447"
+      ],
+      "purpose": "Callable dispatch, errors, bindings and stacks",
+      "left": [
+        "03310",
+        "03316",
+        "03325",
+        "03326",
+        "03350",
+        "03357",
+        "03371",
+        "03374",
+        "03403",
+        "03407",
+        "03410",
+        "03425",
+        "03442"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PCMP1",
+      "file": "compiler1.be",
+      "first": "03461",
+      "end": "03506",
+      "origin": "03461",
+      "words": 21,
+      "symbols": 20,
+      "archive": false,
+      "exports": [
+        "A03504"
+      ],
+      "purpose": "Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2",
+      "left": [],
+      "padded_right": [
+        "03466"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P03506",
+      "file": "p03506.be",
+      "first": "03506",
+      "end": "03536",
+      "origin": "03506",
+      "words": 24,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
+        "A03516",
+        "A03521",
+        "A03531"
+      ],
+      "purpose": "Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2",
+      "left": [
+        "03527",
+        "03533"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P03536",
+      "file": "p03536.be",
+      "first": "03536",
+      "end": "05007",
+      "origin": "03536",
+      "words": 681,
+      "symbols": 287,
+      "archive": false,
+      "exports": [
+        "A03637",
+        "A03641",
+        "A03645",
+        "A03677",
+        "A04400",
+        "A04447",
+        "A04462",
+        "A04463",
+        "A04467",
+        "A04536",
+        "A04600",
+        "A04610",
+        "A04650",
+        "A04675"
+      ],
+      "purpose": "Compiler and intermediate operations, part 1; Compiler and intermediate operations, part 2",
+      "left": [
+        "03713",
+        "04040",
+        "04120",
+        "04124",
+        "04125",
+        "04126",
+        "04130",
+        "04134",
+        "04136",
+        "04254",
+        "04255",
+        "04256",
+        "04437",
+        "04470",
+        "04521",
+        "04727"
+      ],
+      "padded_right": [
+        "03544",
+        "03547",
+        "03561",
+        "03567",
+        "03572",
+        "03602",
+        "03607",
+        "03614",
+        "03624",
+        "03630",
+        "03675",
+        "03676",
+        "03705",
+        "03707",
+        "03725",
+        "03747",
+        "03762",
+        "03773",
+        "03774",
+        "04001",
+        "04002",
+        "04003",
+        "04007",
+        "04023",
+        "04044",
+        "04047",
+        "04053",
+        "04060",
+        "04077",
+        "04114",
+        "04163",
+        "04166",
+        "04217",
+        "04221",
+        "04227",
+        "04234",
+        "04252",
+        "04264",
+        "04267",
+        "04271",
+        "04277",
+        "04303",
+        "04305",
+        "04347",
+        "04454",
+        "04512",
+        "04560",
+        "04570",
+        "04575",
+        "04601",
+        "04604",
+        "04607",
+        "04614",
+        "04633",
+        "04634",
+        "04640",
+        "04644",
+        "04646",
+        "04650",
+        "04655",
+        "04714",
+        "04730",
+        "04735",
+        "04747"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "PCODE",
+      "file": "codegen.be",
+      "first": "05007",
+      "end": "05207",
+      "origin": "05007",
+      "words": 128,
+      "symbols": 53,
+      "archive": false,
+      "exports": [
+        "A05010"
+      ],
+      "purpose": "Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [],
+      "padded_right": [
+        "05013",
+        "05025",
+        "05027",
+        "05037",
+        "05146",
+        "05150"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P05207",
+      "file": "p05207.be",
+      "first": "05207",
+      "end": "05213",
+      "origin": "05207",
+      "words": 4,
+      "symbols": 5,
+      "archive": false,
+      "exports": [
+        "A05211"
+      ],
+      "purpose": "Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PCONS",
+      "file": "cons.be",
+      "first": "05213",
+      "end": "05230",
+      "origin": "05213",
+      "words": 13,
+      "symbols": 12,
+      "archive": false,
+      "exports": [
+        "A05215"
+      ],
+      "purpose": "Pair/list allocation and local tag constants",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PCOD02",
+      "file": "codegen-02.be",
+      "first": "05230",
+      "end": "05405",
+      "origin": "05230",
+      "words": 109,
+      "symbols": 79,
+      "archive": false,
+      "exports": [
+        "A05347"
+      ],
+      "purpose": "Procedure group 05230..05404; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [],
+      "padded_right": [
+        "05237",
+        "05247",
+        "05313",
+        "05333",
+        "05336"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P05405",
+      "file": "p05405.be",
+      "first": "05405",
+      "end": "05447",
+      "origin": "05405",
+      "words": 34,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
+        "A05410",
+        "A05430"
+      ],
+      "purpose": "Procedure group 05405..05446; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P05447",
+      "file": "p05447.be",
+      "first": "05447",
+      "end": "05523",
+      "origin": "05447",
+      "words": 44,
+      "symbols": 21,
+      "archive": false,
+      "exports": [
+        "A05502",
+        "A05504"
+      ],
+      "purpose": "Procedure group 05447..05522; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P05523",
+      "file": "p05523.be",
+      "first": "05523",
+      "end": "06130",
+      "origin": "05523",
+      "words": 261,
+      "symbols": 84,
+      "archive": false,
+      "exports": [
+        "A06102",
+        "A06103",
+        "A06104"
+      ],
+      "purpose": "Procedure group 05523..06127; Function finalization and code emission; Cold start and runtime initialization; Allocation, collection and runtime helpers",
+      "left": [
+        "05621",
+        "05735"
+      ],
+      "padded_right": [
+        "05530",
+        "05727"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "PREAD",
+      "file": "reader.be",
+      "first": "06130",
+      "end": "06410",
+      "origin": "06130",
+      "words": 176,
+      "symbols": 40,
+      "archive": false,
+      "exports": [
+        "A06134",
+        "A06143",
+        "A06343",
+        "A06407"
+      ],
+      "purpose": "Procedure group 06130..06407; Item reader and character/runtime helpers",
+      "left": [
+        "06132",
+        "06371",
+        "06373",
+        "06400"
+      ],
+      "padded_right": [
+        "06140"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P06410",
+      "file": "p06410.be",
+      "first": "06410",
+      "end": "06424",
+      "origin": "06410",
+      "words": 12,
+      "symbols": 15,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 06410..06423; Item reader and character/runtime helpers",
+      "left": [
+        "06416"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P06424",
+      "file": "p06424.be",
+      "first": "06424",
+      "end": "06600",
+      "origin": "06424",
+      "words": 108,
+      "symbols": 53,
+      "archive": false,
+      "exports": [
+        "A06504",
+        "A06526",
+        "A06566",
+        "A06567",
+        "A06570",
+        "A06571",
+        "A06572",
+        "A06573"
+      ],
+      "purpose": "Procedure group 06424..06577; Item reader and character/runtime helpers",
+      "left": [
+        "06434",
+        "06451",
+        "06453",
+        "06457",
+        "06465",
+        "06533",
+        "06535",
+        "06544"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P06600",
+      "file": "p06600.be",
+      "first": "06600",
+      "end": "06671",
+      "origin": "06600",
+      "words": 57,
+      "symbols": 35,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 06600..06670; Item reader and character/runtime helpers",
+      "left": [
+        "06600",
+        "06605",
+        "06611"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "READ02",
+      "file": "reader-02.be",
+      "first": "06671",
+      "end": "06712",
+      "origin": "06671",
+      "words": 17,
+      "symbols": 12,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 06671..06711; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P06712",
+      "file": "p06712.be",
+      "first": "06712",
+      "end": "06757",
+      "origin": "06712",
+      "words": 37,
+      "symbols": 32,
+      "archive": false,
+      "exports": [
+        "A06733",
+        "A06740",
+        "A06744",
+        "A06750"
+      ],
+      "purpose": "Procedure group 06712..06756; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P06757",
+      "file": "p06757.be",
+      "first": "06757",
+      "end": "07057",
+      "origin": "06757",
+      "words": 64,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
+        "A07003"
+      ],
+      "purpose": "Procedure group 06757..07056; Item reader and character/runtime helpers",
+      "left": [
+        "06773",
+        "07022"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P07057",
+      "file": "p07057.be",
+      "first": "07057",
+      "end": "07073",
+      "origin": "07057",
+      "words": 12,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07057..07072; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [
+        "07064",
+        "07065"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P07073",
+      "file": "p07073.be",
+      "first": "07073",
+      "end": "07107",
+      "origin": "07073",
+      "words": 12,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07073..07106; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [
+        "07100",
+        "07101"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PSEL",
+      "file": "selectors.be",
+      "first": "07107",
+      "end": "07142",
+      "origin": "07107",
+      "words": 27,
+      "symbols": 25,
+      "archive": false,
+      "exports": [
+        "A07115",
+        "A07116",
+        "A07117",
+        "A07122"
+      ],
+      "purpose": "Checked selectors/updaters and local constants",
+      "left": [],
+      "padded_right": [
+        "07117",
+        "07122",
+        "07131",
+        "07132"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "READ03",
+      "file": "reader-03.be",
+      "first": "07142",
+      "end": "07426",
+      "origin": "07142",
+      "words": 180,
+      "symbols": 72,
+      "archive": false,
+      "exports": [
+        "A07421"
+      ],
+      "purpose": "Procedure group 07142..07425; Item reader and character/runtime helpers",
+      "left": [
+        "07142",
+        "07234",
+        "07247",
+        "07345",
+        "07347",
+        "07361",
+        "07372",
+        "07410",
+        "07421"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P07426",
+      "file": "p07426.be",
+      "first": "07426",
+      "end": "07472",
+      "origin": "07426",
+      "words": 36,
+      "symbols": 25,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 07426..07471; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [
+        "07441",
+        "07452"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P07472",
+      "file": "p07472.be",
+      "first": "07472",
+      "end": "07514",
+      "origin": "07472",
+      "words": 18,
+      "symbols": 20,
+      "archive": false,
+      "exports": [
+        "A07473"
+      ],
+      "purpose": "Procedure group 07472..07513; Item reader and character/runtime helpers",
+      "left": [],
+      "padded_right": [
+        "07472",
+        "07475"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PRUN1",
+      "file": "runtime1.be",
+      "first": "07514",
+      "end": "10052",
+      "origin": "07514",
+      "words": 222,
+      "symbols": 101,
+      "archive": false,
+      "exports": [
+        "A07533",
+        "A07601",
+        "A07667",
+        "A07673",
+        "A10000",
+        "A10001",
+        "A10002",
+        "A10003",
+        "A10010",
+        "A10030",
+        "A10040",
+        "A10050"
+      ],
+      "purpose": "Resident routines 07514..07777; Resident routines 10000..10777",
+      "left": [
+        "07514",
+        "07667"
+      ],
+      "padded_right": [
+        "07526",
+        "07635",
+        "07662",
+        "07705",
+        "07717",
+        "07721",
+        "07741",
+        "07765",
+        "10010"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "RUN203",
+      "file": "runtime2-03.be",
+      "first": "10052",
+      "end": "10305",
+      "origin": "10052",
+      "words": 155,
+      "symbols": 71,
+      "archive": false,
+      "exports": [
+        "A10055",
+        "A10070",
+        "A10075",
+        "A10100",
+        "A10105",
+        "A10110",
+        "A10114",
+        "A10130",
+        "A10140",
+        "A10150",
+        "A10155",
+        "A10170",
+        "A10200",
+        "A10210",
+        "A10270",
+        "A10300"
+      ],
+      "purpose": "Procedure group 10052..10304; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "10114",
+        "10144",
+        "10152",
+        "10242"
+      ],
+      "padded_right": [
+        "10052",
+        "10062",
+        "10134",
+        "10156",
+        "10161",
+        "10166",
+        "10257",
+        "10266",
+        "10272",
+        "10301"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P10305",
+      "file": "p10305.be",
+      "first": "10305",
+      "end": "10350",
+      "origin": "10305",
+      "words": 35,
+      "symbols": 25,
+      "archive": false,
+      "exports": [
+        "A10310",
+        "A10320",
+        "A10330",
+        "A10340"
+      ],
+      "purpose": "Procedure group 10305..10347; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10350",
+      "file": "p10350.be",
+      "first": "10350",
+      "end": "10365",
+      "origin": "10350",
+      "words": 13,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
+        "A10352",
+        "A10353"
+      ],
+      "purpose": "Procedure group 10350..10364; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "10350",
+        "10351"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10365",
+      "file": "p10365.be",
+      "first": "10365",
+      "end": "10402",
+      "origin": "10365",
+      "words": 13,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10365..10401; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "10365"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10402",
+      "file": "p10402.be",
+      "first": "10402",
+      "end": "10416",
+      "origin": "10402",
+      "words": 12,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10402..10415; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10416",
+      "file": "p10416.be",
+      "first": "10416",
+      "end": "10421",
+      "origin": "10416",
+      "words": 3,
+      "symbols": 7,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10416..10420; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10421",
+      "file": "p10421.be",
+      "first": "10421",
+      "end": "10456",
+      "origin": "10421",
+      "words": 29,
+      "symbols": 24,
+      "archive": false,
+      "exports": [
+        "A10446",
+        "A10447",
+        "A10450",
+        "A10451",
+        "A10452",
+        "A10453"
+      ],
+      "purpose": "Procedure group 10421..10455; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "10435"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P10456",
+      "file": "p10456.be",
+      "first": "10456",
+      "end": "10527",
+      "origin": "10456",
+      "words": 41,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
+        "A10463"
+      ],
+      "purpose": "Procedure group 10456..10526; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [
+        "10463",
+        "10513"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P10527",
+      "file": "p10527.be",
+      "first": "10527",
+      "end": "10725",
+      "origin": "10527",
+      "words": 126,
+      "symbols": 50,
+      "archive": false,
+      "exports": [
+        "A10607"
+      ],
+      "purpose": "Procedure group 10527..10724; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [
+        "10527",
+        "10530",
+        "10535",
+        "10564",
+        "10574",
+        "10604",
+        "10614",
+        "10616",
+        "10621",
+        "10627",
+        "10630",
+        "10633",
+        "10634",
+        "10637",
+        "10640",
+        "10643",
+        "10644",
+        "10646",
+        "10651",
+        "10656",
+        "10664",
+        "10673"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P10725",
+      "file": "p10725.be",
+      "first": "10725",
+      "end": "10737",
+      "origin": "10725",
+      "words": 10,
+      "symbols": 15,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10725..10736; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [
+        "10732"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P10737",
+      "file": "p10737.be",
+      "first": "10737",
+      "end": "11027",
+      "origin": "10737",
+      "words": 56,
+      "symbols": 20,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 10737..11026; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [],
+      "padded_right": [
+        "10750"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P11027",
+      "file": "p11027.be",
+      "first": "11027",
+      "end": "11053",
+      "origin": "11027",
+      "words": 20,
+      "symbols": 11,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 11027..11052; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "11030",
+        "11033",
+        "11034",
+        "11035"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P11053",
+      "file": "p11053.be",
+      "first": "11053",
+      "end": "11102",
+      "origin": "11053",
+      "words": 23,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 11053..11101; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "11053",
+        "11057"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P11102",
+      "file": "p11102.be",
+      "first": "11102",
+      "end": "12000",
+      "origin": "11102",
+      "words": 446,
+      "symbols": 121,
+      "archive": false,
+      "exports": [
+        "A11464",
+        "A11700"
+      ],
+      "purpose": "Procedure group 11102..11777; Resident routines 10000..10777; Resident routines 11000..11777",
+      "left": [
+        "11352",
+        "11506",
+        "11524",
+        "11531",
+        "11534",
+        "11702"
+      ],
+      "padded_right": [
+        "11106",
+        "11111",
+        "11124",
+        "11125",
+        "11136",
+        "11137",
+        "11202",
+        "11255",
+        "11263",
+        "11470",
+        "11513",
+        "11563",
+        "11606",
+        "11607",
+        "11614",
+        "11622",
+        "11730"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "PFILE",
+      "file": "files.be",
+      "first": "12000",
+      "end": "12036",
+      "origin": "12000",
+      "words": 30,
+      "symbols": 22,
+      "archive": false,
+      "exports": [
+        "A12002",
+        "A12010",
+        "A12011",
+        "A12020",
+        "A12021",
+        "A12022",
+        "A12023",
+        "A12024",
+        "A12030",
+        "A12031",
+        "A12032",
+        "A12033"
+      ],
+      "purpose": "POPMESS and adjacent resident functions",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "FILE02",
+      "file": "files-02.be",
+      "first": "12036",
+      "end": "12120",
+      "origin": "12036",
+      "words": 50,
+      "symbols": 37,
+      "archive": false,
+      "exports": [
+        "A12040",
+        "A12041",
+        "A12042",
+        "A12043",
+        "A12044",
+        "A12045",
+        "A12046",
+        "A12050",
+        "A12070",
+        "A12071",
+        "A12100",
+        "A12101",
+        "A12102",
+        "A12110",
+        "A12111"
+      ],
+      "purpose": "POPMESS and adjacent resident functions",
+      "left": [
+        "12063",
+        "12071"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "FILE03",
+      "file": "files-03.be",
+      "first": "12120",
+      "end": "12164",
+      "origin": "12120",
+      "words": 36,
+      "symbols": 23,
+      "archive": false,
+      "exports": [
+        "A12130",
+        "A12131",
+        "A12132",
+        "A12150"
+      ],
+      "purpose": "Procedure group 12120..12163; POPMESS and adjacent resident functions",
+      "left": [
+        "12132",
+        "12133",
+        "12135",
+        "12151"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P12164",
+      "file": "p12164.be",
+      "first": "12164",
+      "end": "12246",
+      "origin": "12164",
+      "words": 50,
+      "symbols": 30,
+      "archive": false,
+      "exports": [
+        "A12222",
+        "A12233",
+        "A12234",
+        "A12235"
+      ],
+      "purpose": "Procedure group 12164..12245; POPMESS and adjacent resident functions",
+      "left": [],
+      "padded_right": [
+        "12174",
+        "12177",
+        "12216"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P12246",
+      "file": "p12246.be",
+      "first": "12246",
+      "end": "12304",
+      "origin": "12246",
+      "words": 30,
+      "symbols": 21,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 12246..12303; POPMESS and adjacent resident functions",
+      "left": [],
+      "padded_right": [
+        "12256"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P12304",
+      "file": "p12304.be",
+      "first": "12304",
+      "end": "12630",
+      "origin": "12304",
+      "words": 212,
+      "symbols": 74,
+      "archive": false,
+      "exports": [
+        "A12553",
+        "A12555"
+      ],
+      "purpose": "Procedure group 12304..12627; POPMESS and adjacent resident functions",
+      "left": [],
+      "padded_right": [
+        "12313",
+        "12317",
+        "12330",
+        "12366",
+        "12410",
+        "12431",
+        "12436",
+        "12440"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P12630",
+      "file": "p12630.be",
+      "first": "12630",
+      "end": "12635",
+      "origin": "12630",
+      "words": 5,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 12630..12634; POPMESS and adjacent resident functions",
+      "left": [
+        "12630",
+        "12631",
+        "12632"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PRUN4",
+      "file": "runtime4.be",
+      "first": "12635",
+      "end": "13362",
+      "origin": "12635",
+      "words": 341,
+      "symbols": 139,
+      "archive": false,
+      "exports": [
+        "A12674",
+        "A13000",
+        "A13017"
+      ],
+      "purpose": "Procedure group 12635..13361; Resident routines 13000..13777",
+      "left": [],
+      "padded_right": [
+        "12637",
+        "12640",
+        "12720",
+        "12721",
+        "12726",
+        "12735",
+        "12740",
+        "12743",
+        "12753",
+        "12755",
+        "12764",
+        "12767",
+        "12772",
+        "13004",
+        "13012",
+        "13013",
+        "13015",
+        "13030",
+        "13040",
+        "13043",
+        "13045",
+        "13061",
+        "13075",
+        "13103",
+        "13105",
+        "13107",
+        "13112",
+        "13116",
+        "13126"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P13362",
+      "file": "p13362.be",
+      "first": "13362",
+      "end": "13454",
+      "origin": "13362",
+      "words": 58,
+      "symbols": 53,
+      "archive": false,
+      "exports": [
+        "A13363",
+        "A13450"
+      ],
+      "purpose": "Procedure group 13362..13453; Resident routines 13000..13777",
+      "left": [],
+      "padded_right": [
+        "13451"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P13454",
+      "file": "p13454.be",
+      "first": "13454",
+      "end": "13526",
+      "origin": "13454",
+      "words": 42,
+      "symbols": 25,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 13454..13525; Resident routines 13000..13777",
+      "left": [],
+      "padded_right": [
+        "13465"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P13526",
+      "file": "p13526.be",
+      "first": "13526",
+      "end": "14000",
+      "origin": "13526",
+      "words": 170,
+      "symbols": 39,
+      "archive": false,
+      "exports": [
+        "A13577"
+      ],
+      "purpose": "Procedure group 13526..13777; Resident routines 13000..13777",
+      "left": [
+        "13531",
+        "13533",
+        "13535",
+        "13541",
+        "13543",
+        "13546",
+        "13550"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PRUN5",
+      "file": "runtime5.be",
+      "first": "14000",
+      "end": "14221",
+      "origin": "14000",
+      "words": 145,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
+        "A14010",
+        "A14020",
+        "A14030",
+        "A14040",
+        "A14050",
+        "A14060",
+        "A14100",
+        "A14120",
+        "A14130",
+        "A14140",
+        "A14150",
+        "A14152",
+        "A14200",
+        "A14216",
+        "A14217",
+        "A14220"
+      ],
+      "purpose": "Resident routines 14000..14777",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "RUN502",
+      "file": "runtime5-02.be",
+      "first": "14221",
+      "end": "14402",
+      "origin": "14221",
+      "words": 113,
+      "symbols": 31,
+      "archive": false,
+      "exports": [
+        "A14223",
+        "A14224",
+        "A14225",
+        "A14226",
+        "A14227",
+        "A14231",
+        "A14232",
+        "A14234",
+        "A14305",
+        "A14365"
+      ],
+      "purpose": "Resident routines 14000..14777",
+      "left": [],
+      "padded_right": [
+        "14247",
+        "14274",
+        "14300",
+        "14320",
+        "14354",
+        "14360"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "RUN503",
+      "file": "runtime5-03.be",
+      "first": "14402",
+      "end": "14723",
+      "origin": "14402",
+      "words": 209,
+      "symbols": 80,
+      "archive": false,
+      "exports": [
+        "A14440",
+        "A14455",
+        "A14471"
+      ],
+      "purpose": "Resident routines 14000..14777",
+      "left": [],
+      "padded_right": [
+        "14465",
+        "14474",
+        "14614",
+        "14616",
+        "14620",
+        "14654"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "RUN504",
+      "file": "runtime5-04.be",
+      "first": "14723",
+      "end": "15034",
+      "origin": "14723",
+      "words": 73,
+      "symbols": 23,
+      "archive": false,
+      "exports": [
+        "A15031"
+      ],
+      "purpose": "Resident routines 14000..14777",
+      "left": [],
+      "padded_right": [
+        "14731",
+        "14733",
+        "14736",
+        "14755",
+        "14775"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PRUN6",
+      "file": "runtime6.be",
+      "first": "15034",
+      "end": "15314",
+      "origin": "15034",
+      "words": 176,
+      "symbols": 96,
+      "archive": false,
+      "exports": [
+        "A15117",
+        "A15223",
+        "A15224"
+      ],
+      "purpose": "Procedure group 15034..15313; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [
+        "15044",
+        "15046",
+        "15050",
+        "15060",
+        "15072"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P15314",
+      "file": "p15314.be",
+      "first": "15314",
+      "end": "15354",
+      "origin": "15314",
+      "words": 32,
+      "symbols": 28,
+      "archive": false,
+      "exports": [
+        "A15322"
+      ],
+      "purpose": "Procedure group 15314..15353; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [
+        "15324"
+      ],
+      "padded_right": [
+        "15335"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P15354",
+      "file": "p15354.be",
+      "first": "15354",
+      "end": "15377",
+      "origin": "15354",
+      "words": 19,
+      "symbols": 20,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 15354..15376; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [
+        "15364"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P15377",
+      "file": "p15377.be",
+      "first": "15377",
+      "end": "15667",
+      "origin": "15377",
+      "words": 184,
+      "symbols": 88,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 15377..15666; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [
+        "15507",
+        "15541"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P15667",
+      "file": "p15667.be",
+      "first": "15667",
+      "end": "15712",
+      "origin": "15667",
+      "words": 19,
+      "symbols": 16,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 15667..15711; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P15712",
+      "file": "p15712.be",
+      "first": "15712",
+      "end": "15765",
+      "origin": "15712",
+      "words": 43,
+      "symbols": 32,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 15712..15764; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P15765",
+      "file": "p15765.be",
+      "first": "15765",
+      "end": "16005",
+      "origin": "15765",
+      "words": 16,
+      "symbols": 15,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 15765..16004; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P16005",
+      "file": "p16005.be",
+      "first": "16005",
+      "end": "16254",
+      "origin": "16005",
+      "words": 167,
+      "symbols": 60,
+      "archive": false,
+      "exports": [
+        "A16030",
+        "A16054",
+        "A16072",
+        "A16076",
+        "A16116",
+        "A16145",
+        "A16151",
+        "A16237"
+      ],
+      "purpose": "Procedure group 16005..16253; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [
+        "16025",
+        "16036",
+        "16055",
+        "16062",
+        "16063",
+        "16103",
+        "16105",
+        "16107",
+        "16131",
+        "16206",
+        "16215"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P16254",
+      "file": "p16254.be",
+      "first": "16254",
+      "end": "16313",
+      "origin": "16254",
+      "words": 31,
+      "symbols": 21,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 16254..16312; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P16313",
+      "file": "p16313.be",
+      "first": "16313",
+      "end": "16341",
+      "origin": "16313",
+      "words": 22,
+      "symbols": 22,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 16313..16340; Resident routines 15000..15777; Record shifting and runtime functions",
+      "left": [],
+      "padded_right": [
+        "16322",
+        "16324"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P16341",
+      "file": "p16341.be",
+      "first": "16341",
+      "end": "16421",
+      "origin": "16341",
+      "words": 48,
+      "symbols": 46,
+      "archive": false,
+      "exports": [
+        "A16374",
+        "A16376",
+        "A16417"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [
+        "16346",
+        "16372"
+      ],
+      "padded_right": [
+        "16405"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P16421",
+      "file": "p16421.be",
+      "first": "16421",
+      "end": "16457",
+      "origin": "16421",
+      "words": 30,
+      "symbols": 16,
+      "archive": false,
+      "exports": [],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P16457",
+      "file": "p16457.be",
+      "first": "16457",
+      "end": "16605",
+      "origin": "16457",
+      "words": 86,
+      "symbols": 39,
+      "archive": false,
+      "exports": [
+        "A16477",
+        "A16505",
+        "A16511",
+        "A16513",
+        "A16522",
+        "A16530",
+        "A16553",
+        "A16554",
+        "A16555",
+        "A16556"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [
+        "16464",
+        "16501",
+        "16502",
+        "16506",
+        "16536",
+        "16542",
+        "16545"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P16605",
+      "file": "p16605.be",
+      "first": "16605",
+      "end": "16616",
+      "origin": "16605",
+      "words": 9,
+      "symbols": 11,
+      "archive": false,
+      "exports": [
+        "A16610"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [],
+      "padded_right": [
+        "16611"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P16616",
+      "file": "p16616.be",
+      "first": "16616",
+      "end": "16651",
+      "origin": "16616",
+      "words": 27,
+      "symbols": 29,
+      "archive": false,
+      "exports": [
+        "A16643",
+        "A16645"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [
+        "16630",
+        "16633"
+      ],
+      "padded_right": [
+        "16616"
+      ],
+      "mixed": true
+    },
+    {
+      "name": "P16651",
+      "file": "p16651.be",
+      "first": "16651",
+      "end": "16742",
+      "origin": "16651",
+      "words": 57,
+      "symbols": 30,
+      "archive": false,
+      "exports": [
+        "A16675"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [
+        "16656",
+        "16660",
+        "16665",
+        "16666",
+        "16671",
+        "16676",
+        "16704",
+        "16710",
+        "16715",
+        "16716",
+        "16721"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P16742",
+      "file": "p16742.be",
+      "first": "16742",
+      "end": "17000",
+      "origin": "16742",
+      "words": 30,
+      "symbols": 21,
+      "archive": false,
+      "exports": [
+        "A16745",
+        "A16752",
+        "A16756",
+        "A16757",
+        "A16760",
+        "A16761",
+        "A16762",
+        "A16763"
+      ],
+      "purpose": "Record processing with local virtual base and pool",
+      "left": [
+        "16743",
+        "16745"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PWORK",
+      "file": "work.be",
+      "first": "17000",
+      "end": "17077",
+      "origin": "17000",
+      "words": 63,
+      "symbols": 34,
+      "archive": false,
+      "exports": [
+        "A17003",
+        "A17010",
+        "A17011",
+        "A17012",
+        "A17013",
+        "A17021",
+        "A17027",
+        "A17036",
+        "A17045",
+        "A17070",
+        "A17075"
+      ],
+      "purpose": "Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17014",
+        "17022",
+        "17030",
+        "17037",
+        "17046",
+        "17055",
+        "17071"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "WORK02",
+      "file": "work-02.be",
+      "first": "17077",
+      "end": "17122",
+      "origin": "17077",
+      "words": 19,
+      "symbols": 20,
+      "archive": false,
+      "exports": [
+        "A17120"
+      ],
+      "purpose": "Procedure group 17077..17121; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P17122",
+      "file": "p17122.be",
+      "first": "17122",
+      "end": "17150",
+      "origin": "17122",
+      "words": 22,
+      "symbols": 13,
+      "archive": false,
+      "exports": [
+        "A17131",
+        "A17132"
+      ],
+      "purpose": "Procedure group 17122..17147; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17123",
+        "17125"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P17150",
+      "file": "p17150.be",
+      "first": "17150",
+      "end": "17175",
+      "origin": "17150",
+      "words": 21,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17150..17174; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17155",
+        "17157",
+        "17162",
+        "17163"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P17175",
+      "file": "p17175.be",
+      "first": "17175",
+      "end": "17240",
+      "origin": "17175",
+      "words": 35,
+      "symbols": 27,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17175..17237; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17211",
+        "17215"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P17240",
+      "file": "p17240.be",
+      "first": "17240",
+      "end": "17254",
+      "origin": "17240",
+      "words": 12,
+      "symbols": 14,
+      "archive": false,
+      "exports": [
+        "A17242",
+        "A17253"
+      ],
+      "purpose": "Procedure group 17240..17253; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P17254",
+      "file": "p17254.be",
+      "first": "17254",
+      "end": "17417",
+      "origin": "17254",
+      "words": 99,
+      "symbols": 36,
+      "archive": false,
+      "exports": [
+        "A17275",
+        "A17330",
+        "A17337",
+        "A17340",
+        "A17341",
+        "A17342",
+        "A17347",
+        "A17350",
+        "A17353",
+        "A17355"
+      ],
+      "purpose": "Procedure group 17254..17416; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17265",
+        "17305"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P17417",
+      "file": "p17417.be",
+      "first": "17417",
+      "end": "17472",
+      "origin": "17417",
+      "words": 43,
+      "symbols": 38,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17417..17471; Compiler work stacks and continuations",
+      "left": [
+        "17435"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P17472",
+      "file": "p17472.be",
+      "first": "17472",
+      "end": "17571",
+      "origin": "17472",
+      "words": 63,
+      "symbols": 42,
+      "archive": false,
+      "exports": [
+        "A17560",
+        "A17566",
+        "A17567",
+        "A17570"
+      ],
+      "purpose": "Procedure group 17472..17570; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17515",
+        "17525",
+        "17534"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "WORK03",
+      "file": "work-03.be",
+      "first": "17571",
+      "end": "17624",
+      "origin": "17571",
+      "words": 27,
+      "symbols": 17,
+      "archive": false,
+      "exports": [
+        "A17577",
+        "A17600",
+        "A17602",
+        "A17614",
+        "A17623"
+      ],
+      "purpose": "Procedure group 17571..17623; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17574",
+        "17605"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P17624",
+      "file": "p17624.be",
+      "first": "17624",
+      "end": "20073",
+      "origin": "17624",
+      "words": 167,
+      "symbols": 60,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 17624..20072; Compiler work stacks and continuations",
+      "left": [],
+      "padded_right": [
+        "17653",
+        "17677",
+        "17743",
+        "17746",
+        "17752"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PSUP",
+      "file": "supervisor.be",
+      "first": "20073",
+      "end": "20110",
+      "origin": "20073",
+      "words": 13,
+      "symbols": 9,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20073..20107; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20110",
+      "file": "p20110.be",
+      "first": "20110",
+      "end": "20144",
+      "origin": "20110",
+      "words": 28,
+      "symbols": 16,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20110..20143; Supervisor, activation and console services",
+      "left": [
+        "20134"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20144",
+      "file": "p20144.be",
+      "first": "20144",
+      "end": "20170",
+      "origin": "20144",
+      "words": 20,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
+        "A20150"
+      ],
+      "purpose": "Procedure group 20144..20167; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "20151"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P20170",
+      "file": "p20170.be",
+      "first": "20170",
+      "end": "20456",
+      "origin": "20170",
+      "words": 182,
+      "symbols": 79,
+      "archive": false,
+      "exports": [
+        "A20245",
+        "A20263",
+        "A20372",
+        "A20375",
+        "A20376",
+        "A20377"
+      ],
+      "purpose": "Procedure group 20170..20455; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20456",
+      "file": "p20456.be",
+      "first": "20456",
+      "end": "20564",
+      "origin": "20456",
+      "words": 70,
+      "symbols": 37,
+      "archive": false,
+      "exports": [
+        "A20475"
+      ],
+      "purpose": "Procedure group 20456..20563; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "20505",
+        "20510",
+        "20513"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P20564",
+      "file": "p20564.be",
+      "first": "20564",
+      "end": "20573",
+      "origin": "20564",
+      "words": 7,
+      "symbols": 7,
+      "archive": false,
+      "exports": [
+        "A20571",
+        "A20572"
+      ],
+      "purpose": "Procedure group 20564..20572; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20573",
+      "file": "p20573.be",
+      "first": "20573",
+      "end": "20660",
+      "origin": "20573",
+      "words": 53,
+      "symbols": 34,
+      "archive": false,
+      "exports": [
+        "A20575",
+        "A20647"
+      ],
+      "purpose": "Procedure group 20573..20657; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "20604"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P20660",
+      "file": "p20660.be",
+      "first": "20660",
+      "end": "20666",
+      "origin": "20660",
+      "words": 6,
+      "symbols": 7,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20660..20665; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20666",
+      "file": "p20666.be",
+      "first": "20666",
+      "end": "20674",
+      "origin": "20666",
+      "words": 6,
+      "symbols": 8,
+      "archive": false,
+      "exports": [
+        "A20673"
+      ],
+      "purpose": "Procedure group 20666..20673; Supervisor, activation and console services",
+      "left": [
+        "20667"
+      ],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P20674",
+      "file": "p20674.be",
+      "first": "20674",
+      "end": "20715",
+      "origin": "20674",
+      "words": 17,
+      "symbols": 13,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20674..20714; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "SUPV02",
+      "file": "supervisor-02.be",
+      "first": "20715",
+      "end": "20724",
+      "origin": "20715",
+      "words": 7,
+      "symbols": 11,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 20715..20723; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "20716",
+        "20721",
+        "20722"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P20724",
+      "file": "p20724.be",
+      "first": "20724",
+      "end": "21075",
+      "origin": "20724",
+      "words": 105,
+      "symbols": 37,
+      "archive": false,
+      "exports": [
+        "A21036",
+        "A21042"
+      ],
+      "purpose": "Procedure group 20724..21074; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "20734",
+        "20736",
+        "20750",
+        "20751",
+        "20752",
+        "20755",
+        "20761",
+        "20764"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21075",
+      "file": "p21075.be",
+      "first": "21075",
+      "end": "21141",
+      "origin": "21075",
+      "words": 36,
+      "symbols": 20,
+      "archive": false,
+      "exports": [
+        "A21107",
+        "A21123",
+        "A21125"
+      ],
+      "purpose": "Procedure group 21075..21140; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P21141",
+      "file": "p21141.be",
+      "first": "21141",
+      "end": "21202",
+      "origin": "21141",
+      "words": 33,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21141..21201; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "21145",
+        "21166"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21202",
+      "file": "p21202.be",
+      "first": "21202",
+      "end": "21216",
+      "origin": "21202",
+      "words": 12,
+      "symbols": 13,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21202..21215; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "21205",
+        "21206",
+        "21212"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21216",
+      "file": "p21216.be",
+      "first": "21216",
+      "end": "21251",
+      "origin": "21216",
+      "words": 27,
+      "symbols": 24,
+      "archive": false,
+      "exports": [
+        "A21245"
+      ],
+      "purpose": "Procedure group 21216..21250; Supervisor, activation and console services",
+      "left": [],
+      "padded_right": [
+        "21231"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PCHAR",
+      "file": "characters.be",
+      "first": "21251",
+      "end": "21264",
+      "origin": "21251",
+      "words": 11,
+      "symbols": 13,
+      "archive": false,
+      "exports": [
+        "A21255"
+      ],
+      "purpose": "Procedure group 21251..21263; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [
+        "21252",
+        "21260"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21264",
+      "file": "p21264.be",
+      "first": "21264",
+      "end": "21431",
+      "origin": "21264",
+      "words": 101,
+      "symbols": 16,
+      "archive": false,
+      "exports": [
+        "A21274",
+        "A21275"
+      ],
+      "purpose": "Procedure group 21264..21430; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P21431",
+      "file": "p21431.be",
+      "first": "21431",
+      "end": "21464",
+      "origin": "21431",
+      "words": 27,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
+        "A21441",
+        "A21443",
+        "A21455"
+      ],
+      "purpose": "Procedure group 21431..21463; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P21464",
+      "file": "p21464.be",
+      "first": "21464",
+      "end": "21536",
+      "origin": "21464",
+      "words": 42,
+      "symbols": 29,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21464..21535; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [
+        "21472",
+        "21501"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21536",
+      "file": "p21536.be",
+      "first": "21536",
+      "end": "21631",
+      "origin": "21536",
+      "words": 59,
+      "symbols": 34,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21536..21630; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [
+        "21543"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P21631",
+      "file": "p21631.be",
+      "first": "21631",
+      "end": "22246",
+      "origin": "21631",
+      "words": 269,
+      "symbols": 83,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 21631..22245; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [
+        "21635",
+        "21647",
+        "21650",
+        "21660",
+        "21671",
+        "21672",
+        "21677",
+        "21702",
+        "21706",
+        "21752",
+        "21771",
+        "22010",
+        "22011",
+        "22020",
+        "22021",
+        "22023",
+        "22026",
+        "22051"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P22246",
+      "file": "p22246.be",
+      "first": "22246",
+      "end": "22365",
+      "origin": "22246",
+      "words": 79,
+      "symbols": 26,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 22246..22364; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P22365",
+      "file": "p22365.be",
+      "first": "22365",
+      "end": "22446",
+      "origin": "22365",
+      "words": 49,
+      "symbols": 20,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 22365..22445; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P22446",
+      "file": "p22446.be",
+      "first": "22446",
+      "end": "23616",
+      "origin": "22446",
+      "words": 616,
+      "symbols": 146,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 22446..23615; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [
+        "22642",
+        "23260",
+        "23314"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P23616",
+      "file": "p23616.be",
+      "first": "23616",
+      "end": "23666",
+      "origin": "23616",
+      "words": 40,
+      "symbols": 20,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 23616..23665; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P23666",
+      "file": "p23666.be",
+      "first": "23666",
+      "end": "23772",
+      "origin": "23666",
+      "words": 68,
+      "symbols": 23,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 23666..23771; Character conversion, tables and buffers; Resident helper code and associated data",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "PLIB",
+      "file": "library.be",
+      "first": "23772",
+      "end": "25231",
+      "origin": "23772",
+      "words": 671,
+      "symbols": 105,
+      "archive": false,
+      "exports": [
+        "A25223"
+      ],
+      "purpose": "Procedure group 23772..25230; Library loading and associated storage",
+      "left": [],
+      "padded_right": [
+        "24106",
+        "24200",
+        "24203",
+        "24243",
+        "24321",
+        "24346",
+        "24362",
+        "24416",
+        "24423",
+        "24440",
+        "24465",
+        "24501",
+        "24535",
+        "24542",
+        "24557",
+        "24566",
+        "24607",
+        "24620",
+        "24670"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P25231",
+      "file": "p25231.be",
+      "first": "25231",
+      "end": "25346",
+      "origin": "25231",
+      "words": 77,
+      "symbols": 48,
+      "archive": false,
+      "exports": [
+        "A25345"
+      ],
+      "purpose": "Procedure group 25231..25345; Library loading and associated storage",
+      "left": [],
+      "padded_right": [
+        "25257",
+        "25307",
+        "25310"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P25346",
+      "file": "p25346.be",
+      "first": "25346",
+      "end": "25421",
+      "origin": "25346",
+      "words": 43,
+      "symbols": 31,
+      "archive": false,
+      "exports": [
+        "A25356",
+        "A25366",
+        "A25370",
+        "A25415",
+        "A25417"
+      ],
+      "purpose": "Procedure group 25346..25420; Library loading and associated storage",
+      "left": [],
+      "padded_right": [
+        "25360",
+        "25372"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "PCMP3",
+      "file": "compiler3.be",
+      "first": "25421",
+      "end": "25427",
+      "origin": "25421",
+      "words": 6,
+      "symbols": 8,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25421..25426; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "25423"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P25427",
+      "file": "p25427.be",
+      "first": "25427",
+      "end": "25532",
+      "origin": "25427",
+      "words": 67,
+      "symbols": 44,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25427..25531; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "25444",
+        "25445",
+        "25462"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P25532",
+      "file": "p25532.be",
+      "first": "25532",
+      "end": "25556",
+      "origin": "25532",
+      "words": 20,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25532..25555; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P25556",
+      "file": "p25556.be",
+      "first": "25556",
+      "end": "25640",
+      "origin": "25556",
+      "words": 50,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
+        "A25575"
+      ],
+      "purpose": "Procedure group 25556..25637; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P25640",
+      "file": "p25640.be",
+      "first": "25640",
+      "end": "25641",
+      "origin": "25640",
+      "words": 1,
+      "symbols": 4,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25640..25640; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P25641",
+      "file": "p25641.be",
+      "first": "25641",
+      "end": "25675",
+      "origin": "25641",
+      "words": 28,
+      "symbols": 15,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25641..25674; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P25675",
+      "file": "p25675.be",
+      "first": "25675",
+      "end": "25730",
+      "origin": "25675",
+      "words": 27,
+      "symbols": 19,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25675..25727; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P25730",
+      "file": "p25730.be",
+      "first": "25730",
+      "end": "25755",
+      "origin": "25730",
+      "words": 21,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 25730..25754; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "25735",
+        "25736",
+        "25740",
+        "25744",
+        "25746"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P25755",
+      "file": "p25755.be",
+      "first": "25755",
+      "end": "26054",
+      "origin": "25755",
+      "words": 63,
+      "symbols": 18,
+      "archive": false,
+      "exports": [
+        "A26046"
+      ],
+      "purpose": "Procedure group 25755..26053; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "25757"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P26054",
+      "file": "p26054.be",
+      "first": "26054",
+      "end": "26125",
+      "origin": "26054",
+      "words": 41,
+      "symbols": 26,
+      "archive": false,
+      "exports": [
+        "A26122"
+      ],
+      "purpose": "Procedure group 26054..26124; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P26125",
+      "file": "p26125.be",
+      "first": "26125",
+      "end": "26220",
+      "origin": "26125",
+      "words": 59,
+      "symbols": 24,
+      "archive": false,
+      "exports": [
+        "A26126"
+      ],
+      "purpose": "Procedure group 26125..26217; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P26220",
+      "file": "p26220.be",
+      "first": "26220",
+      "end": "27027",
+      "origin": "26220",
+      "words": 391,
+      "symbols": 102,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 26220..27026; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "26301",
+        "26500"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P27027",
+      "file": "p27027.be",
+      "first": "27027",
+      "end": "27713",
+      "origin": "27027",
+      "words": 436,
+      "symbols": 89,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 27027..27712; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "27125"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P27713",
+      "file": "p27713.be",
+      "first": "27713",
+      "end": "30361",
+      "origin": "27713",
+      "words": 294,
+      "symbols": 73,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 27713..30360; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "30221",
+        "30300"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P30361",
+      "file": "p30361.be",
+      "first": "30361",
+      "end": "31041",
+      "origin": "30361",
+      "words": 304,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 30361..31040; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P31041",
+      "file": "p31041.be",
+      "first": "31041",
+      "end": "31057",
+      "origin": "31041",
+      "words": 14,
+      "symbols": 11,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 31041..31056; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [],
+      "mixed": false
+    },
+    {
+      "name": "P31057",
+      "file": "p31057.be",
+      "first": "31057",
+      "end": "32535",
+      "origin": "31057",
+      "words": 814,
+      "symbols": 140,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 31057..32534; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "31253",
+        "31364",
+        "31547",
+        "31554",
+        "31601",
+        "32353",
+        "32436",
+        "32463"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P32535",
+      "file": "p32535.be",
+      "first": "32535",
+      "end": "32553",
+      "origin": "32535",
+      "words": 14,
+      "symbols": 13,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 32535..32552; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "32544",
+        "32545"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P32553",
+      "file": "p32553.be",
+      "first": "32553",
+      "end": "32570",
+      "origin": "32553",
+      "words": 13,
+      "symbols": 17,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 32553..32567; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "32561",
+        "32563"
+      ],
+      "mixed": false
+    },
+    {
+      "name": "P32570",
+      "file": "p32570.be",
+      "first": "32570",
+      "end": "33064",
+      "origin": "32570",
+      "words": 188,
+      "symbols": 46,
+      "archive": false,
+      "exports": [],
+      "purpose": "Procedure group 32570..33063; Compiler continuation cluster; Remaining resident image, part 1; Remaining resident image, part 2; Remaining resident image, part 3",
+      "left": [],
+      "padded_right": [
+        "32736"
+      ],
+      "mixed": false
+    }
+  ],
+  "mixed": [
+    "P03536",
+    "P05523",
+    "P11102",
+    "P15314",
+    "P16341",
+    "P16616",
+    "PREAD",
+    "PRUN1",
+    "PSTART",
+    "RUN203"
+  ],
+  "source_hashes": {
+    "bemsh/call-procedures.json": "b6dc1272f73d4c92e9abf8ad36ce28bb332f39326d8dc0c65b86ec4a9c3758c1",
+    "bemsh/data-pools.json": "18968b4e40e3229fd4ea136ded13553749a3934535d46f412821f4dc7d9dfed6",
+    "bemsh/modules.json": "ee414e789050ecbf2d06a3199af080b4aac0f879f684c7484c7ed5553cf36701",
+    "tools/bemsh-poplan.py": "cac8c154b76cb781f67d5bc138b7dde0bd8e1652dcc32c540c8936ceacd6a01a",
+    "tools/analyze-bemsh-callstyle.py": "a3651cff93b811145f06bbcd7bb186f21b0fa0a3987be12741c6be66ec393baf",
+    "bemsh/entry.be": "5242811f07c71142773e1d51feb32a88b1dbf5d3d43c30fc3e4c61c1816197f7",
+    "bemsh/p01107.be": "36180dec1d91d03430a7324b7ac04b80124852959a70c2da73dba6d78d3197d5",
+    "bemsh/dictionary.be": "861e421ae1c40582a9df036944f2be6ccfe8eff7391fc28a9866f6e020b66d22",
+    "bemsh/calls.be": "748574f92a01d2aa276c84c73c1e5ad3cc2ec1fa9c0e8c4b9b92a43433ae94fc",
+    "bemsh/p03014.be": "ad26aa36cb8fea8d23805667886a0efea1e918a4b75f3034b10febfb1d8ab013",
+    "bemsh/p03206.be": "7cd7b02407f597ebb851bdc0dcb937d7defecebf211e8ac9f36350377d98ea0e",
+    "bemsh/calls-02.be": "614a01764a9dc8b8447f88901c6a806db6d7c91fb560aff579b29d168bcc3718",
+    "bemsh/compiler1.be": "33e27697c006e6f46408426c765108a0cc4484bfe6279d78c83fcb0e0fa9994c",
+    "bemsh/p03506.be": "37b4a2169d01dac2a23aed2a913ae314cd702db2915cd5af2cc8890d3cf3e713",
+    "bemsh/p03536.be": "c79c972736ba3fc2a92b2eadda731066ba05bfd98db55cea59ebb900b91a6816",
+    "bemsh/codegen.be": "076def01ccedc96801e281efed1ac43f254a9a76c03982d32ee9f9431ea43f94",
+    "bemsh/p05207.be": "c24b581f638a57ab4ca6dbd458c606f6e74c50510de055ff0d1ae1b1e5115ce0",
+    "bemsh/cons.be": "20501ff2752920d2d2d82df64132b1a026b2b6a80f6883566ac530642661ef48",
+    "bemsh/codegen-02.be": "c546b32ef72d48733e8d4e4ddd2ef8420863069a2eb9af5aa98d1b1b2d613db3",
+    "bemsh/p05405.be": "6104aa3a9667dcafb7389e90732ea0fd3b4bcd469354f8088d99c546d6959c1f",
+    "bemsh/p05447.be": "956d28a441dd4d4022db883b98fb41d1e57ca7a381724cb4b20b3ff5688faa57",
+    "bemsh/p05523.be": "cd248346ac790556adcb16dc7cd873f44d11ffdbb2d17a5427ddfe1812142e7d",
+    "bemsh/reader.be": "6089e33ed9412c8a4cb447fb746b543ffea3303d6ae1bd30acb7bb3b24cc9cbb",
+    "bemsh/p06410.be": "e5f6fe0aa45a8ddee172936b65027d982e93a450ccbe24d9a37ef88dc082f483",
+    "bemsh/p06424.be": "9ce26a063a2f92600f9c8fe02c7216dd7d2a662d250a06d002d1b4281d6e740a",
+    "bemsh/p06600.be": "b9a691c8d7f7a34c5a4cb2136492c9178af3e89edb7dc548597ad186b39aeebb",
+    "bemsh/reader-02.be": "5999cd5e2e77e0a7f1daf7f5b42279fe2db70f31dd7bb65a0c3e6c172dacc4ac",
+    "bemsh/p06712.be": "41eba93af3fb8911311987cc3daabb98a623be5b1fd669908f5becde328e0e62",
+    "bemsh/p06757.be": "ea135727ff1a94df76b2aaa560581a02d9c15add0e27def915f6c0c1914148be",
+    "bemsh/p07057.be": "e8515b3e97206a967f71fb0981cf142c78308b4f7a39396777ba7d4b68330ac8",
+    "bemsh/p07073.be": "a114b9a9af337a7f515e1c66a7bda711af2ec9ef449d8a8c3447de9ff299a89e",
+    "bemsh/selectors.be": "0ae12fd956f5e2b8b47c5885034aebef9383d520cad6d37baa9e82b90e525556",
+    "bemsh/reader-03.be": "377c6a8405c47ed9d94eb050fe7a46bcd9f925d6124875d1a31b4daca536ed31",
+    "bemsh/p07426.be": "840299bf8d6972d4f2af206f198a856f033df5392f5dfe81a6251afb38a3bdd6",
+    "bemsh/p07472.be": "c1adcf380e59519108b4397103a9434d7a300687f94edfc32ea7025112177014",
+    "bemsh/runtime1.be": "5e5b058ba721517aecedd302e741f20f1e4387f99aec02805b4752d0c2ffacfe",
+    "bemsh/runtime2-03.be": "7dacde2ef08bd290ce2a0bd7e49f930ffda16d7dfca1f39f4189ed38d01858cd",
+    "bemsh/p10305.be": "8185ace406015cc08e7c59a3b32f8b8b0b607f5d739e72e3ba0e0b368e84dd15",
+    "bemsh/p10350.be": "d88bb16bcf1d37463b9f41e160e5c68599675fcdbcbf2df1b77bcca2e093794b",
+    "bemsh/p10365.be": "700f3a6bc7e1c45eca77edec09abc156e16fb2fd5d7307a5b7f42ecdc776db27",
+    "bemsh/p10402.be": "caca35709eb4dfc0520aa8492039f884cf3405882044d7dceae9c67229087cee",
+    "bemsh/p10416.be": "e1c7341c3c30e0222038448b0ff1d8fecac0e53b5223614212c53a2bd0c0f560",
+    "bemsh/p10421.be": "da6669bbedadc052cb6e8c0c2e976690d8fb752a0f89f405581342abeb540be4",
+    "bemsh/p10456.be": "7c17cf7240901fd79fa8540b03e9635263e9f1df78542a1c6157efef8e8dda48",
+    "bemsh/p10527.be": "005e8deda65bd1a094289502e94e388a1cb388a01ede4809d40648f60f63083a",
+    "bemsh/p10725.be": "169c72382a9e432e5f3c3b0e2160dc6a341dd8c835fbe1a578054c6475123865",
+    "bemsh/p10737.be": "897f6b017c29a9707c4411e8de87726d90e34b60c464f5d20cac18215853aa98",
+    "bemsh/p11027.be": "a07a0c36b2ac6d632d88e0b4685a5c61da73d775daee57cbf7da7a4f88261f17",
+    "bemsh/p11053.be": "c31ff44bc970782bd5435d7fd126838469da5be1c40b29b3244a98a42768901f",
+    "bemsh/p11102.be": "bd92a3fa9389c7b08f069edfbf9e1b41a6568d6f6407bb76fe795e2bcb17d0ca",
+    "bemsh/files.be": "d29ddd2aba3ba0cdfae220753442ee707fe7ecb198dab1da4c7d7f8d72538bfb",
+    "bemsh/files-02.be": "4ce9a4123e96abb0a3cbf8a4121fe93a1af18adae66e1b359e54239790cb4368",
+    "bemsh/files-03.be": "d0d1af4ce6cb743380071d67cd19af8d78c71590f8e652740b6c63d60935c3b9",
+    "bemsh/p12164.be": "b254893f3422e5e072698a18615ad95d7be6c97f64af0f57d1fa7c67ecc7e2bf",
+    "bemsh/p12246.be": "46e5dd1170f05dd7571ce95413d86dc60824412d31567c9bde74981390021c69",
+    "bemsh/p12304.be": "87a485f6469bea176b8bb90e4c4b45d9a6d268721ca616ea83302f4eb8796c2b",
+    "bemsh/p12630.be": "34667fc329fbf03026f8e5e90c0d9fb17acda433bfa65a3cc053d43bc9ee84a2",
+    "bemsh/runtime4.be": "7b96d90b082692c053a72d702ddeebfcc11a2db2c2dec20d5f81c813255da0ae",
+    "bemsh/p13362.be": "72b891b8d41effec35883f83b9e70a34d4da452832973185e78607a4caf12bba",
+    "bemsh/p13454.be": "949f9cf25d7e34789215917086af23f116163a89919033fee9717104eb184fc0",
+    "bemsh/p13526.be": "65917e66836d26bfacc7c030ad85043dc6177b46ec9d7361d15cdb0e09d92dff",
+    "bemsh/runtime5.be": "ae7d51b09d8bb7366f07c247e36e4b867a4478ac7b06aa00bb4602dcfbc822c7",
+    "bemsh/runtime5-02.be": "b5d1952d72b6387533d7787ac9740c5b24e515680bed16a7b17a93e7a8f9cf0f",
+    "bemsh/runtime5-03.be": "d17fd85106efcf4a8fa979cd61bb417493d66d239bf24927cfc3914d61e2fe95",
+    "bemsh/runtime5-04.be": "7131f32fe9eb883361d13f694633cc8b69231818e7c6d0cafb645f86ce3dc7ca",
+    "bemsh/runtime6.be": "5e0bf0e293a0eec522923e5e78f49a76492c066ebe0acea4495230a0fca84b86",
+    "bemsh/p15314.be": "0d67b1029772cf713e4600f33124ced30d3960c3f9552c37ba9463f507e1f7fe",
+    "bemsh/p15354.be": "3fd47277f1660c32a702df27d47dcd25c66c2db30ae158dde47fe526718295c7",
+    "bemsh/p15377.be": "ab1caf4fa229e3dacadea32f481f38bc387adda8b7aaec428f4035690b612b21",
+    "bemsh/p15667.be": "db699c9809a156b368b986ab6b6afdf6c867d32df2b82d1eef92c01c747bc0d0",
+    "bemsh/p15712.be": "f27ded9fa273c5140f1d54f687a3bf8a73aedb9c315bf217b07e1be8781375ed",
+    "bemsh/p15765.be": "eac84efba8da70fe6cd8f03d50c816b368b14d831da2a7d973ae2c7085288547",
+    "bemsh/p16005.be": "b1837e35d0f03c77c7bcea2c03709ffc9f35e99785cbc2b9f22b0c735f7009d4",
+    "bemsh/p16254.be": "34b34b1edbcdcb746ddff93ea68ac2156b64d63a23e6b9b360dab1cfa6238750",
+    "bemsh/p16313.be": "8a200448fa8e97a5a3100b9dcdcf44a85c7eaf9e4b005d40e2cf51cd2b04c552",
+    "bemsh/p16341.be": "f941620f7dc9e43213c564ec445e4bb6732a09ebb62c0d07f96c215630207df6",
+    "bemsh/p16421.be": "a641a56bc84feca374a7a2dfd460275dff2374af199bc475aeb6a419b26d4daa",
+    "bemsh/p16457.be": "2e56a48df8165a8c5178047502c10f9c4b48a61fa944611ac7614adbca0c2d1c",
+    "bemsh/p16605.be": "fe789e599cb2555ea7c13a4eee943fb91034c8a68730132a20590b29f65c6876",
+    "bemsh/p16616.be": "89063f8a920f7deb165ee444f414221e7118db7ddbae0b791ebd6759bf467803",
+    "bemsh/p16651.be": "609c9d8c5c8691463cba884d2a7503158c77db14cc32b54843d2eaf3a6043cc8",
+    "bemsh/p16742.be": "fc1e1b6aa516c6de3b64871c236bba6dbd9ef568698bb66e91cf430f2b038cad",
+    "bemsh/work.be": "7909eb0b339b0ee76254e127d74f8c66724f1b3d845d8bcb833c8fb2f05971b6",
+    "bemsh/work-02.be": "2e1fb4172d7ac05e351089c9b6289612d2cd3cef50c142adae4e46513ac63a48",
+    "bemsh/p17122.be": "7ce4615ffe75b3e2ba54a020b229b8e3e517ecbd0e801d9d4cf6779d32a95f58",
+    "bemsh/p17150.be": "c1ffae59f8818fae9c1d403c0cf335a02c40741a23dedd5acf53ce47ba8631db",
+    "bemsh/p17175.be": "bbbe1a1cb2e303fe7404978e844a2b9139636fa8c8028f27c68090c0ac02d47e",
+    "bemsh/p17240.be": "389d5c82df025502de2717c5608e16198d8cb3918091c8b352df5edb0664d7b3",
+    "bemsh/p17254.be": "d975790b10734f6bfdaa3b00cd659c072503b2c6b18a8c357676bf3a8e5c43c0",
+    "bemsh/p17417.be": "d2bdd4d9594050bb12383762011a066af1493de31195dcc6d8d8992bd2826284",
+    "bemsh/p17472.be": "daeb149554b153a64a8ee099011ee05fbdfd41222019669ddb129d954418ac89",
+    "bemsh/work-03.be": "e198a6187f2842ed2c08628903d0261bd52f796929820671afe1525b90959d67",
+    "bemsh/p17624.be": "ed88ae1e7f70f10fb38e77d46e4941b578ab8c432a66254cc390493163634daf",
+    "bemsh/supervisor.be": "651a2afc4d6913e49b3fae081f7b8ed36356d48e87f3ee462fa766fe89f8c1e2",
+    "bemsh/p20110.be": "399c975b92c7df9676efac970b6c5714e06d66a3658990d5d73c36737793fa07",
+    "bemsh/p20144.be": "41bb9021152f6fcf2e7ebb918fbae2b68523058bd9dd593adb56a41e9628553c",
+    "bemsh/p20170.be": "8fbb0318189fe4c4f39f579ebd6ba1b28252bbf2df56234a5ce1efb97f2afc74",
+    "bemsh/p20456.be": "fbdd5691dcd8ab3ef74023cd5251355f2faac936e9b319afab53e07482f0768a",
+    "bemsh/p20564.be": "fc01f447dec9e2c072464085dad43f7f94394f56bc3307530d7149bcdcb4d4e9",
+    "bemsh/p20573.be": "02197cc370659ad8de218b322aac9f12526cb14efca5d6144f6edce0e1ab7259",
+    "bemsh/p20660.be": "2393e0312587ab9b1adfc6d56734601ef6a499c9661e8b566fe907075d1bdd96",
+    "bemsh/p20666.be": "ac1eca184bbb3c6da96ec284e432703359bd9d2c6e61dc8cd0464884ebc956af",
+    "bemsh/p20674.be": "fee6cb04e247fbc1857a4cc5c2e30e8aafd16bbcd11c3db3108e00e4e3d75e36",
+    "bemsh/supervisor-02.be": "8aa07e4211281fd935b2a679f864d64c85f197ba2c3ffa144e0cad912b4e60c0",
+    "bemsh/p20724.be": "73414b4e8081b6ed4699ddb02e93371019cee05283550d1c3c0fbae902f4bc46",
+    "bemsh/p21075.be": "f244cc3a97bc7a339ab086ca08233357ddce6dd7b8e3362938bab6c509514161",
+    "bemsh/p21141.be": "bf2df84513deca1b9b024c98d799cae8444082c0a2d6d34971958372cc91f6ce",
+    "bemsh/p21202.be": "f2c42042b36c600d8bbb5cf31f00bfc23d4eb9ea2dd88722c7a5c4dca1884b21",
+    "bemsh/p21216.be": "ef14ba39749803c551e3748ef1b4b54be03e39737aad0df8e4ce22b7a92b546c",
+    "bemsh/characters.be": "8eeeea12159e1fc2822a6e1f426388a0e2fa533f1a28a5d0ac9cecd8a4e25fd7",
+    "bemsh/p21264.be": "9e1e8b8a0ae4efb13a2cd4533064efc87f656783fbae69eb5460b5d537db6ada",
+    "bemsh/p21431.be": "7ea6fe846ee7d6f5f65a0ea7506ad86407a73a34bd1700dd13dcd7bfc0b2745c",
+    "bemsh/p21464.be": "308a3e395655ba59266f5eea90e8703c01515fb8835d0b70b0ce985fc15d5f05",
+    "bemsh/p21536.be": "e8fa8ab94737c84b6568d319ea2f4ed37d1781f0050285728c0dd392b3e96c44",
+    "bemsh/p21631.be": "b2561dddbd7284fa913543622e298e879c13a85c4f8af1bb8f02e15c48718529",
+    "bemsh/p22246.be": "56a6d8a90da39a21be3938c31958397d3c428eb9e2567d72b67d45c77cbd5e93",
+    "bemsh/p22365.be": "5137aa3bf79d644838a2c4b81b5f2ce568c4d3a226f7560fb118ecf94e43af06",
+    "bemsh/p22446.be": "a47d29fa5c6326cdfe39f6997fe822dfa8c060761b04d56708c1c7918edae757",
+    "bemsh/p23616.be": "ddc819fe15cd65c7c09239e3cd085e2c6bc9ef591e8585892f5c5d80408a8fa3",
+    "bemsh/p23666.be": "47543f9c22685afd50b3ee09cd4d2bdd378af27f2429c20f89f85a5a5d6f0cc9",
+    "bemsh/library.be": "a559bcb2ed685e593a088fdae2a590c61f3852cacc65b7b97f078f4f725484d5",
+    "bemsh/p25231.be": "5aa65a449fd9f77e4659c65eccd6b9691696a6065df770186174f915772916a0",
+    "bemsh/p25346.be": "dc377f204c7e2d49aac569d4ba6bb26676e37bfa68b93dfc274428f3b2098380",
+    "bemsh/compiler3.be": "5480527ca61b4059f42e971490210149898b600adbb938cc752c52982dc8b8ec",
+    "bemsh/p25427.be": "e23a8e049418555190aa283c711108b0fe2a3030ca9a1d89eb5c8eef512a49f6",
+    "bemsh/p25532.be": "cab549dcdebe85062e22cf308154e68b8424c9a41c3cb130cab067020f604069",
+    "bemsh/p25556.be": "59648564b2dac24fc522adc0dc3434bf8b321a68691d0f1e3bd44a4e62dfdf2b",
+    "bemsh/p25640.be": "cfeeaf352b7563681fb68efe77c55b44170e3261adf8161942d1521a078b5da8",
+    "bemsh/p25641.be": "22cd793669595b2365c70449913c1b3e5f5df88e5dd3c0122c68002e67803396",
+    "bemsh/p25675.be": "8b7f1cbe923963185049016a986be9bc4b53a9519c4ec7bf27aa50d73ea77dde",
+    "bemsh/p25730.be": "4555e8c36b03c93d797b3aa3ac5e149847d7038bd62be056079032ff87ceda4f",
+    "bemsh/p25755.be": "550eb5a962400504e60050307d811927556d96b04f447bd2e1401ea05cf3bffe",
+    "bemsh/p26054.be": "df7fee6a72c51946591219c035ef80931961fc6ead8105ba5d96a08202299845",
+    "bemsh/p26125.be": "6fda69c0dabbaf0f6091657805e92293f7d7b8d429aec50df88565542df53865",
+    "bemsh/p26220.be": "d64bc9ed2616299eec2fc98cccc2985a151e3b519b3f7b4ebde7b0ad3a728bba",
+    "bemsh/p27027.be": "8f3b3730963bd4bb3c183ca3463103e06d6fb5693a011cb98184fe430eaf7091",
+    "bemsh/p27713.be": "ac706c2776d5b4ccdbaad65452abbe94a55e022171047ff6c26770e46dafaa31",
+    "bemsh/p30361.be": "ca1e7d8b70760d52626955fbedf3c3a8b5c9f3fe92fd4b8a98be8842dd7db080",
+    "bemsh/p31041.be": "b4ee7cd25ebbec7caa781e58a479be16c25a7f582806007c299e66bc4ec70ca9",
+    "bemsh/p31057.be": "170bcaea92da855ac5589d88ade49ca428c3d22b7ce553f53463c99eaa1fd081",
+    "bemsh/p32535.be": "0d7a2b61e8a25d48725818d5168ef4db5bf359b489807447106d06e28316747f",
+    "bemsh/p32553.be": "f4e853c81f822aa6415d27e115e760b17c47ef63e2827e7f29207722a42c342c",
+    "bemsh/p32570.be": "2c5061d8dba4cfe90446f17b8b15ba48fd6fe0070d1960f88e0c24c3f53b8d43"
+  }
+}
