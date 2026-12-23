@@ -1,0 +1,5599 @@
+{
+  "source_hashes": {
+    "bemsh/modules.json": "b69781cf63d91c5859cbb2a5177a9a2d0435df8d04f66b88dfc5cbdcc3263a48",
+    "bemsh/macros.inc": "8d0357806aab79c74ad4ea2538d994b1285b72f56b3bba5e29d9d5009733f19b",
+    "tools/bemsh-poplan.py": "c6e302fca9cc7e0fa61f02f421da035f77faba0c4410d46a1f250a96089fa852",
+    "tools/analyze-bemsh-procedures.py": "dd56d164f1643dcefee64ffa80972f4826b9d72acea94eba152f0e8729ece185",
+    "bemsh/entry.be": "ad633ab659da2fedb70c513e4c1867bd68ddb52ab38a4f23a9da618b9ad9b2b2",
+    "bemsh/dictionary.be": "861e421ae1c40582a9df036944f2be6ccfe8eff7391fc28a9866f6e020b66d22",
+    "bemsh/calls.be": "134ae9345f80b5daffb1c45851eea27b66888d541e128e76123f5fa5e45a0bc6",
+    "bemsh/calls-02.be": "0f04da0c9e590e774238637c81789c7d25ab0ed08c1fe529be20426f5df71d22",
+    "bemsh/compiler1.be": "b759040248a0b998f3ceaebcfcfc824d09fd4be92ad4a1b02d634374bd75ec3d",
+    "bemsh/codegen.be": "398a24a4439e35b8e9c93ec4d26c139a144e4aca7e32c6d60a4e47801187b001",
+    "bemsh/cons.be": "58a80648603d7753e71c699021dd8037b865e6f7e18bf708590212f049a83b53",
+    "bemsh/codegen-02.be": "1a3db2d1e7e58a02097da65166fb9ffc4932455b8b60b958c79ab2f245622672",
+    "bemsh/p05447.be": "0735455a965b9062224ce7c35ffeea51932afacbae7f5dd2d1ffc3c859f1201f",
+    "bemsh/reader.be": "6826ed98703a491e94a0871e7b65c17a137ece37f3ac8c0f4de6c6a5696d3898",
+    "bemsh/p06600.be": "09c6f830c3cb5aeb85f0211ff6ad01453f0dad59199bc9fafa38a487b687356c",
+    "bemsh/reader-02.be": "14b011720ad66b47bf6dba4ca238a64d9dd416c2d6235237eba553f6c3923aee",
+    "bemsh/p06712.be": "b0616ed8e8df76688ad3d4d6822505c49db4eea63e8fb071cef4963142575578",
+    "bemsh/p06757.be": "82dcd49669e684db6d246b72baacda3589472bfc4b5aa5fe86fce7a7431235be",
+    "bemsh/selectors.be": "d12551384ec210049f07b0c398ef97235df2ebd8b2d974b6b2a7cee3e8184fcb",
+    "bemsh/reader-03.be": "4a8a1affbc8e2718f0bed6978458eb395210bd0508bef954934640589190284b",
+    "bemsh/p07472.be": "dfc351f4de4ac1cc8b6a7a810a5d2f88ef4ae9a2e9d469b786f1523fee879fbc",
+    "bemsh/runtime1.be": "afdd76f37d8c1bdab254bfdb2d5a43aa428d4891a92473bc8727113b1a8926e2",
+    "bemsh/runtime2-03.be": "d6461562c77f03be739060f15c27f84abf883925042cdc4382e284e1c56ab726",
+    "bemsh/p10305.be": "dd15654032351b80c3eed821e4785d5524acf0ee473cd592b94bec48a3ab3909",
+    "bemsh/p10527.be": "98d8de3296dd7173c86b23b6fa34c91e0365622c42853901413618bebdd103b2",
+    "bemsh/p10725.be": "0d36328cf5bfe15bdce2a04b87b5136c5e7b9b446cfa4f92300e144aed879eed",
+    "bemsh/p10737.be": "9eb67b2a69993710fbc208bf3fd6ec031e10029022704f2702dba8ca84580031",
+    "bemsh/p11053.be": "59644aab41e93cfdcde69e4ffc761c97e8a7abc97c7ae0a1575f19674b1f8c6f",
+    "bemsh/p11102.be": "5150c591c7f22ab2a76e7c84c62e0b4fc38cad8a6563062c03b3eed372935c96",
+    "bemsh/files.be": "d29ddd2aba3ba0cdfae220753442ee707fe7ecb198dab1da4c7d7f8d72538bfb",
+    "bemsh/files-02.be": "6c6c2ce08ebdde186f5203c1c541cab94a387a935990f353c1de4cb60d3e81f7",
+    "bemsh/files-03.be": "d9940a940afccc4d225028cefbdcdd7f2b0d2defe1f812ac62d9e98b44810e5e",
+    "bemsh/p12164.be": "6b1bb455c7eee5d972846d629ae00b7ad3b804262b717d054b6241f963e7e046",
+    "bemsh/p12246.be": "8e9f332223782370b738aaefe7c90831282c19e9bb457f44b9eeaac9167d1dcf",
+    "bemsh/p12304.be": "893c6f9ba27a7d27cacb48500336f8a0f5a3085d4ce7098cef522bddc212b856",
+    "bemsh/runtime4.be": "adead749afa5695d34ca103c47c654a31abacdf7b3ad0dcab8ead8f2cb48043e",
+    "bemsh/p13362.be": "e46defe6df72fa30c55a3bb30cd8909b561ab9a37e37b28b94c5899420ba2f26",
+    "bemsh/p13454.be": "c2bba380405412a84a51f3de0dba431dd623c4d6380772a55db16086212ac7e6",
+    "bemsh/runtime5.be": "ae7d51b09d8bb7366f07c247e36e4b867a4478ac7b06aa00bb4602dcfbc822c7",
+    "bemsh/runtime5-02.be": "7554d1ad86f7d4a05a2de8a16620ea5d287bcfc3eef459efc488698a72a28bde",
+    "bemsh/runtime5-03.be": "75c5b3f68e0cd1756519ecab2f6d46bbe7006f986c4da5c1189a7322b21b4e22",
+    "bemsh/runtime5-04.be": "29d7920da851d2ee1ac2ed339e46aa9cf568bfe016ccd41310dab467e1b703a5",
+    "bemsh/runtime6.be": "65002a32b4c36f052981da2bd9e1d9b6fa52d0ebba173ddc87ede9211a1f148a",
+    "bemsh/p15314.be": "6270fccc1224e0609cb319e6bdf0add327e6ceb1cb0c4ff5e28e8c9e473a7276",
+    "bemsh/p15354.be": "b142e6ca1c789b290de99fffc32ed5bf3d5830a5f91118ca6194162b5df369ad",
+    "bemsh/p15377.be": "271253e5ee764b223694a9016edfd51be76ad9e87bb61391dda6efa1042d6149",
+    "bemsh/p15667.be": "ecacabc2bceb81966b82831d2ca08cffe09ee69bdc1dfff9ecd47b2fd9f363d8",
+    "bemsh/p15712.be": "103b4995d27769296a555a75160807a8e8fe07ab99ecf11e412851bbd095503d",
+    "bemsh/p15765.be": "d23d94c5e780cde736eb8406ad3004104d7e0c3f42a3d4536ae3b8ec00b30d7a",
+    "bemsh/p16005.be": "332e6c665ee69ffed20ccd36d59e39f6895bff81a99336bd0c219a70779edabb",
+    "bemsh/p16341.be": "56068b9d4313c404cd4d3a213b61362e0f0c2affcdecd578fe941b3440ec22d3",
+    "bemsh/work.be": "e8f6516b8d5a58a9cc9e324ea7afd59b9334a81e6702157f17925c530eb66d46",
+    "bemsh/work-02.be": "7f678cc9565baba26267da5d8a59f468a84e8a03d5f38eb7becca892d5420f91",
+    "bemsh/p17122.be": "9cc1b5d94d794070ba1116b1628a3a9fa6b5f47afc984a632165671aaf63d390",
+    "bemsh/p17150.be": "9eeda037dd481160e1702660c6e896c6ce9f2871e6c8bb31d8a577264cf3742c",
+    "bemsh/work-03.be": "bfb5ebf36eb87c97114fa7e60e5f0c72cd2af7cf1dd5b32f37a1284d47fc8688",
+    "bemsh/p17624.be": "ef59ee0224db6099bf9b642de0d22581f960fbcf189c5411d18705ba54974b31",
+    "bemsh/supervisor.be": "cc5a1cb89bc20bb59fefc4f3a695fee95ccf60d68dcf8243eb6cbd4b0edf9dea",
+    "bemsh/p20170.be": "0a60304910fbd73691a71fdfaf7a819a6e2235e7db4286140358c2ccceeb3a96",
+    "bemsh/p20674.be": "fee6cb04e247fbc1857a4cc5c2e30e8aafd16bbcd11c3db3108e00e4e3d75e36",
+    "bemsh/supervisor-02.be": "ae515064a3e662c4c1d012749128e3035fde0e4b98bdd45f2e38f53f11c360a5",
+    "bemsh/p20724.be": "38f11be8a54745e5eb61ac70240d26e3cd96fd7e600c94bff0a1ed6754d20a1a",
+    "bemsh/p21075.be": "7b864bde86ef1974d6e2431eb6d30983bca107a65956d7bb4cbc1b67ed6ca8d9",
+    "bemsh/p21141.be": "bf2df84513deca1b9b024c98d799cae8444082c0a2d6d34971958372cc91f6ce",
+    "bemsh/p21202.be": "7d804eb92f36cdeff2e487313a5a9d037d1cd77308e05708b3774003e7d71569",
+    "bemsh/p21216.be": "93dffdf1fcc9e18872fb316dcfc6c371b8f00257e615bb69c5009c8b1c417bae",
+    "bemsh/characters.be": "c4f0e06862188052a39e42f78a185dedac6ac5037865f1a53a482d14f362f1e6",
+    "bemsh/p21464.be": "9131dcbb459dc12b114af76ecaa06686a2a73f1c41fe9f744cf28682324bddf0",
+    "bemsh/p21631.be": "11701b82d7812e2971f38454df8ef6c81373b53bacd2299c117611808bdeb1bf",
+    "bemsh/p22246.be": "56a6d8a90da39a21be3938c31958397d3c428eb9e2567d72b67d45c77cbd5e93",
+    "bemsh/p22365.be": "5137aa3bf79d644838a2c4b81b5f2ce568c4d3a226f7560fb118ecf94e43af06",
+    "bemsh/p22446.be": "a47d29fa5c6326cdfe39f6997fe822dfa8c060761b04d56708c1c7918edae757",
+    "bemsh/p23616.be": "ddc819fe15cd65c7c09239e3cd085e2c6bc9ef591e8585892f5c5d80408a8fa3",
+    "bemsh/p23666.be": "47543f9c22685afd50b3ee09cd4d2bdd378af27f2429c20f89f85a5a5d6f0cc9",
+    "bemsh/library.be": "a559bcb2ed685e593a088fdae2a590c61f3852cacc65b7b97f078f4f725484d5",
+    "bemsh/p25231.be": "049b31ba8831f65539f75c3c73d081693d71bebd1d554142018d9408859dc031",
+    "bemsh/p25346.be": "5211eb5e6459715fef10b3c3bcb7c754cc2142d3a6c621b72ffc13ab30b06da5",
+    "bemsh/compiler3.be": "1fe1158da841b885991ecb3cbc3b6d22eb24677ba2c96255fd2db378e01d3403",
+    "bemsh/p25427.be": "7b3c082a818396c0490a8e6f74e09c0ee712de311dc470b0658fb7119ebb4422",
+    "bemsh/p25556.be": "3f46a0d186347089762be14e60b795e022c993d26eadee6ff1ecd9d36b2911d9",
+    "bemsh/p25641.be": "5da600705b8f95cf1dcd3fc3f56a8f1e1283b33af55160a38b9aedce9fe10a91",
+    "bemsh/p25730.be": "061662871ffe56473d3deba8bc9a78c5d9bb222b8528f55532deb5368995564f",
+    "bemsh/p25755.be": "0a29e0a4559e0b37f664607b2b6328a90a600896aaa79154251f9e1d6db1fb60",
+    "bemsh/p26054.be": "df7fee6a72c51946591219c035ef80931961fc6ead8105ba5d96a08202299845",
+    "bemsh/p26125.be": "6fda69c0dabbaf0f6091657805e92293f7d7b8d429aec50df88565542df53865",
+    "bemsh/p26220.be": "d64bc9ed2616299eec2fc98cccc2985a151e3b519b3f7b4ebde7b0ad3a728bba",
+    "bemsh/p27027.be": "8f3b3730963bd4bb3c183ca3463103e06d6fb5693a011cb98184fe430eaf7091",
+    "bemsh/p27713.be": "ac706c2776d5b4ccdbaad65452abbe94a55e022171047ff6c26770e46dafaa31",
+    "bemsh/p30361.be": "ca1e7d8b70760d52626955fbedf3c3a8b5c9f3fe92fd4b8a98be8842dd7db080",
+    "bemsh/p31041.be": "b4ee7cd25ebbec7caa781e58a479be16c25a7f582806007c299e66bc4ec70ca9",
+    "bemsh/p31057.be": "170bcaea92da855ac5589d88ade49ca428c3d22b7ce553f53463c99eaa1fd081",
+    "bemsh/p32535.be": "f485558a856ad136e452055a47fe4fd9f4acb1823b953b0240da7bc11d0af274",
+    "bemsh/p32553.be": "2023ebe6fcefbf8e6a1bc53449f070cafae7f46951b4ba0bdec225b846700ea6",
+    "bemsh/p32570.be": "2c5061d8dba4cfe90446f17b8b15ba48fd6fe0070d1960f88e0c24c3f53b8d43"
+  },
+  "self_bases": [
+    {
+      "base": "01001",
+      "file": "bemsh/entry.be",
+      "module": "PSTART",
+      "loads": [
+        {
+          "line": 119,
+          "register": "2",
+          "pc": "01005"
+        }
+      ],
+      "using_lines": [
+        130,
+        191
+      ]
+    },
+    {
+      "base": "01120",
+      "file": "bemsh/entry.be",
+      "module": "PSTART",
+      "loads": [
+        {
+          "line": 267,
+          "register": "1",
+          "pc": "01125"
+        }
+      ],
+      "using_lines": [
+        276
+      ]
+    },
+    {
+      "base": "02745",
+      "file": "bemsh/calls.be",
+      "module": "PCALL",
+      "loads": [
+        {
+          "line": 35,
+          "register": "10",
+          "pc": "02750"
+        }
+      ],
+      "using_lines": [
+        36,
+        42,
+        47,
+        61,
+        67,
+        84,
+        99
+      ]
+    },
+    {
+      "base": "03014",
+      "file": "bemsh/calls.be",
+      "module": "PCALL",
+      "loads": [
+        {
+          "line": 113,
+          "register": "1",
+          "pc": "03014"
+        }
+      ],
+      "using_lines": [
+        114,
+        179
+      ]
+    },
+    {
+      "base": "03206",
+      "file": "bemsh/calls.be",
+      "module": "PCALL",
+      "loads": [
+        {
+          "line": 348,
+          "register": "10",
+          "pc": "03206"
+        }
+      ],
+      "using_lines": [
+        349
+      ]
+    },
+    {
+      "base": "03310",
+      "file": "bemsh/calls-02.be",
+      "module": "CALL02",
+      "loads": [
+        {
+          "line": 45,
+          "register": "13",
+          "pc": "03311"
+        },
+        {
+          "line": 59,
+          "register": "13",
+          "pc": "03317"
+        }
+      ],
+      "using_lines": [
+        47,
+        55,
+        74,
+        132,
+        160,
+        187
+      ]
+    },
+    {
+      "base": "03461",
+      "file": "bemsh/compiler1.be",
+      "module": "PCMP1",
+      "loads": [
+        {
+          "line": 40,
+          "register": "10",
+          "pc": "03461"
+        },
+        {
+          "line": 52,
+          "register": "10",
+          "pc": "03467"
+        }
+      ],
+      "using_lines": [
+        44
+      ]
+    },
+    {
+      "base": "03506",
+      "file": "bemsh/compiler1.be",
+      "module": "PCMP1",
+      "loads": [
+        {
+          "line": 79,
+          "register": "10",
+          "pc": "03506"
+        }
+      ],
+      "using_lines": [
+        86
+      ]
+    },
+    {
+      "base": "03536",
+      "file": "bemsh/compiler1.be",
+      "module": "PCMP1",
+      "loads": [
+        {
+          "line": 125,
+          "register": "2",
+          "pc": "03536"
+        }
+      ],
+      "using_lines": [
+        128,
+        155,
+        193,
+        217,
+        243,
+        358,
+        392,
+        480,
+        502,
+        530,
+        558,
+        563,
+        585,
+        594,
+        608,
+        622,
+        653,
+        718,
+        776
+      ]
+    },
+    {
+      "base": "04426",
+      "file": "bemsh/compiler1.be",
+      "module": "PCMP1",
+      "loads": [
+        {
+          "line": 985,
+          "register": "13",
+          "pc": "04426"
+        }
+      ],
+      "using_lines": [
+        987,
+        1019,
+        1049,
+        1065,
+        1072,
+        1083,
+        1089
+      ]
+    },
+    {
+      "base": "04536",
+      "file": "bemsh/compiler1.be",
+      "module": "PCMP1",
+      "loads": [
+        {
+          "line": 1140,
+          "register": "2",
+          "pc": "04537"
+        }
+      ],
+      "using_lines": [
+        1141,
+        1149,
+        1158,
+        1164,
+        1171,
+        1178,
+        1185,
+        1192,
+        1202,
+        1208,
+        1217,
+        1226,
+        1235,
+        1249,
+        1259,
+        1269,
+        1278,
+        1315,
+        1323,
+        1361,
+        1390,
+        1405,
+        1412,
+        1418,
+        1426,
+        1456,
+        1478
+      ]
+    },
+    {
+      "base": "05007",
+      "file": "bemsh/codegen.be",
+      "module": "PCODE",
+      "loads": [
+        {
+          "line": 21,
+          "register": "1",
+          "pc": "05011"
+        }
+      ],
+      "using_lines": [
+        22,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        126,
+        130,
+        134,
+        138,
+        142,
+        146,
+        150,
+        154,
+        160,
+        191
+      ]
+    },
+    {
+      "base": "05213",
+      "file": "bemsh/cons.be",
+      "module": "PCONS",
+      "loads": [
+        {
+          "line": 9,
+          "register": "10",
+          "pc": "05213"
+        },
+        {
+          "line": 13,
+          "register": "10",
+          "pc": "05215"
+        },
+        {
+          "line": 20,
+          "register": "10",
+          "pc": "05221"
+        }
+      ],
+      "using_lines": [
+        10
+      ]
+    },
+    {
+      "base": "05230",
+      "file": "bemsh/codegen-02.be",
+      "module": "PCOD02",
+      "loads": [
+        {
+          "line": 30,
+          "register": "1",
+          "pc": "05230"
+        }
+      ],
+      "using_lines": [
+        31,
+        119
+      ]
+    },
+    {
+      "base": "05405",
+      "file": "bemsh/codegen-02.be",
+      "module": "PCOD02",
+      "loads": [
+        {
+          "line": 236,
+          "register": "10",
+          "pc": "05405"
+        }
+      ],
+      "using_lines": [
+        237
+      ]
+    },
+    {
+      "base": "05447",
+      "file": "bemsh/p05447.be",
+      "module": "P05447",
+      "loads": [
+        {
+          "line": 20,
+          "register": "11",
+          "pc": "05447"
+        }
+      ],
+      "using_lines": [
+        23
+      ]
+    },
+    {
+      "base": "05523",
+      "file": "bemsh/p05447.be",
+      "module": "P05447",
+      "loads": [
+        {
+          "line": 114,
+          "register": "4",
+          "pc": "05527"
+        }
+      ],
+      "using_lines": [
+        116,
+        140,
+        368,
+        381,
+        479
+      ]
+    },
+    {
+      "base": "06600",
+      "file": "bemsh/p06600.be",
+      "module": "P06600",
+      "loads": [
+        {
+          "line": 17,
+          "register": "16",
+          "pc": "06601"
+        },
+        {
+          "line": 28,
+          "register": "16",
+          "pc": "06606"
+        }
+      ],
+      "using_lines": [
+        18,
+        30,
+        38
+      ]
+    },
+    {
+      "base": "06712",
+      "file": "bemsh/p06712.be",
+      "module": "P06712",
+      "loads": [
+        {
+          "line": 17,
+          "register": "10",
+          "pc": "06713"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "06757",
+      "file": "bemsh/p06757.be",
+      "module": "P06757",
+      "loads": [
+        {
+          "line": 24,
+          "register": "13",
+          "pc": "06760"
+        },
+        {
+          "line": 29,
+          "register": "13",
+          "pc": "06762"
+        },
+        {
+          "line": 33,
+          "register": "13",
+          "pc": "06764"
+        },
+        {
+          "line": 37,
+          "register": "13",
+          "pc": "06766"
+        }
+      ],
+      "using_lines": [
+        25
+      ]
+    },
+    {
+      "base": "07107",
+      "file": "bemsh/selectors.be",
+      "module": "PSEL",
+      "loads": [
+        {
+          "line": 18,
+          "register": "10",
+          "pc": "07107"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "07142",
+      "file": "bemsh/reader-03.be",
+      "module": "READ03",
+      "loads": [
+        {
+          "line": 22,
+          "register": "10",
+          "pc": "07143"
+        }
+      ],
+      "using_lines": [
+        24,
+        74,
+        83,
+        87,
+        91,
+        100,
+        156,
+        181,
+        237,
+        276
+      ]
+    },
+    {
+      "base": "07361",
+      "file": "bemsh/reader-03.be",
+      "module": "READ03",
+      "loads": [
+        {
+          "line": 291,
+          "register": "11",
+          "pc": "07362"
+        }
+      ],
+      "using_lines": [
+        292
+      ]
+    },
+    {
+      "base": "07472",
+      "file": "bemsh/p07472.be",
+      "module": "P07472",
+      "loads": [
+        {
+          "line": 14,
+          "register": "10",
+          "pc": "07473"
+        },
+        {
+          "line": 22,
+          "register": "10",
+          "pc": "07476"
+        }
+      ],
+      "using_lines": [
+        15
+      ]
+    },
+    {
+      "base": "07514",
+      "file": "bemsh/runtime1.be",
+      "module": "PRUN1",
+      "loads": [
+        {
+          "line": 35,
+          "register": "13",
+          "pc": "07515"
+        }
+      ],
+      "using_lines": [
+        36,
+        72,
+        113,
+        119
+      ]
+    },
+    {
+      "base": "10052",
+      "file": "bemsh/runtime2-03.be",
+      "module": "RUN203",
+      "loads": [
+        {
+          "line": 34,
+          "register": "14",
+          "pc": "10053"
+        }
+      ],
+      "using_lines": [
+        36,
+        104,
+        148,
+        174
+      ]
+    },
+    {
+      "base": "10305",
+      "file": "bemsh/p10305.be",
+      "module": "P10305",
+      "loads": [
+        {
+          "line": 29,
+          "register": "10",
+          "pc": "10310"
+        }
+      ],
+      "using_lines": [
+        30,
+        38,
+        42,
+        59
+      ]
+    },
+    {
+      "base": "10350",
+      "file": "bemsh/p10305.be",
+      "module": "P10305",
+      "loads": [
+        {
+          "line": 96,
+          "register": "10",
+          "pc": "10353"
+        }
+      ],
+      "using_lines": [
+        97
+      ]
+    },
+    {
+      "base": "10365",
+      "file": "bemsh/p10305.be",
+      "module": "P10305",
+      "loads": [
+        {
+          "line": 118,
+          "register": "10",
+          "pc": "10367"
+        }
+      ],
+      "using_lines": [
+        120
+      ]
+    },
+    {
+      "base": "10421",
+      "file": "bemsh/p10305.be",
+      "module": "P10305",
+      "loads": [
+        {
+          "line": 176,
+          "register": "2",
+          "pc": "10423"
+        }
+      ],
+      "using_lines": [
+        177
+      ]
+    },
+    {
+      "base": "10527",
+      "file": "bemsh/p10527.be",
+      "module": "P10527",
+      "loads": [
+        {
+          "line": 18,
+          "register": "10",
+          "pc": "10531"
+        },
+        {
+          "line": 30,
+          "register": "10",
+          "pc": "10536"
+        }
+      ],
+      "using_lines": [
+        19,
+        31
+      ]
+    },
+    {
+      "base": "10725",
+      "file": "bemsh/p10725.be",
+      "module": "P10725",
+      "loads": [
+        {
+          "line": 17,
+          "register": "10",
+          "pc": "10727"
+        }
+      ],
+      "using_lines": [
+        19
+      ]
+    },
+    {
+      "base": "10737",
+      "file": "bemsh/p10737.be",
+      "module": "P10737",
+      "loads": [
+        {
+          "line": 23,
+          "register": "2",
+          "pc": "10745"
+        }
+      ],
+      "using_lines": [
+        25
+      ]
+    },
+    {
+      "base": "11053",
+      "file": "bemsh/p11053.be",
+      "module": "P11053",
+      "loads": [
+        {
+          "line": 13,
+          "register": "10",
+          "pc": "11054"
+        },
+        {
+          "line": 20,
+          "register": "10",
+          "pc": "11060"
+        }
+      ],
+      "using_lines": [
+        14
+      ]
+    },
+    {
+      "base": "11102",
+      "file": "bemsh/p11102.be",
+      "module": "P11102",
+      "loads": [
+        {
+          "line": 25,
+          "register": "1",
+          "pc": "11105"
+        }
+      ],
+      "using_lines": [
+        26,
+        314,
+        338,
+        386,
+        396,
+        570,
+        637,
+        658
+      ]
+    },
+    {
+      "base": "11432",
+      "file": "bemsh/p11102.be",
+      "module": "P11102",
+      "loads": [
+        {
+          "line": 421,
+          "register": "1",
+          "pc": "11433"
+        }
+      ],
+      "using_lines": [
+        427
+      ]
+    },
+    {
+      "base": "11464",
+      "file": "bemsh/p11102.be",
+      "module": "P11102",
+      "loads": [
+        {
+          "line": 459,
+          "register": "1",
+          "pc": "11465"
+        }
+      ],
+      "using_lines": [
+        469
+      ]
+    },
+    {
+      "base": "11506",
+      "file": "bemsh/p11102.be",
+      "module": "P11102",
+      "loads": [
+        {
+          "line": 491,
+          "register": "10",
+          "pc": "11507"
+        }
+      ],
+      "using_lines": [
+        493,
+        534,
+        684,
+        783
+      ]
+    },
+    {
+      "base": "12036",
+      "file": "bemsh/files-02.be",
+      "module": "FILE02",
+      "loads": [
+        {
+          "line": 37,
+          "register": "13",
+          "pc": "12043"
+        }
+      ],
+      "using_lines": [
+        38,
+        51
+      ]
+    },
+    {
+      "base": "12164",
+      "file": "bemsh/p12164.be",
+      "module": "P12164",
+      "loads": [
+        {
+          "line": 18,
+          "register": "1",
+          "pc": "12164"
+        }
+      ],
+      "using_lines": [
+        27
+      ]
+    },
+    {
+      "base": "12246",
+      "file": "bemsh/p12246.be",
+      "module": "P12246",
+      "loads": [
+        {
+          "line": 12,
+          "register": "1",
+          "pc": "12246"
+        }
+      ],
+      "using_lines": [
+        13
+      ]
+    },
+    {
+      "base": "12304",
+      "file": "bemsh/p12304.be",
+      "module": "P12304",
+      "loads": [
+        {
+          "line": 26,
+          "register": "1",
+          "pc": "12307"
+        }
+      ],
+      "using_lines": [
+        28,
+        244
+      ]
+    },
+    {
+      "base": "12635",
+      "file": "bemsh/runtime4.be",
+      "module": "PRUN4",
+      "loads": [
+        {
+          "line": 17,
+          "register": "1",
+          "pc": "12636"
+        }
+      ],
+      "using_lines": [
+        22,
+        461,
+        475
+      ]
+    },
+    {
+      "base": "13362",
+      "file": "bemsh/p13362.be",
+      "module": "P13362",
+      "loads": [
+        {
+          "line": 23,
+          "register": "1",
+          "pc": "13363"
+        }
+      ],
+      "using_lines": [
+        28
+      ]
+    },
+    {
+      "base": "13454",
+      "file": "bemsh/p13454.be",
+      "module": "P13454",
+      "loads": [
+        {
+          "line": 18,
+          "register": "1",
+          "pc": "13456"
+        }
+      ],
+      "using_lines": [
+        20,
+        69
+      ]
+    },
+    {
+      "base": "15314",
+      "file": "bemsh/p15314.be",
+      "module": "P15314",
+      "loads": [
+        {
+          "line": 26,
+          "register": "5",
+          "pc": "15322"
+        }
+      ],
+      "using_lines": [
+        33
+      ]
+    },
+    {
+      "base": "15354",
+      "file": "bemsh/p15354.be",
+      "module": "P15354",
+      "loads": [
+        {
+          "line": 19,
+          "register": "13",
+          "pc": "15357"
+        }
+      ],
+      "using_lines": [
+        22
+      ]
+    },
+    {
+      "base": "15377",
+      "file": "bemsh/p15377.be",
+      "module": "P15377",
+      "loads": [
+        {
+          "line": 26,
+          "register": "1",
+          "pc": "15400"
+        }
+      ],
+      "using_lines": [
+        31,
+        38,
+        42,
+        46,
+        50,
+        56,
+        60,
+        66,
+        70,
+        74,
+        78,
+        86,
+        185,
+        235
+      ]
+    },
+    {
+      "base": "15476",
+      "file": "bemsh/p15377.be",
+      "module": "P15377",
+      "loads": [
+        {
+          "line": 172,
+          "register": "10",
+          "pc": "15477"
+        }
+      ],
+      "using_lines": [
+        173
+      ]
+    },
+    {
+      "base": "15667",
+      "file": "bemsh/p15667.be",
+      "module": "P15667",
+      "loads": [
+        {
+          "line": 9,
+          "register": "10",
+          "pc": "15667"
+        },
+        {
+          "line": 16,
+          "register": "10",
+          "pc": "15672"
+        }
+      ],
+      "using_lines": [
+        10
+      ]
+    },
+    {
+      "base": "15712",
+      "file": "bemsh/p15712.be",
+      "module": "P15712",
+      "loads": [
+        {
+          "line": 20,
+          "register": "10",
+          "pc": "15716"
+        }
+      ],
+      "using_lines": [
+        24
+      ]
+    },
+    {
+      "base": "15765",
+      "file": "bemsh/p15765.be",
+      "module": "P15765",
+      "loads": [
+        {
+          "line": 15,
+          "register": "1",
+          "pc": "15767"
+        }
+      ],
+      "using_lines": [
+        18
+      ]
+    },
+    {
+      "base": "16005",
+      "file": "bemsh/p16005.be",
+      "module": "P16005",
+      "loads": [
+        {
+          "line": 26,
+          "register": "10",
+          "pc": "16005"
+        }
+      ],
+      "using_lines": [
+        28,
+        179
+      ]
+    },
+    {
+      "base": "16254",
+      "file": "bemsh/p16005.be",
+      "module": "P16005",
+      "loads": [
+        {
+          "line": 340,
+          "register": "10",
+          "pc": "16254"
+        }
+      ],
+      "using_lines": [
+        341
+      ]
+    },
+    {
+      "base": "16313",
+      "file": "bemsh/p16005.be",
+      "module": "P16005",
+      "loads": [
+        {
+          "line": 405,
+          "register": "1",
+          "pc": "16315"
+        }
+      ],
+      "using_lines": [
+        408
+      ]
+    },
+    {
+      "base": "17013",
+      "file": "bemsh/work.be",
+      "module": "PWORK",
+      "loads": [
+        {
+          "line": 41,
+          "register": "10",
+          "pc": "17015"
+        },
+        {
+          "line": 53,
+          "register": "10",
+          "pc": "17023"
+        }
+      ],
+      "using_lines": [
+        44
+      ]
+    },
+    {
+      "base": "17077",
+      "file": "bemsh/work-02.be",
+      "module": "WORK02",
+      "loads": [
+        {
+          "line": 15,
+          "register": "1",
+          "pc": "17100"
+        }
+      ],
+      "using_lines": [
+        18
+      ]
+    },
+    {
+      "base": "17122",
+      "file": "bemsh/p17122.be",
+      "module": "P17122",
+      "loads": [
+        {
+          "line": 17,
+          "register": "10",
+          "pc": "17124"
+        }
+      ],
+      "using_lines": [
+        18
+      ]
+    },
+    {
+      "base": "17150",
+      "file": "bemsh/p17150.be",
+      "module": "P17150",
+      "loads": [
+        {
+          "line": 44,
+          "register": "1",
+          "pc": "17151"
+        }
+      ],
+      "using_lines": [
+        48
+      ]
+    },
+    {
+      "base": "17175",
+      "file": "bemsh/p17150.be",
+      "module": "P17150",
+      "loads": [
+        {
+          "line": 83,
+          "register": "1",
+          "pc": "17176"
+        }
+      ],
+      "using_lines": [
+        84,
+        103,
+        132
+      ]
+    },
+    {
+      "base": "17254",
+      "file": "bemsh/p17150.be",
+      "module": "P17150",
+      "loads": [
+        {
+          "line": 185,
+          "register": "10",
+          "pc": "17260"
+        }
+      ],
+      "using_lines": [
+        188,
+        264
+      ]
+    },
+    {
+      "base": "17417",
+      "file": "bemsh/p17150.be",
+      "module": "P17150",
+      "loads": [
+        {
+          "line": 369,
+          "register": "2",
+          "pc": "17420"
+        }
+      ],
+      "using_lines": [
+        372
+      ]
+    },
+    {
+      "base": "17472",
+      "file": "bemsh/p17150.be",
+      "module": "P17150",
+      "loads": [
+        {
+          "line": 451,
+          "register": "10",
+          "pc": "17474"
+        }
+      ],
+      "using_lines": [
+        454,
+        476
+      ]
+    },
+    {
+      "base": "17571",
+      "file": "bemsh/work-03.be",
+      "module": "WORK03",
+      "loads": [
+        {
+          "line": 23,
+          "register": "10",
+          "pc": "17571"
+        }
+      ],
+      "using_lines": [
+        25
+      ]
+    },
+    {
+      "base": "17602",
+      "file": "bemsh/work-03.be",
+      "module": "WORK03",
+      "loads": [
+        {
+          "line": 42,
+          "register": "10",
+          "pc": "17602"
+        },
+        {
+          "line": 50,
+          "register": "10",
+          "pc": "17606"
+        }
+      ],
+      "using_lines": [
+        53,
+        71
+      ]
+    },
+    {
+      "base": "17624",
+      "file": "bemsh/p17624.be",
+      "module": "P17624",
+      "loads": [
+        {
+          "line": 16,
+          "register": "1",
+          "pc": "17626"
+        }
+      ],
+      "using_lines": [
+        18
+      ]
+    },
+    {
+      "base": "20073",
+      "file": "bemsh/supervisor.be",
+      "module": "PSUP",
+      "loads": [
+        {
+          "line": 19,
+          "register": "10",
+          "pc": "20075"
+        },
+        {
+          "line": 28,
+          "register": "10",
+          "pc": "20101"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "20144",
+      "file": "bemsh/supervisor.be",
+      "module": "PSUP",
+      "loads": [
+        {
+          "line": 99,
+          "register": "10",
+          "pc": "20144"
+        },
+        {
+          "line": 107,
+          "register": "10",
+          "pc": "20150"
+        },
+        {
+          "line": 111,
+          "register": "10",
+          "pc": "20152"
+        }
+      ],
+      "using_lines": [
+        100
+      ]
+    },
+    {
+      "base": "20170",
+      "file": "bemsh/p20170.be",
+      "module": "P20170",
+      "loads": [
+        {
+          "line": 38,
+          "register": "10",
+          "pc": "20170"
+        },
+        {
+          "line": 49,
+          "register": "10",
+          "pc": "20175"
+        }
+      ],
+      "using_lines": [
+        39,
+        123
+      ]
+    },
+    {
+      "base": "20456",
+      "file": "bemsh/p20170.be",
+      "module": "P20170",
+      "loads": [
+        {
+          "line": 389,
+          "register": "1",
+          "pc": "20457"
+        }
+      ],
+      "using_lines": [
+        392,
+        413
+      ]
+    },
+    {
+      "base": "20573",
+      "file": "bemsh/p20170.be",
+      "module": "P20170",
+      "loads": [
+        {
+          "line": 529,
+          "register": "10",
+          "pc": "20573"
+        },
+        {
+          "line": 534,
+          "register": "10",
+          "pc": "20575"
+        }
+      ],
+      "using_lines": [
+        531
+      ]
+    },
+    {
+      "base": "20674",
+      "file": "bemsh/p20674.be",
+      "module": "P20674",
+      "loads": [
+        {
+          "line": 9,
+          "register": "10",
+          "pc": "20674"
+        }
+      ],
+      "using_lines": [
+        13
+      ]
+    },
+    {
+      "base": "20724",
+      "file": "bemsh/p20724.be",
+      "module": "P20724",
+      "loads": [
+        {
+          "line": 18,
+          "register": "1",
+          "pc": "20725"
+        }
+      ],
+      "using_lines": [
+        19
+      ]
+    },
+    {
+      "base": "21075",
+      "file": "bemsh/p21075.be",
+      "module": "P21075",
+      "loads": [
+        {
+          "line": 11,
+          "register": "10",
+          "pc": "21075"
+        }
+      ],
+      "using_lines": [
+        17
+      ]
+    },
+    {
+      "base": "21125",
+      "file": "bemsh/p21075.be",
+      "module": "P21075",
+      "loads": [
+        {
+          "line": 58,
+          "register": "1",
+          "pc": "21126"
+        }
+      ],
+      "using_lines": [
+        59
+      ]
+    },
+    {
+      "base": "21141",
+      "file": "bemsh/p21141.be",
+      "module": "P21141",
+      "loads": [
+        {
+          "line": 11,
+          "register": "1",
+          "pc": "21142"
+        }
+      ],
+      "using_lines": [
+        12
+      ]
+    },
+    {
+      "base": "21202",
+      "file": "bemsh/p21202.be",
+      "module": "P21202",
+      "loads": [
+        {
+          "line": 14,
+          "register": "1",
+          "pc": "21203"
+        }
+      ],
+      "using_lines": [
+        22
+      ]
+    },
+    {
+      "base": "21216",
+      "file": "bemsh/p21216.be",
+      "module": "P21216",
+      "loads": [
+        {
+          "line": 12,
+          "register": "10",
+          "pc": "21216"
+        },
+        {
+          "line": 17,
+          "register": "10",
+          "pc": "21220"
+        }
+      ],
+      "using_lines": [
+        14
+      ]
+    },
+    {
+      "base": "21222",
+      "file": "bemsh/p21216.be",
+      "module": "P21216",
+      "loads": [
+        {
+          "line": 22,
+          "register": "1",
+          "pc": "21222"
+        }
+      ],
+      "using_lines": [
+        26
+      ]
+    },
+    {
+      "base": "21251",
+      "file": "bemsh/characters.be",
+      "module": "PCHAR",
+      "loads": [
+        {
+          "line": 26,
+          "register": "10",
+          "pc": "21255"
+        }
+      ],
+      "using_lines": [
+        27
+      ]
+    },
+    {
+      "base": "21264",
+      "file": "bemsh/characters.be",
+      "module": "PCHAR",
+      "loads": [
+        {
+          "line": 43,
+          "register": "10",
+          "pc": "21264"
+        }
+      ],
+      "using_lines": [
+        45
+      ]
+    },
+    {
+      "base": "21431",
+      "file": "bemsh/characters.be",
+      "module": "PCHAR",
+      "loads": [
+        {
+          "line": 182,
+          "register": "10",
+          "pc": "21432"
+        }
+      ],
+      "using_lines": [
+        185,
+        206
+      ]
+    },
+    {
+      "base": "21464",
+      "file": "bemsh/p21464.be",
+      "module": "P21464",
+      "loads": [
+        {
+          "line": 21,
+          "register": "1",
+          "pc": "21465"
+        }
+      ],
+      "using_lines": [
+        23
+      ]
+    },
+    {
+      "base": "21536",
+      "file": "bemsh/p21464.be",
+      "module": "P21464",
+      "loads": [
+        {
+          "line": 99,
+          "register": "1",
+          "pc": "21540"
+        }
+      ],
+      "using_lines": [
+        100
+      ]
+    },
+    {
+      "base": "21631",
+      "file": "bemsh/p21631.be",
+      "module": "P21631",
+      "loads": [
+        {
+          "line": 20,
+          "register": "1",
+          "pc": "21632"
+        }
+      ],
+      "using_lines": [
+        35,
+        53
+      ]
+    },
+    {
+      "base": "22254",
+      "file": "bemsh/p22246.be",
+      "module": "P22246",
+      "loads": [
+        {
+          "line": 21,
+          "register": "14",
+          "pc": "22254"
+        }
+      ],
+      "using_lines": [
+        22
+      ]
+    },
+    {
+      "base": "22372",
+      "file": "bemsh/p22365.be",
+      "module": "P22365",
+      "loads": [
+        {
+          "line": 19,
+          "register": "14",
+          "pc": "22372"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "22455",
+      "file": "bemsh/p22446.be",
+      "module": "P22446",
+      "loads": [
+        {
+          "line": 24,
+          "register": "14",
+          "pc": "22455"
+        }
+      ],
+      "using_lines": [
+        25
+      ]
+    },
+    {
+      "base": "23073",
+      "file": "bemsh/p22446.be",
+      "module": "P22446",
+      "loads": [
+        {
+          "line": 559,
+          "register": "14",
+          "pc": "23073"
+        }
+      ],
+      "using_lines": [
+        561
+      ]
+    },
+    {
+      "base": "23131",
+      "file": "bemsh/p22446.be",
+      "module": "P22446",
+      "loads": [
+        {
+          "line": 618,
+          "register": "14",
+          "pc": "23131"
+        }
+      ],
+      "using_lines": [
+        619
+      ]
+    },
+    {
+      "base": "23624",
+      "file": "bemsh/p23616.be",
+      "module": "P23616",
+      "loads": [
+        {
+          "line": 20,
+          "register": "14",
+          "pc": "23624"
+        }
+      ],
+      "using_lines": [
+        21
+      ]
+    },
+    {
+      "base": "23673",
+      "file": "bemsh/p23666.be",
+      "module": "P23666",
+      "loads": [
+        {
+          "line": 19,
+          "register": "14",
+          "pc": "23673"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "24001",
+      "file": "bemsh/library.be",
+      "module": "PLIB",
+      "loads": [
+        {
+          "line": 26,
+          "register": "14",
+          "pc": "24001"
+        }
+      ],
+      "using_lines": [
+        27
+      ]
+    },
+    {
+      "base": "24212",
+      "file": "bemsh/library.be",
+      "module": "PLIB",
+      "loads": [
+        {
+          "line": 298,
+          "register": "14",
+          "pc": "24212"
+        }
+      ],
+      "using_lines": [
+        300,
+        418,
+        535,
+        694,
+        781,
+        919
+      ]
+    },
+    {
+      "base": "24760",
+      "file": "bemsh/library.be",
+      "module": "PLIB",
+      "loads": [
+        {
+          "line": 1021,
+          "register": "14",
+          "pc": "24760"
+        }
+      ],
+      "using_lines": [
+        1023,
+        1046
+      ]
+    },
+    {
+      "base": "25231",
+      "file": "bemsh/p25231.be",
+      "module": "P25231",
+      "loads": [
+        {
+          "line": 12,
+          "register": "1",
+          "pc": "25231"
+        }
+      ],
+      "using_lines": [
+        13
+      ]
+    },
+    {
+      "base": "25346",
+      "file": "bemsh/p25346.be",
+      "module": "P25346",
+      "loads": [
+        {
+          "line": 20,
+          "register": "10",
+          "pc": "25350"
+        },
+        {
+          "line": 33,
+          "register": "10",
+          "pc": "25356"
+        }
+      ],
+      "using_lines": [
+        21,
+        55
+      ]
+    },
+    {
+      "base": "25427",
+      "file": "bemsh/p25427.be",
+      "module": "P25427",
+      "loads": [
+        {
+          "line": 22,
+          "register": "1",
+          "pc": "25430"
+        }
+      ],
+      "using_lines": [
+        23
+      ]
+    },
+    {
+      "base": "25532",
+      "file": "bemsh/p25427.be",
+      "module": "P25427",
+      "loads": [
+        {
+          "line": 137,
+          "register": "10",
+          "pc": "25532"
+        }
+      ],
+      "using_lines": [
+        161
+      ]
+    },
+    {
+      "base": "25556",
+      "file": "bemsh/p25556.be",
+      "module": "P25556",
+      "loads": [
+        {
+          "line": 21,
+          "register": "10",
+          "pc": "25556"
+        }
+      ],
+      "using_lines": [
+        29
+      ]
+    },
+    {
+      "base": "25641",
+      "file": "bemsh/p25641.be",
+      "module": "P25641",
+      "loads": [
+        {
+          "line": 14,
+          "register": "10",
+          "pc": "25641"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "25675",
+      "file": "bemsh/p25641.be",
+      "module": "P25641",
+      "loads": [
+        {
+          "line": 71,
+          "register": "1",
+          "pc": "25677"
+        }
+      ],
+      "using_lines": [
+        73
+      ]
+    },
+    {
+      "base": "25730",
+      "file": "bemsh/p25730.be",
+      "module": "P25730",
+      "loads": [
+        {
+          "line": 19,
+          "register": "1",
+          "pc": "25732"
+        }
+      ],
+      "using_lines": [
+        32
+      ]
+    },
+    {
+      "base": "25755",
+      "file": "bemsh/p25755.be",
+      "module": "P25755",
+      "loads": [
+        {
+          "line": 16,
+          "register": "1",
+          "pc": "25756"
+        }
+      ],
+      "using_lines": [
+        19
+      ]
+    },
+    {
+      "base": "26054",
+      "file": "bemsh/p26054.be",
+      "module": "P26054",
+      "loads": [
+        {
+          "line": 10,
+          "register": "10",
+          "pc": "26054"
+        }
+      ],
+      "using_lines": [
+        19
+      ]
+    },
+    {
+      "base": "26132",
+      "file": "bemsh/p26125.be",
+      "module": "P26125",
+      "loads": [
+        {
+          "line": 19,
+          "register": "14",
+          "pc": "26132"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "26225",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 21,
+          "register": "14",
+          "pc": "26225"
+        }
+      ],
+      "using_lines": [
+        22
+      ]
+    },
+    {
+      "base": "26326",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 150,
+          "register": "14",
+          "pc": "26326"
+        }
+      ],
+      "using_lines": [
+        152,
+        234,
+        242,
+        250,
+        258
+      ]
+    },
+    {
+      "base": "26432",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 293,
+          "register": "14",
+          "pc": "26432"
+        }
+      ],
+      "using_lines": [
+        295
+      ]
+    },
+    {
+      "base": "26546",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 442,
+          "register": "14",
+          "pc": "26546"
+        }
+      ],
+      "using_lines": [
+        444,
+        491
+      ]
+    },
+    {
+      "base": "26714",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 650,
+          "register": "14",
+          "pc": "26714"
+        }
+      ],
+      "using_lines": [
+        652,
+        689,
+        713
+      ]
+    },
+    {
+      "base": "26756",
+      "file": "bemsh/p26220.be",
+      "module": "P26220",
+      "loads": [
+        {
+          "line": 725,
+          "register": "14",
+          "pc": "26756"
+        }
+      ],
+      "using_lines": [
+        726
+      ]
+    },
+    {
+      "base": "27034",
+      "file": "bemsh/p27027.be",
+      "module": "P27027",
+      "loads": [
+        {
+          "line": 22,
+          "register": "14",
+          "pc": "27034"
+        }
+      ],
+      "using_lines": [
+        23
+      ]
+    },
+    {
+      "base": "27254",
+      "file": "bemsh/p27027.be",
+      "module": "P27027",
+      "loads": [
+        {
+          "line": 279,
+          "register": "14",
+          "pc": "27254"
+        }
+      ],
+      "using_lines": [
+        280,
+        382,
+        397
+      ]
+    },
+    {
+      "base": "27355",
+      "file": "bemsh/p27027.be",
+      "module": "P27027",
+      "loads": [
+        {
+          "line": 411,
+          "register": "14",
+          "pc": "27355"
+        }
+      ],
+      "using_lines": [
+        413
+      ]
+    },
+    {
+      "base": "27720",
+      "file": "bemsh/p27713.be",
+      "module": "P27713",
+      "loads": [
+        {
+          "line": 21,
+          "register": "14",
+          "pc": "27720"
+        }
+      ],
+      "using_lines": [
+        22,
+        50
+      ]
+    },
+    {
+      "base": "30130",
+      "file": "bemsh/p27713.be",
+      "module": "P27713",
+      "loads": [
+        {
+          "line": 293,
+          "register": "14",
+          "pc": "30130"
+        }
+      ],
+      "using_lines": [
+        295,
+        351,
+        477,
+        491
+      ]
+    },
+    {
+      "base": "30366",
+      "file": "bemsh/p30361.be",
+      "module": "P30361",
+      "loads": [
+        {
+          "line": 19,
+          "register": "14",
+          "pc": "30366"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "31046",
+      "file": "bemsh/p31041.be",
+      "module": "P31041",
+      "loads": [
+        {
+          "line": 19,
+          "register": "14",
+          "pc": "31046"
+        }
+      ],
+      "using_lines": [
+        20
+      ]
+    },
+    {
+      "base": "31064",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 21,
+          "register": "14",
+          "pc": "31064"
+        }
+      ],
+      "using_lines": [
+        22,
+        100,
+        137
+      ]
+    },
+    {
+      "base": "31165",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 154,
+          "register": "14",
+          "pc": "31165"
+        }
+      ],
+      "using_lines": [
+        155,
+        233,
+        270
+      ]
+    },
+    {
+      "base": "31266",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 287,
+          "register": "14",
+          "pc": "31266"
+        }
+      ],
+      "using_lines": [
+        288
+      ]
+    },
+    {
+      "base": "31334",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 365,
+          "register": "14",
+          "pc": "31334"
+        }
+      ],
+      "using_lines": [
+        366,
+        552,
+        559,
+        573,
+        580,
+        710,
+        797,
+        810,
+        818,
+        825,
+        845,
+        854
+      ]
+    },
+    {
+      "base": "31726",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 870,
+          "register": "14",
+          "pc": "31726"
+        }
+      ],
+      "using_lines": [
+        871
+      ]
+    },
+    {
+      "base": "32300",
+      "file": "bemsh/p31057.be",
+      "module": "P31057",
+      "loads": [
+        {
+          "line": 1149,
+          "register": "14",
+          "pc": "32300"
+        }
+      ],
+      "using_lines": [
+        1150,
+        1237,
+        1326,
+        1369
+      ]
+    },
+    {
+      "base": "32535",
+      "file": "bemsh/p32535.be",
+      "module": "P32535",
+      "loads": [
+        {
+          "line": 13,
+          "register": "10",
+          "pc": "32535"
+        },
+        {
+          "line": 20,
+          "register": "10",
+          "pc": "32540"
+        }
+      ],
+      "using_lines": [
+        15
+      ]
+    },
+    {
+      "base": "32553",
+      "file": "bemsh/p32553.be",
+      "module": "P32553",
+      "loads": [
+        {
+          "line": 23,
+          "register": "14",
+          "pc": "32557"
+        }
+      ],
+      "using_lines": [
+        24
+      ]
+    },
+    {
+      "base": "32600",
+      "file": "bemsh/p32570.be",
+      "module": "P32570",
+      "loads": [
+        {
+          "line": 26,
+          "register": "14",
+          "pc": "32600"
+        }
+      ],
+      "using_lines": [
+        27
+      ]
+    }
+  ],
+  "left_call_entries": [
+    {
+      "entry": "01023",
+      "file": "bemsh/entry.be",
+      "line": 148,
+      "call": "A05410(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "01050",
+      "file": "bemsh/entry.be",
+      "line": 189,
+      "call": "A01004(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "03310",
+      "file": "bemsh/calls-02.be",
+      "line": 44,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03316",
+      "file": "bemsh/calls-02.be",
+      "line": 58,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03325",
+      "file": "bemsh/calls-02.be",
+      "line": 72,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03350",
+      "file": "bemsh/calls-02.be",
+      "line": 104,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03357",
+      "file": "bemsh/calls-02.be",
+      "line": 112,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03371",
+      "file": "bemsh/calls-02.be",
+      "line": 130,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03374",
+      "file": "bemsh/calls-02.be",
+      "line": 136,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03403",
+      "file": "bemsh/calls-02.be",
+      "line": 149,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03407",
+      "file": "bemsh/calls-02.be",
+      "line": 157,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "03442",
+      "file": "bemsh/calls-02.be",
+      "line": 210,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "04040",
+      "file": "bemsh/compiler1.be",
+      "line": 514,
+      "call": "A04445(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "04134",
+      "file": "bemsh/compiler1.be",
+      "line": 639,
+      "call": "A03305(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "04255",
+      "file": "bemsh/compiler1.be",
+      "line": 801,
+      "call": "A04467(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "04437",
+      "file": "bemsh/compiler1.be",
+      "line": 1004,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "06132",
+      "file": "bemsh/reader.be",
+      "line": 30,
+      "call": "A06343(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "06451",
+      "file": "bemsh/reader.be",
+      "line": 307,
+      "call": "A06464(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "06453",
+      "file": "bemsh/reader.be",
+      "line": 310,
+      "call": "A06464(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "06457",
+      "file": "bemsh/reader.be",
+      "line": 317,
+      "call": "A06464(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "06600",
+      "file": "bemsh/p06600.be",
+      "line": 16,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "06605",
+      "file": "bemsh/p06600.be",
+      "line": 27,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "06611",
+      "file": "bemsh/p06600.be",
+      "line": 36,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "06773",
+      "file": "bemsh/p06757.be",
+      "line": 47,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07022",
+      "file": "bemsh/p06757.be",
+      "line": 92,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07142",
+      "file": "bemsh/reader-03.be",
+      "line": 20,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07361",
+      "file": "bemsh/reader-03.be",
+      "line": 289,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07410",
+      "file": "bemsh/reader-03.be",
+      "line": 329,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07421",
+      "file": "bemsh/reader-03.be",
+      "line": 346,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07514",
+      "file": "bemsh/runtime1.be",
+      "line": 33,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "07667",
+      "file": "bemsh/runtime1.be",
+      "line": 224,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "10114",
+      "file": "bemsh/runtime2-03.be",
+      "line": 101,
+      "call": "A03277(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "10144",
+      "file": "bemsh/runtime2-03.be",
+      "line": 145,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "10152",
+      "file": "bemsh/runtime2-03.be",
+      "line": 157,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "10350",
+      "file": "bemsh/p10305.be",
+      "line": 91,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "10365",
+      "file": "bemsh/p10305.be",
+      "line": 115,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "11053",
+      "file": "bemsh/p11053.be",
+      "line": 11,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "11506",
+      "file": "bemsh/p11102.be",
+      "line": 490,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "11524",
+      "file": "bemsh/p11102.be",
+      "line": 515,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "11531",
+      "file": "bemsh/p11102.be",
+      "line": 524,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "12063",
+      "file": "bemsh/files-02.be",
+      "line": 73,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "12071",
+      "file": "bemsh/files-02.be",
+      "line": 84,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review",
+        "source label"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "12132",
+      "file": "bemsh/files-03.be",
+      "line": 31,
+      "call": "A17013(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "12630",
+      "file": "bemsh/p12304.be",
+      "line": 391,
+      "call": "A03277(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "POPLAN POP_ACC"
+    },
+    {
+      "entry": "15324",
+      "file": "bemsh/p15314.be",
+      "line": 30,
+      "call": "A06526(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16346",
+      "file": "bemsh/p16341.be",
+      "line": 28,
+      "call": "A16457(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16372",
+      "file": "bemsh/p16341.be",
+      "line": 91,
+      "call": "A16457(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16676",
+      "file": "bemsh/p16341.be",
+      "line": 455,
+      "call": "A16605(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16715",
+      "file": "bemsh/p16341.be",
+      "line": 482,
+      "call": "A16505(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16721",
+      "file": "bemsh/p16341.be",
+      "line": 488,
+      "call": "A16605(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "16745",
+      "file": "bemsh/p16341.be",
+      "line": 523,
+      "call": "A16477(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "17435",
+      "file": "bemsh/p17150.be",
+      "line": 395,
+      "call": "A04467(М15)",
+      "reasons": [
+        "source label"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    },
+    {
+      "entry": "20667",
+      "file": "bemsh/p20170.be",
+      "line": 638,
+      "call": "P16341(М15)",
+      "reasons": [
+        "function-shaped word; provenance requires review"
+      ],
+      "classification": "callee/prologue review; language unassigned"
+    }
+  ],
+  "procedure_modules": [
+    {
+      "name": "PSTART",
+      "file": "bemsh/entry.be",
+      "first": "01000",
+      "end": "01200",
+      "self_bases": [
+        "01001",
+        "01120"
+      ],
+      "data_bases": [
+        "01171"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "01066",
+          "end": "01107"
+        },
+        {
+          "first": "01171",
+          "end": "01200"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A01002",
+        "A01013",
+        "A01107",
+        "A01167"
+      ]
+    },
+    {
+      "name": "PDICT",
+      "file": "bemsh/dictionary.be",
+      "first": "01200",
+      "end": "02745",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "01200",
+          "end": "02745"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A01400"
+      ]
+    },
+    {
+      "name": "PCALL",
+      "file": "bemsh/calls.be",
+      "first": "02745",
+      "end": "03275",
+      "self_bases": [
+        "02745",
+        "03014",
+        "03206"
+      ],
+      "data_bases": [
+        "03144"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "03006",
+          "end": "03013"
+        },
+        {
+          "first": "03144",
+          "end": "03145"
+        },
+        {
+          "first": "03153",
+          "end": "03175"
+        },
+        {
+          "first": "03265",
+          "end": "03275"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A02750",
+        "A02764",
+        "A02767",
+        "A02770",
+        "A02774",
+        "A03014",
+        "A03057",
+        "A03175",
+        "A03235",
+        "A03272",
+        "A03273"
+      ]
+    },
+    {
+      "name": "CALL02",
+      "file": "bemsh/calls-02.be",
+      "first": "03275",
+      "end": "03461",
+      "self_bases": [
+        "03310"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "03343",
+          "end": "03350"
+        },
+        {
+          "first": "03352",
+          "end": "03357"
+        },
+        {
+          "first": "03456",
+          "end": "03461"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A03277",
+        "A03301",
+        "A03303",
+        "A03305",
+        "A03330",
+        "A03337",
+        "A03371",
+        "A03413",
+        "A03447"
+      ]
+    },
+    {
+      "name": "PCMP1",
+      "file": "bemsh/compiler1.be",
+      "first": "03461",
+      "end": "05007",
+      "self_bases": [
+        "03461",
+        "03506",
+        "03536",
+        "04426",
+        "04536"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "03476",
+          "end": "03477"
+        },
+        {
+          "first": "03500",
+          "end": "03504"
+        },
+        {
+          "first": "03535",
+          "end": "03536"
+        },
+        {
+          "first": "04133",
+          "end": "04134"
+        },
+        {
+          "first": "04141",
+          "end": "04142"
+        },
+        {
+          "first": "04317",
+          "end": "04322"
+        },
+        {
+          "first": "04356",
+          "end": "04362"
+        },
+        {
+          "first": "04364",
+          "end": "04365"
+        },
+        {
+          "first": "04377",
+          "end": "04426"
+        },
+        {
+          "first": "04435",
+          "end": "04437"
+        },
+        {
+          "first": "04446",
+          "end": "04447"
+        },
+        {
+          "first": "04516",
+          "end": "04520"
+        },
+        {
+          "first": "04524",
+          "end": "04536"
+        },
+        {
+          "first": "04631",
+          "end": "04632"
+        },
+        {
+          "first": "04757",
+          "end": "05007"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A03504",
+        "A03506",
+        "A03516",
+        "A03521",
+        "A03531",
+        "A03637",
+        "A03641",
+        "A03645",
+        "A03677",
+        "A04400",
+        "A04447",
+        "A04462",
+        "A04463",
+        "A04467",
+        "A04536",
+        "A04600",
+        "A04610",
+        "A04650",
+        "A04675"
+      ]
+    },
+    {
+      "name": "PCODE",
+      "file": "bemsh/codegen.be",
+      "first": "05007",
+      "end": "05213",
+      "self_bases": [
+        "05007"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "05074",
+          "end": "05076"
+        },
+        {
+          "first": "05077",
+          "end": "05124"
+        },
+        {
+          "first": "05174",
+          "end": "05204"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A05010",
+        "A05207",
+        "A05211"
+      ]
+    },
+    {
+      "name": "PCONS",
+      "file": "bemsh/cons.be",
+      "first": "05213",
+      "end": "05230",
+      "self_bases": [
+        "05213"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "05226",
+          "end": "05230"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A05215"
+      ]
+    },
+    {
+      "name": "PCOD02",
+      "file": "bemsh/codegen-02.be",
+      "first": "05230",
+      "end": "05447",
+      "self_bases": [
+        "05230",
+        "05405"
+      ],
+      "data_bases": [
+        "05365"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "05354",
+          "end": "05371"
+        },
+        {
+          "first": "05374",
+          "end": "05376"
+        },
+        {
+          "first": "05407",
+          "end": "05410"
+        },
+        {
+          "first": "05442",
+          "end": "05447"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A05347",
+        "A05405",
+        "A05410",
+        "A05430"
+      ]
+    },
+    {
+      "name": "P05447",
+      "file": "bemsh/p05447.be",
+      "first": "05447",
+      "end": "06130",
+      "self_bases": [
+        "05447",
+        "05523"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "05535",
+          "end": "05543"
+        },
+        {
+          "first": "05742",
+          "end": "06020"
+        },
+        {
+          "first": "06047",
+          "end": "06130"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A05502",
+        "A05504",
+        "A05523"
+      ]
+    },
+    {
+      "name": "PREAD",
+      "file": "bemsh/reader.be",
+      "first": "06130",
+      "end": "06600",
+      "self_bases": [],
+      "data_bases": [
+        "06143",
+        "06444"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "06130",
+          "end": "06132"
+        },
+        {
+          "first": "06143",
+          "end": "06343"
+        },
+        {
+          "first": "06444",
+          "end": "06451"
+        },
+        {
+          "first": "06504",
+          "end": "06505"
+        },
+        {
+          "first": "06566",
+          "end": "06600"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A06134",
+        "A06143",
+        "A06343",
+        "A06407",
+        "A06424",
+        "A06526",
+        "A06557"
+      ]
+    },
+    {
+      "name": "P06600",
+      "file": "bemsh/p06600.be",
+      "first": "06600",
+      "end": "06671",
+      "self_bases": [
+        "06600"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "06662",
+          "end": "06671"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A06604",
+        "A06623",
+        "A06631",
+        "A06637",
+        "A06645"
+      ]
+    },
+    {
+      "name": "READ02",
+      "file": "bemsh/reader-02.be",
+      "first": "06671",
+      "end": "06712",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "06671",
+          "end": "06672"
+        }
+      ],
+      "tail": "transfer",
+      "exports": []
+    },
+    {
+      "name": "P06712",
+      "file": "bemsh/p06712.be",
+      "first": "06712",
+      "end": "06757",
+      "self_bases": [
+        "06712"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "06755",
+          "end": "06757"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A06733",
+        "A06740",
+        "A06744",
+        "A06750"
+      ]
+    },
+    {
+      "name": "P06757",
+      "file": "bemsh/p06757.be",
+      "first": "06757",
+      "end": "07107",
+      "self_bases": [
+        "06757"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "07055",
+          "end": "07064"
+        },
+        {
+          "first": "07073",
+          "end": "07100"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A07003",
+        "A07013",
+        "A07021",
+        "A07027",
+        "A07036",
+        "A07054"
+      ]
+    },
+    {
+      "name": "PSEL",
+      "file": "bemsh/selectors.be",
+      "first": "07107",
+      "end": "07142",
+      "self_bases": [
+        "07107"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "07140",
+          "end": "07142"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A07115",
+        "A07116",
+        "A07117",
+        "A07122"
+      ]
+    },
+    {
+      "name": "READ03",
+      "file": "bemsh/reader-03.be",
+      "first": "07142",
+      "end": "07472",
+      "self_bases": [
+        "07142",
+        "07361"
+      ],
+      "data_bases": [
+        "07426"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "07154",
+          "end": "07165"
+        },
+        {
+          "first": "07203",
+          "end": "07205"
+        },
+        {
+          "first": "07210",
+          "end": "07214"
+        },
+        {
+          "first": "07217",
+          "end": "07227"
+        },
+        {
+          "first": "07236",
+          "end": "07241"
+        },
+        {
+          "first": "07316",
+          "end": "07320"
+        },
+        {
+          "first": "07377",
+          "end": "07410"
+        },
+        {
+          "first": "07426",
+          "end": "07433"
+        },
+        {
+          "first": "07465",
+          "end": "07472"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A07377",
+        "A07421"
+      ]
+    },
+    {
+      "name": "P07472",
+      "file": "bemsh/p07472.be",
+      "first": "07472",
+      "end": "07514",
+      "self_bases": [
+        "07472"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "07507",
+          "end": "07514"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A07473"
+      ]
+    },
+    {
+      "name": "PRUN1",
+      "file": "bemsh/runtime1.be",
+      "first": "07514",
+      "end": "10052",
+      "self_bases": [
+        "07514"
+      ],
+      "data_bases": [
+        "07545"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "07543",
+          "end": "07601"
+        },
+        {
+          "first": "07646",
+          "end": "07652"
+        },
+        {
+          "first": "07753",
+          "end": "07757"
+        },
+        {
+          "first": "10031",
+          "end": "10052"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A07533",
+        "A07557",
+        "A07576",
+        "A07601",
+        "A07667",
+        "A07673",
+        "A07717",
+        "A07727",
+        "A07777",
+        "A10000",
+        "A10001",
+        "A10002",
+        "A10003",
+        "A10010",
+        "A10030",
+        "A10040",
+        "A10050"
+      ]
+    },
+    {
+      "name": "RUN203",
+      "file": "bemsh/runtime2-03.be",
+      "first": "10052",
+      "end": "10305",
+      "self_bases": [
+        "10052"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "10137",
+          "end": "10144"
+        },
+        {
+          "first": "10204",
+          "end": "10210"
+        },
+        {
+          "first": "10212",
+          "end": "10217"
+        },
+        {
+          "first": "10250",
+          "end": "10251"
+        },
+        {
+          "first": "10252",
+          "end": "10257"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A10055",
+        "A10070",
+        "A10075",
+        "A10100",
+        "A10105",
+        "A10110",
+        "A10114",
+        "A10130",
+        "A10140",
+        "A10150",
+        "A10155",
+        "A10170",
+        "A10200",
+        "A10210",
+        "A10270",
+        "A10300"
+      ]
+    },
+    {
+      "name": "P10305",
+      "file": "bemsh/p10305.be",
+      "first": "10305",
+      "end": "10527",
+      "self_bases": [
+        "10305",
+        "10350",
+        "10365",
+        "10421"
+      ],
+      "data_bases": [
+        "10456"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "10316",
+          "end": "10323"
+        },
+        {
+          "first": "10332",
+          "end": "10334"
+        },
+        {
+          "first": "10377",
+          "end": "10400"
+        },
+        {
+          "first": "10445",
+          "end": "10463"
+        },
+        {
+          "first": "10474",
+          "end": "10513"
+        },
+        {
+          "first": "10526",
+          "end": "10527"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A10310",
+        "A10320",
+        "A10330",
+        "A10340",
+        "A10353",
+        "A10463"
+      ]
+    },
+    {
+      "name": "P10527",
+      "file": "bemsh/p10527.be",
+      "first": "10527",
+      "end": "10725",
+      "self_bases": [
+        "10527"
+      ],
+      "data_bases": [
+        "10557"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "10553",
+          "end": "10564"
+        },
+        {
+          "first": "10567",
+          "end": "10574"
+        },
+        {
+          "first": "10577",
+          "end": "10604"
+        },
+        {
+          "first": "10607",
+          "end": "10614"
+        },
+        {
+          "first": "10716",
+          "end": "10725"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A10607"
+      ]
+    },
+    {
+      "name": "P10725",
+      "file": "bemsh/p10725.be",
+      "first": "10725",
+      "end": "10737",
+      "self_bases": [
+        "10725"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "10736",
+          "end": "10737"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P10737",
+      "file": "bemsh/p10737.be",
+      "first": "10737",
+      "end": "11053",
+      "self_bases": [
+        "10737"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "10760",
+          "end": "11027"
+        },
+        {
+          "first": "11040",
+          "end": "11051"
+        }
+      ],
+      "tail": "transfer",
+      "exports": []
+    },
+    {
+      "name": "P11053",
+      "file": "bemsh/p11053.be",
+      "first": "11053",
+      "end": "11102",
+      "self_bases": [
+        "11053"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "11075",
+          "end": "11102"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P11102",
+      "file": "bemsh/p11102.be",
+      "first": "11102",
+      "end": "12000",
+      "self_bases": [
+        "11102",
+        "11432",
+        "11464",
+        "11506"
+      ],
+      "data_bases": [
+        "11766"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "11310",
+          "end": "11330"
+        },
+        {
+          "first": "11357",
+          "end": "11412"
+        },
+        {
+          "first": "11414",
+          "end": "11417"
+        },
+        {
+          "first": "11445",
+          "end": "11464"
+        },
+        {
+          "first": "11517",
+          "end": "11524"
+        },
+        {
+          "first": "11633",
+          "end": "11647"
+        },
+        {
+          "first": "11750",
+          "end": "11755"
+        },
+        {
+          "first": "11760",
+          "end": "12000"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A11464",
+        "A11700"
+      ]
+    },
+    {
+      "name": "PFILE",
+      "file": "bemsh/files.be",
+      "first": "12000",
+      "end": "12036",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12000",
+          "end": "12022"
+        },
+        {
+          "first": "12032",
+          "end": "12036"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A12002",
+        "A12010",
+        "A12011",
+        "A12020",
+        "A12021",
+        "A12022",
+        "A12023",
+        "A12024",
+        "A12030",
+        "A12031",
+        "A12032",
+        "A12033"
+      ]
+    },
+    {
+      "name": "FILE02",
+      "file": "bemsh/files-02.be",
+      "first": "12036",
+      "end": "12120",
+      "self_bases": [
+        "12036"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12113",
+          "end": "12120"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A12040",
+        "A12041",
+        "A12042",
+        "A12043",
+        "A12044",
+        "A12045",
+        "A12046",
+        "A12050",
+        "A12070",
+        "A12071",
+        "A12100",
+        "A12101",
+        "A12102",
+        "A12110",
+        "A12111"
+      ]
+    },
+    {
+      "name": "FILE03",
+      "file": "bemsh/files-03.be",
+      "first": "12120",
+      "end": "12164",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12120",
+          "end": "12125"
+        },
+        {
+          "first": "12160",
+          "end": "12164"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A12130",
+        "A12131",
+        "A12132",
+        "A12150"
+      ]
+    },
+    {
+      "name": "P12164",
+      "file": "bemsh/p12164.be",
+      "first": "12164",
+      "end": "12246",
+      "self_bases": [
+        "12164"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12224",
+          "end": "12246"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A12222",
+        "A12233",
+        "A12234",
+        "A12235"
+      ]
+    },
+    {
+      "name": "P12246",
+      "file": "bemsh/p12246.be",
+      "first": "12246",
+      "end": "12304",
+      "self_bases": [
+        "12246"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12300",
+          "end": "12304"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P12304",
+      "file": "bemsh/p12304.be",
+      "first": "12304",
+      "end": "12635",
+      "self_bases": [
+        "12304"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "12465",
+          "end": "12466"
+        },
+        {
+          "first": "12523",
+          "end": "12630"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A12553",
+        "A12555"
+      ]
+    },
+    {
+      "name": "PRUN4",
+      "file": "bemsh/runtime4.be",
+      "first": "12635",
+      "end": "13362",
+      "self_bases": [
+        "12635"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "13245",
+          "end": "13362"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A12674",
+        "A13000",
+        "A13017"
+      ]
+    },
+    {
+      "name": "P13362",
+      "file": "bemsh/p13362.be",
+      "first": "13362",
+      "end": "13454",
+      "self_bases": [
+        "13362"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "13432",
+          "end": "13450"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A13363",
+        "A13450"
+      ]
+    },
+    {
+      "name": "P13454",
+      "file": "bemsh/p13454.be",
+      "first": "13454",
+      "end": "14000",
+      "self_bases": [
+        "13454"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "13505",
+          "end": "13506"
+        },
+        {
+          "first": "13523",
+          "end": "13526"
+        },
+        {
+          "first": "13575",
+          "end": "14000"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A13577"
+      ]
+    },
+    {
+      "name": "PRUN5",
+      "file": "bemsh/runtime5.be",
+      "first": "14000",
+      "end": "14221",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "14000",
+          "end": "14221"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A14010",
+        "A14020",
+        "A14030",
+        "A14040",
+        "A14050",
+        "A14060",
+        "A14100",
+        "A14120",
+        "A14130",
+        "A14140",
+        "A14150",
+        "A14152",
+        "A14200",
+        "A14216",
+        "A14217",
+        "A14220"
+      ]
+    },
+    {
+      "name": "RUN502",
+      "file": "bemsh/runtime5-02.be",
+      "first": "14221",
+      "end": "14402",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "14221",
+          "end": "14234"
+        },
+        {
+          "first": "14304",
+          "end": "14305"
+        },
+        {
+          "first": "14364",
+          "end": "14365"
+        },
+        {
+          "first": "14401",
+          "end": "14402"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A14223",
+        "A14224",
+        "A14225",
+        "A14226",
+        "A14227",
+        "A14231",
+        "A14232",
+        "A14234",
+        "A14305",
+        "A14365"
+      ]
+    },
+    {
+      "name": "RUN503",
+      "file": "bemsh/runtime5-03.be",
+      "first": "14402",
+      "end": "14723",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "14437",
+          "end": "14440"
+        },
+        {
+          "first": "14454",
+          "end": "14455"
+        },
+        {
+          "first": "14546",
+          "end": "14556"
+        },
+        {
+          "first": "14722",
+          "end": "14723"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A14440",
+        "A14455",
+        "A14471"
+      ]
+    },
+    {
+      "name": "RUN504",
+      "file": "bemsh/runtime5-04.be",
+      "first": "14723",
+      "end": "15034",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [],
+      "tail": "transfer",
+      "exports": [
+        "A15031"
+      ]
+    },
+    {
+      "name": "PRUN6",
+      "file": "bemsh/runtime6.be",
+      "first": "15034",
+      "end": "15314",
+      "self_bases": [],
+      "data_bases": [
+        "15117"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15117",
+          "end": "15314"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A15117",
+        "A15223",
+        "A15224"
+      ]
+    },
+    {
+      "name": "P15314",
+      "file": "bemsh/p15314.be",
+      "first": "15314",
+      "end": "15354",
+      "self_bases": [
+        "15314"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15351",
+          "end": "15354"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A15322"
+      ]
+    },
+    {
+      "name": "P15354",
+      "file": "bemsh/p15354.be",
+      "first": "15354",
+      "end": "15377",
+      "self_bases": [
+        "15354"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15376",
+          "end": "15377"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P15377",
+      "file": "bemsh/p15377.be",
+      "first": "15377",
+      "end": "15667",
+      "self_bases": [
+        "15377",
+        "15476"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15475",
+          "end": "15476"
+        },
+        {
+          "first": "15573",
+          "end": "15667"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P15667",
+      "file": "bemsh/p15667.be",
+      "first": "15667",
+      "end": "15712",
+      "self_bases": [
+        "15667"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15705",
+          "end": "15712"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P15712",
+      "file": "bemsh/p15712.be",
+      "first": "15712",
+      "end": "15765",
+      "self_bases": [
+        "15712"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "15752",
+          "end": "15754"
+        },
+        {
+          "first": "15763",
+          "end": "15765"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P15765",
+      "file": "bemsh/p15765.be",
+      "first": "15765",
+      "end": "16005",
+      "self_bases": [
+        "15765"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "16004",
+          "end": "16005"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P16005",
+      "file": "bemsh/p16005.be",
+      "first": "16005",
+      "end": "16341",
+      "self_bases": [
+        "16005",
+        "16254",
+        "16313"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "16121",
+          "end": "16123"
+        },
+        {
+          "first": "16223",
+          "end": "16237"
+        },
+        {
+          "first": "16304",
+          "end": "16310"
+        },
+        {
+          "first": "16334",
+          "end": "16341"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A16030",
+        "A16054",
+        "A16072",
+        "A16076",
+        "A16116",
+        "A16145",
+        "A16151",
+        "A16237",
+        "A16254",
+        "A16313"
+      ]
+    },
+    {
+      "name": "P16341",
+      "file": "bemsh/p16341.be",
+      "first": "16341",
+      "end": "17000",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [
+        {
+          "symbol": "RBASE",
+          "anchor": "16341",
+          "bias_decimal": 2000,
+          "value": "22261"
+        }
+      ],
+      "typed_data": [
+        {
+          "first": "16444",
+          "end": "16457"
+        },
+        {
+          "first": "16553",
+          "end": "16555"
+        },
+        {
+          "first": "16615",
+          "end": "16616"
+        },
+        {
+          "first": "16647",
+          "end": "16651"
+        },
+        {
+          "first": "16736",
+          "end": "16742"
+        },
+        {
+          "first": "16750",
+          "end": "17000"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A16553"
+      ]
+    },
+    {
+      "name": "PWORK",
+      "file": "bemsh/work.be",
+      "first": "17000",
+      "end": "17077",
+      "self_bases": [
+        "17013"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "17000",
+          "end": "17013"
+        },
+        {
+          "first": "17064",
+          "end": "17070"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A17003",
+        "A17010",
+        "A17011",
+        "A17012",
+        "A17013",
+        "A17021",
+        "A17027",
+        "A17036",
+        "A17045",
+        "A17070",
+        "A17075"
+      ]
+    },
+    {
+      "name": "WORK02",
+      "file": "bemsh/work-02.be",
+      "first": "17077",
+      "end": "17122",
+      "self_bases": [
+        "17077"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "17113",
+          "end": "17120"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A17120"
+      ]
+    },
+    {
+      "name": "P17122",
+      "file": "bemsh/p17122.be",
+      "first": "17122",
+      "end": "17150",
+      "self_bases": [
+        "17122"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "17130",
+          "end": "17131"
+        },
+        {
+          "first": "17133",
+          "end": "17150"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A17131",
+        "A17132"
+      ]
+    },
+    {
+      "name": "P17150",
+      "file": "bemsh/p17150.be",
+      "first": "17150",
+      "end": "17566",
+      "self_bases": [
+        "17150",
+        "17175",
+        "17254",
+        "17417",
+        "17472"
+      ],
+      "data_bases": [
+        "17557"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "17166",
+          "end": "17174"
+        },
+        {
+          "first": "17232",
+          "end": "17234"
+        },
+        {
+          "first": "17241",
+          "end": "17242"
+        },
+        {
+          "first": "17317",
+          "end": "17330"
+        },
+        {
+          "first": "17343",
+          "end": "17354"
+        },
+        {
+          "first": "17462",
+          "end": "17472"
+        },
+        {
+          "first": "17550",
+          "end": "17560"
+        },
+        {
+          "first": "17563",
+          "end": "17566"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A17175",
+        "A17242",
+        "A17253",
+        "A17254",
+        "A17275",
+        "A17330",
+        "A17337",
+        "A17340",
+        "A17347",
+        "A17350",
+        "A17353",
+        "A17355",
+        "A17417",
+        "A17472",
+        "A17560"
+      ]
+    },
+    {
+      "name": "WORK03",
+      "file": "bemsh/work-03.be",
+      "first": "17566",
+      "end": "17624",
+      "self_bases": [
+        "17571",
+        "17602"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "17620",
+          "end": "17623"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A17567",
+        "A17570",
+        "A17571",
+        "A17577",
+        "A17600",
+        "A17602",
+        "A17614",
+        "A17623"
+      ]
+    },
+    {
+      "name": "P17624",
+      "file": "bemsh/p17624.be",
+      "first": "17624",
+      "end": "20073",
+      "self_bases": [
+        "17624"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "20010",
+          "end": "20073"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "PSUP",
+      "file": "bemsh/supervisor.be",
+      "first": "20073",
+      "end": "20170",
+      "self_bases": [
+        "20073",
+        "20144"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "20107",
+          "end": "20110"
+        },
+        {
+          "first": "20163",
+          "end": "20170"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A20144",
+        "A20150"
+      ]
+    },
+    {
+      "name": "P20170",
+      "file": "bemsh/p20170.be",
+      "first": "20170",
+      "end": "20674",
+      "self_bases": [
+        "20170",
+        "20456",
+        "20573"
+      ],
+      "data_bases": [
+        "20560"
+      ],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "20235",
+          "end": "20240"
+        },
+        {
+          "first": "20322",
+          "end": "20362"
+        },
+        {
+          "first": "20517",
+          "end": "20531"
+        },
+        {
+          "first": "20536",
+          "end": "20562"
+        },
+        {
+          "first": "20637",
+          "end": "20647"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A20245",
+        "A20263",
+        "A20372",
+        "A20375",
+        "A20376",
+        "A20377",
+        "A20456",
+        "A20475",
+        "A20564",
+        "A20571",
+        "A20572",
+        "A20573",
+        "A20575",
+        "A20647",
+        "A20660",
+        "A20666",
+        "A20673"
+      ]
+    },
+    {
+      "name": "P20674",
+      "file": "bemsh/p20674.be",
+      "first": "20674",
+      "end": "20715",
+      "self_bases": [
+        "20674"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "20707",
+          "end": "20715"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "SUPV02",
+      "file": "bemsh/supervisor-02.be",
+      "first": "20715",
+      "end": "20724",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [],
+      "tail": "transfer",
+      "exports": []
+    },
+    {
+      "name": "P20724",
+      "file": "bemsh/p20724.be",
+      "first": "20724",
+      "end": "21075",
+      "self_bases": [
+        "20724"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21016",
+          "end": "21075"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A21036",
+        "A21042"
+      ]
+    },
+    {
+      "name": "P21075",
+      "file": "bemsh/p21075.be",
+      "first": "21075",
+      "end": "21141",
+      "self_bases": [
+        "21075",
+        "21125"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21120",
+          "end": "21124"
+        },
+        {
+          "first": "21140",
+          "end": "21141"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A21107",
+        "A21123",
+        "A21125"
+      ]
+    },
+    {
+      "name": "P21141",
+      "file": "bemsh/p21141.be",
+      "first": "21141",
+      "end": "21202",
+      "self_bases": [
+        "21141"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21175",
+          "end": "21202"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P21202",
+      "file": "bemsh/p21202.be",
+      "first": "21202",
+      "end": "21216",
+      "self_bases": [
+        "21202"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21215",
+          "end": "21216"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P21216",
+      "file": "bemsh/p21216.be",
+      "first": "21216",
+      "end": "21251",
+      "self_bases": [
+        "21216",
+        "21222"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21243",
+          "end": "21251"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A21245"
+      ]
+    },
+    {
+      "name": "PCHAR",
+      "file": "bemsh/characters.be",
+      "first": "21251",
+      "end": "21464",
+      "self_bases": [
+        "21251",
+        "21264",
+        "21431"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21276",
+          "end": "21430"
+        },
+        {
+          "first": "21457",
+          "end": "21464"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A21255",
+        "A21274",
+        "A21275",
+        "A21431",
+        "A21441",
+        "A21443",
+        "A21455"
+      ]
+    },
+    {
+      "name": "P21464",
+      "file": "bemsh/p21464.be",
+      "first": "21464",
+      "end": "21631",
+      "self_bases": [
+        "21464",
+        "21536"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21523",
+          "end": "21533"
+        },
+        {
+          "first": "21623",
+          "end": "21631"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A21536"
+      ]
+    },
+    {
+      "name": "P21631",
+      "file": "bemsh/p21631.be",
+      "first": "21631",
+      "end": "22246",
+      "self_bases": [
+        "21631"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "21646",
+          "end": "21647"
+        },
+        {
+          "first": "22053",
+          "end": "22216"
+        },
+        {
+          "first": "22217",
+          "end": "22246"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P22246",
+      "file": "bemsh/p22246.be",
+      "first": "22246",
+      "end": "22365",
+      "self_bases": [
+        "22254"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "22351",
+          "end": "22365"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P22365",
+      "file": "bemsh/p22365.be",
+      "first": "22365",
+      "end": "22446",
+      "self_bases": [
+        "22372"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "22435",
+          "end": "22446"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P22446",
+      "file": "bemsh/p22446.be",
+      "first": "22446",
+      "end": "23616",
+      "self_bases": [
+        "22455",
+        "23073",
+        "23131"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "23121",
+          "end": "23122"
+        },
+        {
+          "first": "23524",
+          "end": "23616"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P23616",
+      "file": "bemsh/p23616.be",
+      "first": "23616",
+      "end": "23666",
+      "self_bases": [
+        "23624"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "23657",
+          "end": "23666"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P23666",
+      "file": "bemsh/p23666.be",
+      "first": "23666",
+      "end": "23772",
+      "self_bases": [
+        "23673"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "23756",
+          "end": "23772"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "PLIB",
+      "file": "bemsh/library.be",
+      "first": "23772",
+      "end": "25231",
+      "self_bases": [
+        "24001",
+        "24212",
+        "24760"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25130",
+          "end": "25223"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A25223"
+      ]
+    },
+    {
+      "name": "P25231",
+      "file": "bemsh/p25231.be",
+      "first": "25231",
+      "end": "25346",
+      "self_bases": [
+        "25231"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25321",
+          "end": "25345"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A25345"
+      ]
+    },
+    {
+      "name": "P25346",
+      "file": "bemsh/p25346.be",
+      "first": "25346",
+      "end": "25421",
+      "self_bases": [
+        "25346"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25406",
+          "end": "25421"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A25356",
+        "A25366",
+        "A25370",
+        "A25415",
+        "A25417"
+      ]
+    },
+    {
+      "name": "PCMP3",
+      "file": "bemsh/compiler3.be",
+      "first": "25421",
+      "end": "25427",
+      "self_bases": [],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [],
+      "tail": "transfer",
+      "exports": []
+    },
+    {
+      "name": "P25427",
+      "file": "bemsh/p25427.be",
+      "first": "25427",
+      "end": "25556",
+      "self_bases": [
+        "25427",
+        "25532"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25513",
+          "end": "25530"
+        },
+        {
+          "first": "25554",
+          "end": "25556"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A25532"
+      ]
+    },
+    {
+      "name": "P25556",
+      "file": "bemsh/p25556.be",
+      "first": "25556",
+      "end": "25641",
+      "self_bases": [
+        "25556"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25571",
+          "end": "25574"
+        }
+      ],
+      "tail": "transfer",
+      "exports": [
+        "A25575"
+      ]
+    },
+    {
+      "name": "P25641",
+      "file": "bemsh/p25641.be",
+      "first": "25641",
+      "end": "25730",
+      "self_bases": [
+        "25641",
+        "25675"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25665",
+          "end": "25673"
+        },
+        {
+          "first": "25722",
+          "end": "25730"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A25675"
+      ]
+    },
+    {
+      "name": "P25730",
+      "file": "bemsh/p25730.be",
+      "first": "25730",
+      "end": "25755",
+      "self_bases": [
+        "25730"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25754",
+          "end": "25755"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P25755",
+      "file": "bemsh/p25755.be",
+      "first": "25755",
+      "end": "26054",
+      "self_bases": [
+        "25755"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "25770",
+          "end": "26054"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A26046"
+      ]
+    },
+    {
+      "name": "P26054",
+      "file": "bemsh/p26054.be",
+      "first": "26054",
+      "end": "26125",
+      "self_bases": [
+        "26054"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "26115",
+          "end": "26125"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A26122"
+      ]
+    },
+    {
+      "name": "P26125",
+      "file": "bemsh/p26125.be",
+      "first": "26125",
+      "end": "26220",
+      "self_bases": [
+        "26132"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "26203",
+          "end": "26220"
+        }
+      ],
+      "tail": "data",
+      "exports": [
+        "A26126"
+      ]
+    },
+    {
+      "name": "P26220",
+      "file": "bemsh/p26220.be",
+      "first": "26220",
+      "end": "27027",
+      "self_bases": [
+        "26225",
+        "26326",
+        "26432",
+        "26546",
+        "26714",
+        "26756"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "26764",
+          "end": "27027"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P27027",
+      "file": "bemsh/p27027.be",
+      "first": "27027",
+      "end": "27713",
+      "self_bases": [
+        "27034",
+        "27254",
+        "27355"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "27207",
+          "end": "27247"
+        },
+        {
+          "first": "27413",
+          "end": "27713"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P27713",
+      "file": "bemsh/p27713.be",
+      "first": "27713",
+      "end": "30361",
+      "self_bases": [
+        "27720",
+        "30130"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "27734",
+          "end": "27735"
+        },
+        {
+          "first": "30162",
+          "end": "30163"
+        },
+        {
+          "first": "30270",
+          "end": "30271"
+        },
+        {
+          "first": "30334",
+          "end": "30361"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P30361",
+      "file": "bemsh/p30361.be",
+      "first": "30361",
+      "end": "31041",
+      "self_bases": [
+        "30366"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "30414",
+          "end": "31041"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P31041",
+      "file": "bemsh/p31041.be",
+      "first": "31041",
+      "end": "31057",
+      "self_bases": [
+        "31046"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "31056",
+          "end": "31057"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P31057",
+      "file": "bemsh/p31057.be",
+      "first": "31057",
+      "end": "32535",
+      "self_bases": [
+        "31064",
+        "31165",
+        "31266",
+        "31334",
+        "31726",
+        "32300"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "31140",
+          "end": "31141"
+        },
+        {
+          "first": "31241",
+          "end": "31242"
+        },
+        {
+          "first": "31471",
+          "end": "31472"
+        },
+        {
+          "first": "31502",
+          "end": "31503"
+        },
+        {
+          "first": "31662",
+          "end": "31663"
+        },
+        {
+          "first": "31673",
+          "end": "31674"
+        },
+        {
+          "first": "31707",
+          "end": "31712"
+        },
+        {
+          "first": "31713",
+          "end": "31716"
+        },
+        {
+          "first": "31770",
+          "end": "32273"
+        },
+        {
+          "first": "32470",
+          "end": "32535"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P32535",
+      "file": "bemsh/p32535.be",
+      "first": "32535",
+      "end": "32553",
+      "self_bases": [
+        "32535"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "32550",
+          "end": "32553"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P32553",
+      "file": "bemsh/p32553.be",
+      "first": "32553",
+      "end": "32570",
+      "self_bases": [
+        "32553"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "32567",
+          "end": "32570"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    },
+    {
+      "name": "P32570",
+      "file": "bemsh/p32570.be",
+      "first": "32570",
+      "end": "33064",
+      "self_bases": [
+        "32600"
+      ],
+      "data_bases": [],
+      "virtual_bases": [],
+      "typed_data": [
+        {
+          "first": "33036",
+          "end": "33064"
+        }
+      ],
+      "tail": "data",
+      "exports": []
+    }
+  ],
+  "reviewed_partitions": {
+    "PCOD02": {
+      "first": "05230",
+      "end": "06343",
+      "cuts": [
+        "05447"
+      ]
+    },
+    "PREAD": {
+      "first": "06343",
+      "end": "06671",
+      "cuts": [
+        "06600"
+      ]
+    },
+    "READ02": {
+      "first": "06671",
+      "end": "07107",
+      "cuts": [
+        "06712",
+        "06757"
+      ]
+    },
+    "READ03": {
+      "first": "07142",
+      "end": "07514",
+      "cuts": [
+        "07472"
+      ]
+    },
+    "RUN203": {
+      "first": "10052",
+      "end": "12000",
+      "cuts": [
+        "10305",
+        "10527",
+        "10725",
+        "10737",
+        "11053",
+        "11102"
+      ]
+    },
+    "FILE03": {
+      "first": "12120",
+      "end": "12635",
+      "cuts": [
+        "12164",
+        "12246",
+        "12304"
+      ]
+    },
+    "PRUN4": {
+      "first": "12635",
+      "end": "14000",
+      "cuts": [
+        "13362",
+        "13454"
+      ]
+    },
+    "PRUN6": {
+      "first": "15034",
+      "end": "17000",
+      "cuts": [
+        "15314",
+        "15354",
+        "15377",
+        "15667",
+        "15712",
+        "15765",
+        "16005"
+      ]
+    },
+    "WORK02": {
+      "first": "17077",
+      "end": "17566",
+      "cuts": [
+        "17122",
+        "17150"
+      ]
+    },
+    "WORK03": {
+      "first": "17566",
+      "end": "17774",
+      "cuts": [
+        "17624"
+      ]
+    },
+    "PSUP": {
+      "first": "17774",
+      "end": "20715",
+      "cuts": [
+        "20170",
+        "20674"
+      ]
+    },
+    "SUPV02": {
+      "first": "20715",
+      "end": "21251",
+      "cuts": [
+        "20724",
+        "21075",
+        "21141",
+        "21202",
+        "21216"
+      ]
+    },
+    "PCHAR": {
+      "first": "21251",
+      "end": "23772",
+      "cuts": [
+        "21464",
+        "21631",
+        "22246",
+        "22365",
+        "22446",
+        "23616",
+        "23666"
+      ]
+    },
+    "PLIB": {
+      "first": "23772",
+      "end": "25421",
+      "cuts": [
+        "25231",
+        "25346"
+      ]
+    },
+    "PCMP3": {
+      "first": "25421",
+      "end": "33064",
+      "cuts": [
+        "25427",
+        "25556",
+        "25641",
+        "25730",
+        "25755",
+        "26054",
+        "26125",
+        "26220",
+        "27027",
+        "27713",
+        "30361",
+        "31041",
+        "31057",
+        "32535",
+        "32553",
+        "32570"
+      ]
+    }
+  },
+  "caveat": "Self-addressed scopes and labeled/callable entries are not proven procedure boundaries."
+}

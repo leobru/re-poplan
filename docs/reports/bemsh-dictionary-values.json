@@ -1,0 +1,2986 @@
+{
+  "source_hashes": {
+    "bemsh/dictionary.be": "861e421ae1c40582a9df036944f2be6ccfe8eff7391fc28a9866f6e020b66d22",
+    "tools/bemsh-poplan.py": "c6e302fca9cc7e0fa61f02f421da035f77faba0c4410d46a1f250a96089fa852",
+    "bemsh/macros.inc": "8d0357806aab79c74ad4ea2538d994b1285b72f56b3bba5e29d9d5009733f19b"
+  },
+  "image_sha256": "98307635094cc68ed6e4a6e733de3fd5c32d363dfeb2b6ee179ed131f5d88ef9",
+  "records": [
+    {
+      "address": "01400",
+      "name": "<",
+      "name_source": "М40Д'<'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "02054",
+      "value": {
+        "raw": "6600000000006626",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006626",
+        "source": "М39В'660'В'06626'"
+      }
+    },
+    {
+      "address": "01404",
+      "name": ">",
+      "name_source": "М40Д'>'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "02534",
+      "value": {
+        "raw": "6600000000006620",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006620",
+        "source": "М39В'660'В'06620'"
+      }
+    },
+    {
+      "address": "01410",
+      "name": "=<",
+      "name_source": "М32Д'=<'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006634",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006634",
+        "source": "М39В'660'В'06634'"
+      }
+    },
+    {
+      "address": "01414",
+      "name": ">=",
+      "name_source": "М32Д'>='",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "01460",
+      "value": {
+        "raw": "6600000000006642",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006642",
+        "source": "М39В'660'В'06642'"
+      }
+    },
+    {
+      "address": "01420",
+      "name": "+",
+      "name_source": "М40Д'+'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "520",
+      "chain": "02420",
+      "value": {
+        "raw": "6600000000006672",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006672",
+        "source": "М39В'660'В'06672'"
+      }
+    },
+    {
+      "address": "01424",
+      "name": "-",
+      "name_source": "М40Д'-'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "520",
+      "chain": "02520",
+      "value": {
+        "raw": "6600000000006702",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006702",
+        "source": "М39В'660'В'06702'"
+      }
+    },
+    {
+      "address": "01430",
+      "name": "*",
+      "name_source": "М40Д'*'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "500",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006676",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006676",
+        "source": "М39В'660'В'06676'"
+      }
+    },
+    {
+      "address": "01434",
+      "name": "/",
+      "name_source": "М40Д'/'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "500",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006706",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006706",
+        "source": "М39В'660'В'06706'"
+      }
+    },
+    {
+      "address": "01440",
+      "name": "!",
+      "name_source": "М40Д'!'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "460",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007022",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007022",
+        "source": "М39В'660'В'07022'"
+      }
+    },
+    {
+      "address": "01444",
+      "name": "//",
+      "name_source": "М32Д'//'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "500",
+      "chain": "02540",
+      "value": {
+        "raw": "6600000000003424",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003424",
+        "source": "М39В'660'В'03424'"
+      }
+    },
+    {
+      "address": "01450",
+      "name": "=",
+      "name_source": "М40Д'='",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003374",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003374",
+        "source": "М39В'660'В'03374'"
+      }
+    },
+    {
+      "address": "01454",
+      "name": "::",
+      "name_source": "М32Д'::'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "440",
+      "chain": "01744",
+      "value": {
+        "raw": "6600000000003337",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003337",
+        "source": "М39В'660'В'03337'"
+      }
+    },
+    {
+      "address": "01460",
+      "name": "<>",
+      "name_source": "М32Д'<>'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "440",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007134",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007134",
+        "source": "М39В'660'В'07134'"
+      }
+    },
+    {
+      "address": "01464",
+      "name": "ATOM",
+      "name_source": "М16Д'ATOM'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02644",
+      "value": {
+        "raw": "6600000000007361",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007361",
+        "source": "М39В'660'В'07361'"
+      }
+    },
+    {
+      "address": "01470",
+      "name": "BACK",
+      "name_source": "М16Д'BACK'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02224",
+      "value": {
+        "raw": "6600707300007100",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07073",
+        "payload": "00007100",
+        "source": "М39В'660'М24В'07073'В'07100'"
+      }
+    },
+    {
+      "address": "01474",
+      "name": "BOOLAN",
+      "name_source": "Д'BOOLAN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007421",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007421",
+        "source": "М39В'660'В'07421'"
+      }
+    },
+    {
+      "address": "01500",
+      "name": "BOOLOR",
+      "name_source": "Д'BOOLOR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007410",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007410",
+        "source": "М39В'660'В'07410'"
+      }
+    },
+    {
+      "address": "01504",
+      "name": "BOUNDS",
+      "name_source": "Д'BOUNDS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600742600007433",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07426",
+        "payload": "00007433",
+        "source": "М39В'660'М24В'07426'В'07433'"
+      }
+    },
+    {
+      "address": "01510",
+      "name": "CHARIN",
+      "name_source": "Д'CHARIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01520",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "01514",
+      "name": "CHAROU",
+      "name_source": "Д'CHAROU'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007475",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007475",
+        "source": "М39В'660'В'07475'"
+      }
+    },
+    {
+      "address": "01520",
+      "name": "CHARWO",
+      "name_source": "Д'CHARWO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010071",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010071",
+        "source": "М39В'660'В'10071'"
+      }
+    },
+    {
+      "address": "01524",
+      "name": "COMPIL",
+      "name_source": "Д'COMPIL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010217",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010217",
+        "source": "М39В'660'В'10217'"
+      }
+    },
+    {
+      "address": "01530",
+      "name": "CONS",
+      "name_source": "М16Д'CONS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003337",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003337",
+        "source": "М39В'660'В'03337'"
+      }
+    },
+    {
+      "address": "01534",
+      "name": "CONSPA",
+      "name_source": "Д'CONSPA'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01624",
+      "value": {
+        "raw": "6600000000007125",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007125",
+        "source": "М39В'660'В'07125'"
+      }
+    },
+    {
+      "address": "01540",
+      "name": "CONSRE",
+      "name_source": "Д'CONSRE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01630",
+      "value": {
+        "raw": "6600000000010277",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010277",
+        "source": "М39В'660'В'10277'"
+      }
+    },
+    {
+      "address": "01544",
+      "name": "CONSWO",
+      "name_source": "Д'CONSWO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010113",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010113",
+        "source": "М39В'660'В'10113'"
+      }
+    },
+    {
+      "address": "01550",
+      "name": "CONT",
+      "name_source": "М16Д'CONT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02350",
+      "value": {
+        "raw": "6601025200010257",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10252",
+        "payload": "00010257",
+        "source": "М39В'660'М24В'10252'В'10257'"
+      }
+    },
+    {
+      "address": "01554",
+      "name": "COPY",
+      "name_source": "М16Д'COPY'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010305",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010305",
+        "source": "М39В'660'В'10305'"
+      }
+    },
+    {
+      "address": "01560",
+      "name": "CUCHIN",
+      "name_source": "Д'CUCHIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007472",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007472",
+        "source": "М39В'660'В'07472'"
+      }
+    },
+    {
+      "address": "01564",
+      "name": "CUCHOU",
+      "name_source": "Д'CUCHOU'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007514",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007514",
+        "source": "М39В'660'В'07514'"
+      }
+    },
+    {
+      "address": "01570",
+      "name": "DATALE",
+      "name_source": "Д'DATALE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007142",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007142",
+        "source": "М39В'660'В'07142'"
+      }
+    },
+    {
+      "address": "01574",
+      "name": "DATALI",
+      "name_source": "Д'DATALI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02564",
+      "value": {
+        "raw": "6600715400007170",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07154",
+        "payload": "00007170",
+        "source": "М39В'660'М24В'07154'В'07170'"
+      }
+    },
+    {
+      "address": "01600",
+      "name": "DATAWO",
+      "name_source": "Д'DATAWO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01774",
+      "value": {
+        "raw": "6601045600010463",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10456",
+        "payload": "00010463",
+        "source": "М39В'660'М24В'10456'В'10463'"
+      }
+    },
+    {
+      "address": "01604",
+      "name": "DEST",
+      "name_source": "М16Д'DEST'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02430",
+      "value": {
+        "raw": "6600000000010527",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010527",
+        "source": "М39В'660'В'10527'"
+      }
+    },
+    {
+      "address": "01610",
+      "name": "DESTPA",
+      "name_source": "Д'DESTPA'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010535",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010535",
+        "source": "М39В'660'В'10535'"
+      }
+    },
+    {
+      "address": "01614",
+      "name": "DESTRE",
+      "name_source": "Д'DESTRE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010257",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010257",
+        "source": "М39В'660'В'10257'"
+      }
+    },
+    {
+      "address": "01620",
+      "name": "DESTWO",
+      "name_source": "Д'DESTWO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010052",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010052",
+        "source": "М39В'660'В'10052'"
+      }
+    },
+    {
+      "address": "01624",
+      "name": "ERASE",
+      "name_source": "М8Д'ERASE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003277",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003277",
+        "source": "М39В'660'В'03277'"
+      }
+    },
+    {
+      "address": "01630",
+      "name": "ERRFUN",
+      "name_source": "Д'ERRFUN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003051",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003051",
+        "source": "М39В'660'В'03051'"
+      }
+    },
+    {
+      "address": "01634",
+      "name": "FALSE",
+      "name_source": "М8Д'FALSE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02620",
+      "value": {
+        "raw": "6400000000000000",
+        "prefix": "640",
+        "kind": "integer/Boolean",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'640'"
+      }
+    },
+    {
+      "address": "01640",
+      "name": "FNPART",
+      "name_source": "Д'FNPART'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02064",
+      "value": {
+        "raw": "6601057700010604",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10577",
+        "payload": "00010604",
+        "source": "М39В'660'М24В'10577'В'10604'"
+      }
+    },
+    {
+      "address": "01644",
+      "name": "FNPROP",
+      "name_source": "Д'FNPROP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01714",
+      "value": {
+        "raw": "6601056700010574",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10567",
+        "payload": "00010574",
+        "source": "М39В'660'М24В'10567'В'10574'"
+      }
+    },
+    {
+      "address": "01650",
+      "name": "FNTOLI",
+      "name_source": "Д'FNTOLI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02550",
+      "value": {
+        "raw": "6600000000010725",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010725",
+        "source": "М39В'660'В'10725'"
+      }
+    },
+    {
+      "address": "01654",
+      "name": "FORALL",
+      "name_source": "Д'FORALL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "660",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010737",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010737",
+        "source": "М39В'660'В'10737'"
+      }
+    },
+    {
+      "address": "01660",
+      "name": "FRONT",
+      "name_source": "М8Д'FRONT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02464",
+      "value": {
+        "raw": "6600705700007064",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07057",
+        "payload": "00007064",
+        "source": "М39В'660'М24В'07057'В'07064'"
+      }
+    },
+    {
+      "address": "01664",
+      "name": "FROZVA",
+      "name_source": "Д'FROZVA'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601060700010614",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10607",
+        "payload": "00010614",
+        "source": "М39В'660'М24В'10607'В'10614'"
+      }
+    },
+    {
+      "address": "01670",
+      "name": "GENOUT",
+      "name_source": "Д'GENOUT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601212000011027",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "12120",
+        "payload": "00011027",
+        "source": "М39В'660'М24В'12120'В'11027'"
+      }
+    },
+    {
+      "address": "01674",
+      "name": "HD",
+      "name_source": "М32Д'HD'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02510",
+      "value": {
+        "raw": "6600334300003350",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "03343",
+        "payload": "00003350",
+        "source": "М39В'660'М24В'03343'В'03350'"
+      }
+    },
+    {
+      "address": "01700",
+      "name": "IDENTF",
+      "name_source": "Д'IDENTF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003235",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003235",
+        "source": "М39В'660'В'03235'"
+      }
+    },
+    {
+      "address": "01704",
+      "name": "IDENTP",
+      "name_source": "Д'IDENTP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010161",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010161",
+        "source": "М39В'660'В'10161'"
+      }
+    },
+    {
+      "address": "01710",
+      "name": "INCHAR",
+      "name_source": "Д'INCHAR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02060",
+      "value": {
+        "raw": "6600000000011053",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011053",
+        "source": "М39В'660'В'11053'"
+      }
+    },
+    {
+      "address": "01714",
+      "name": "INIT",
+      "name_source": "М16Д'INIT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000011506",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011506",
+        "source": "М39В'660'В'11506'"
+      }
+    },
+    {
+      "address": "01720",
+      "name": "INITC",
+      "name_source": "М8Д'INITC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000011746",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011746",
+        "source": "М39В'660'В'11746'"
+      }
+    },
+    {
+      "address": "01724",
+      "name": "INTOF",
+      "name_source": "М8Д'INTOF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02044",
+      "value": {
+        "raw": "6600000000003442",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003442",
+        "source": "М39В'660'В'03442'"
+      }
+    },
+    {
+      "address": "01730",
+      "name": "ISCOMP",
+      "name_source": "Д'ISCOMP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003310",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003310",
+        "source": "М39В'660'В'03310'"
+      }
+    },
+    {
+      "address": "01734",
+      "name": "ISFUNC",
+      "name_source": "Д'ISFUNC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01754",
+      "value": {
+        "raw": "6600000000006600",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006600",
+        "source": "М39В'660'В'06600'"
+      }
+    },
+    {
+      "address": "01740",
+      "name": "ISINTE",
+      "name_source": "Д'ISINTE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "01760",
+      "value": {
+        "raw": "6600000000003403",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003403",
+        "source": "М39В'660'В'03403'"
+      }
+    },
+    {
+      "address": "01744",
+      "name": "ISLINK",
+      "name_source": "Д'ISLINK'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02364",
+      "value": {
+        "raw": "6600000000010350",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010350",
+        "source": "М39В'660'В'10350'"
+      }
+    },
+    {
+      "address": "01750",
+      "name": "ISLIST",
+      "name_source": "Д'ISLIST'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003325",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003325",
+        "source": "М39В'660'В'03325'"
+      }
+    },
+    {
+      "address": "01754",
+      "name": "ISREAL",
+      "name_source": "Д'ISREAL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006605",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006605",
+        "source": "М39В'660'В'06605'"
+      }
+    },
+    {
+      "address": "01760",
+      "name": "ISWORD",
+      "name_source": "Д'ISWORD'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006611",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006611",
+        "source": "М39В'660'В'06611'"
+      }
+    },
+    {
+      "address": "01764",
+      "name": "ITEMRE",
+      "name_source": "Д'ITEMRE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02170",
+      "value": {
+        "raw": "6600000000006132",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006132",
+        "source": "М39В'660'В'06132'"
+      }
+    },
+    {
+      "address": "01770",
+      "name": "JUMPOU",
+      "name_source": "Д'JUMPOU'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02344",
+      "value": {
+        "raw": "6600000000012022",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012022",
+        "source": "М39В'660'В'12022'"
+      }
+    },
+    {
+      "address": "01774",
+      "name": "LOGAND",
+      "name_source": "Д'LOGAND'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02074",
+      "value": {
+        "raw": "6600000000012036",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012036",
+        "source": "М39В'660'В'12036'"
+      }
+    },
+    {
+      "address": "02000",
+      "name": "LOGNOT",
+      "name_source": "Д'LOGNOT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012063",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012063",
+        "source": "М39В'660'В'12063'"
+      }
+    },
+    {
+      "address": "02004",
+      "name": "LOGOR",
+      "name_source": "М8Д'LOGOR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02730",
+      "value": {
+        "raw": "6600000000012040",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012040",
+        "source": "М39В'660'В'12040'"
+      }
+    },
+    {
+      "address": "02010",
+      "name": "LOGSHI",
+      "name_source": "Д'LOGSHI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012071",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012071",
+        "source": "М39В'660'В'12071'"
+      }
+    },
+    {
+      "address": "02014",
+      "name": "MACRES",
+      "name_source": "Д'MACRES'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006410",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006410",
+        "source": "М39В'660'В'06410'"
+      }
+    },
+    {
+      "address": "02020",
+      "name": "MAPLIS",
+      "name_source": "Д'MAPLIS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601212000012125",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "12120",
+        "payload": "00012125",
+        "source": "М39В'660'М24В'12120'В'12125'"
+      }
+    },
+    {
+      "address": "02024",
+      "name": "MEANIN",
+      "name_source": "Д'MEANIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601013700010144",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10137",
+        "payload": "00010144",
+        "source": "М39В'660'М24В'10137'В'10144'"
+      }
+    },
+    {
+      "address": "02030",
+      "name": "NEWANY",
+      "name_source": "Д'NEWANY'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012164",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012164",
+        "source": "М39В'660'В'12164'"
+      }
+    },
+    {
+      "address": "02034",
+      "name": "NEWARR",
+      "name_source": "Д'NEWARR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6641223600000000",
+        "prefix": "664",
+        "kind": "special function",
+        "metadata": "12236",
+        "payload": "00000000",
+        "source": "М39В'664'М24В'12236'"
+      }
+    },
+    {
+      "address": "02040",
+      "name": "NEXTCH",
+      "name_source": "Д'NEXTCH'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "6440000000002044",
+        "prefix": "644",
+        "kind": "word",
+        "metadata": "00000",
+        "payload": "00002044",
+        "source": "М39В'644'В'02044'"
+      }
+    },
+    {
+      "address": "02044",
+      "name": "NIL",
+      "name_source": "М24Д'NIL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6440000000002044",
+        "prefix": "644",
+        "kind": "word",
+        "metadata": "00000",
+        "payload": "00002044",
+        "source": "М39В'644'В'02044'"
+      }
+    },
+    {
+      "address": "02050",
+      "name": "NL",
+      "name_source": "М32Д'NL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02714",
+      "value": {
+        "raw": "6600000000007601",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007601",
+        "source": "М39В'660'В'07601'"
+      }
+    },
+    {
+      "address": "02054",
+      "name": "NOT",
+      "name_source": "М24Д'NOT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003371",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003371",
+        "source": "М39В'660'В'03371'"
+      }
+    },
+    {
+      "address": "02060",
+      "name": "NULL",
+      "name_source": "М16Д'NULL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003407",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003407",
+        "source": "М39В'660'В'03407'"
+      }
+    },
+    {
+      "address": "02064",
+      "name": "PARTAP",
+      "name_source": "Д'PARTAP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012246",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012246",
+        "source": "М39В'660'В'12246'"
+      }
+    },
+    {
+      "address": "02070",
+      "name": "POPMES",
+      "name_source": "Д'POPMES'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02154",
+      "value": {
+        "raw": "6600000000012304",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012304",
+        "source": "М39В'660'В'12304'"
+      }
+    },
+    {
+      "address": "02074",
+      "name": "POPVAL",
+      "name_source": "Д'POPVAL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02204",
+      "value": {
+        "raw": "6600000000001032",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00001032",
+        "source": "М39В'660'В'01032'"
+      }
+    },
+    {
+      "address": "02100",
+      "name": "PR",
+      "name_source": "М32Д'PR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02214",
+      "value": {
+        "raw": "6600000000007667",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007667",
+        "source": "М39В'660'В'07667'"
+      }
+    },
+    {
+      "address": "02104",
+      "name": "PRINT",
+      "name_source": "М8Д'PRINT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012630",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012630",
+        "source": "М39В'660'В'12630'"
+      }
+    },
+    {
+      "address": "02110",
+      "name": "PRREAL",
+      "name_source": "Д'PRREAL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000012635",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00012635",
+        "source": "М39В'660'В'12635'"
+      }
+    },
+    {
+      "address": "02114",
+      "name": "PROGLI",
+      "name_source": "Д'PROGLI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "7200000000006130",
+        "prefix": "720",
+        "kind": "list",
+        "metadata": "00000",
+        "payload": "00006130",
+        "source": "М39В'720'В'06130'"
+      }
+    },
+    {
+      "address": "02120",
+      "name": "PRSTRI",
+      "name_source": "Д'PRSTRI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02570",
+      "value": {
+        "raw": "6600000000007773",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007773",
+        "source": "М39В'660'В'07773'"
+      }
+    },
+    {
+      "address": "02124",
+      "name": "REALOF",
+      "name_source": "Д'REALOF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000003316",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00003316",
+        "source": "М39В'660'В'03316'"
+      }
+    },
+    {
+      "address": "02130",
+      "name": "RECORD",
+      "name_source": "Д'RECORD'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000011102",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011102",
+        "source": "М39В'660'В'11102'"
+      }
+    },
+    {
+      "address": "02134",
+      "name": "SAMEDA",
+      "name_source": "Д'SAMEDA'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007367",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007367",
+        "source": "М39В'660'В'07367'"
+      }
+    },
+    {
+      "address": "02140",
+      "name": "SETPOP",
+      "name_source": "Д'SETPOP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02264",
+      "value": {
+        "raw": "6600000000013362",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00013362",
+        "source": "М39В'660'В'13362'"
+      }
+    },
+    {
+      "address": "02144",
+      "name": "SIGN",
+      "name_source": "М16Д'SIGN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02230",
+      "value": {
+        "raw": "6600000000010365",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010365",
+        "source": "М39В'660'В'10365'"
+      }
+    },
+    {
+      "address": "02150",
+      "name": "SP",
+      "name_source": "М32Д'SP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02424",
+      "value": {
+        "raw": "6600000000007603",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007603",
+        "source": "М39В'660'В'07603'"
+      }
+    },
+    {
+      "address": "02154",
+      "name": "STACKL",
+      "name_source": "Д'STACKL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000013451",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00013451",
+        "source": "М39В'660'В'13451'"
+      }
+    },
+    {
+      "address": "02160",
+      "name": "STRIPF",
+      "name_source": "Д'STRIPF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02330",
+      "value": {
+        "raw": "6600000000011553",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011553",
+        "source": "М39В'660'В'11553'"
+      }
+    },
+    {
+      "address": "02164",
+      "name": "SUBSCR",
+      "name_source": "Д'SUBSCR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601151700011524",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "11517",
+        "payload": "00011524",
+        "source": "М39В'660'М24В'11517'В'11524'"
+      }
+    },
+    {
+      "address": "02170",
+      "name": "SUBSCC",
+      "name_source": "Д'SUBSCC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02600",
+      "value": {
+        "raw": "6601175000011755",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "11750",
+        "payload": "00011755",
+        "source": "М39В'660'М24В'11750'В'11755'"
+      }
+    },
+    {
+      "address": "02174",
+      "name": "TERMIN",
+      "name_source": "Д'TERMIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6540000000000000",
+        "prefix": "654",
+        "kind": "initial TERMIN value",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'654'"
+      }
+    },
+    {
+      "address": "02200",
+      "name": "TL",
+      "name_source": "М32Д'TL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02320",
+      "value": {
+        "raw": "6600335200003357",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "03352",
+        "payload": "00003357",
+        "source": "М39В'660'М24В'03352'В'03357'"
+      }
+    },
+    {
+      "address": "02204",
+      "name": "TRUE",
+      "name_source": "М16Д'TRUE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6400000000000001",
+        "prefix": "640",
+        "kind": "integer/Boolean",
+        "metadata": "00000",
+        "payload": "00000001",
+        "source": "М39В'640'Ф'1'"
+      }
+    },
+    {
+      "address": "02210",
+      "name": "UNDEF",
+      "name_source": "М8Д'UNDEF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02214",
+      "name": "UPDATE",
+      "name_source": "Д'UPDATE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02660",
+      "value": {
+        "raw": "6601055700010564",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "10557",
+        "payload": "00010564",
+        "source": "М39В'660'М24В'10557'В'10564'"
+      }
+    },
+    {
+      "address": "02220",
+      "name": "(",
+      "name_source": "М40Д'('",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000005",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000005",
+        "source": "Ф'5'"
+      }
+    },
+    {
+      "address": "02224",
+      "name": ")",
+      "name_source": "М40Д')'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000006",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000006",
+        "source": "Ф'6'"
+      }
+    },
+    {
+      "address": "02230",
+      "name": "(%",
+      "name_source": "М32Д'(%'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02234",
+      "name": "%)",
+      "name_source": "М32Д'%)'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02240",
+      "name": ".",
+      "name_source": "М40Д'.'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000004",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000004",
+        "source": "Ф'4'"
+      }
+    },
+    {
+      "address": "02244",
+      "name": ",",
+      "name_source": "М40Д','",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000002",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000002",
+        "source": "Ф'2'"
+      }
+    },
+    {
+      "address": "02250",
+      "name": ";",
+      "name_source": "М40Д';'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000003",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000003",
+        "source": "Ф'3'"
+      }
+    },
+    {
+      "address": "02254",
+      "name": "[",
+      "name_source": "М40Д'['",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000007",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000007",
+        "source": "Ф'7'"
+      }
+    },
+    {
+      "address": "02260",
+      "name": "]",
+      "name_source": "М40Д']'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000010",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000010",
+        "source": "Ф'8'"
+      }
+    },
+    {
+      "address": "02264",
+      "name": "[%",
+      "name_source": "М32Д'[%'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02270",
+      "name": "%]",
+      "name_source": "М32Д'%]'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02274",
+      "name": ":",
+      "name_source": "М40Д':'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02300",
+      "name": "->",
+      "name_source": "М32Д'->'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "02670",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02304",
+      "name": "=>",
+      "name_source": "М32Д'=>'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "02450",
+      "value": {
+        "raw": "6600000000013454",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00013454",
+        "source": "М39В'660'В'13454'"
+      }
+    },
+    {
+      "address": "02310",
+      "name": "&",
+      "name_source": "М40Д'&'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02314",
+      "name": "AND",
+      "name_source": "М24Д'AND'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02320",
+      "name": "CANCEL",
+      "name_source": "Д'CANCEL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000101",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000101",
+        "source": "Ф'65'"
+      }
+    },
+    {
+      "address": "02324",
+      "name": "CLOSE",
+      "name_source": "М8Д'CLOSE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02330",
+      "name": "ELSE",
+      "name_source": "М16Д'ELSE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02334",
+      "name": "ELSEIF",
+      "name_source": "Д'ELSEIF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02340",
+      "name": "END",
+      "name_source": "М24Д'END'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000107",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000107",
+        "source": "Ф'71'"
+      }
+    },
+    {
+      "address": "02344",
+      "name": "ENDSEC",
+      "name_source": "Д'ENDSEC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000111",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000111",
+        "source": "Ф'73'"
+      }
+    },
+    {
+      "address": "02350",
+      "name": "EXIT",
+      "name_source": "М16Д'EXIT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02354",
+      "name": "FUNCTI",
+      "name_source": "Д'FUNCTI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000104",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000104",
+        "source": "Ф'68'"
+      }
+    },
+    {
+      "address": "02360",
+      "name": "GOON",
+      "name_source": "М16Д'GOON'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02364",
+      "name": "GOTO",
+      "name_source": "М16Д'GOTO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02370",
+      "name": "IF",
+      "name_source": "М32Д'IF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02374",
+      "name": "LAMBDA",
+      "name_source": "Д'LAMBDA'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "02470",
+      "value": {
+        "raw": "0000000000000103",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000103",
+        "source": "Ф'67'"
+      }
+    },
+    {
+      "address": "02400",
+      "name": "LOOPIF",
+      "name_source": "Д'LOOPIF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02404",
+      "name": "MACRO",
+      "name_source": "М8Д'MACRO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "02640",
+      "value": {
+        "raw": "0000000000000106",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000106",
+        "source": "Ф'70'"
+      }
+    },
+    {
+      "address": "02410",
+      "name": "NONMAC",
+      "name_source": "Д'NONMAC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02414",
+      "name": "NONOP",
+      "name_source": "М8Д'NONOP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02420",
+      "name": "OPERAT",
+      "name_source": "Д'OPERAT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000105",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000105",
+        "source": "Ф'69'"
+      }
+    },
+    {
+      "address": "02424",
+      "name": "OR",
+      "name_source": "М32Д'OR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02430",
+      "name": "RETURN",
+      "name_source": "Д'RETURN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02434",
+      "name": "SECTIO",
+      "name_source": "Д'SECTIO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000110",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000110",
+        "source": "Ф'72'"
+      }
+    },
+    {
+      "address": "02440",
+      "name": "SWITCH",
+      "name_source": "Д'SWITCH'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02444",
+      "name": "THEN",
+      "name_source": "М16Д'THEN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "02734",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02450",
+      "name": "VARS",
+      "name_source": "М16Д'VARS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000102",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000102",
+        "source": "Ф'66'"
+      }
+    },
+    {
+      "address": "02454",
+      "name": "\"",
+      "name_source": "М40Д'\"'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "0000000000000011",
+        "prefix": "000",
+        "kind": "syntax code",
+        "metadata": "00000",
+        "payload": "00000011",
+        "source": "Ф'9'"
+      }
+    },
+    {
+      "address": "02460",
+      "name": "COMMEN",
+      "name_source": "Д'COMMEN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "640",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02464",
+      "name": "APPDAT",
+      "name_source": "Д'APPDAT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600715400007165",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07154",
+        "payload": "00007165",
+        "source": "М39В'660'М24В'07154'В'07165'"
+      }
+    },
+    {
+      "address": "02470",
+      "name": "APPLIS",
+      "name_source": "Д'APPLIS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6601212000012145",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "12120",
+        "payload": "00012145",
+        "source": "М39В'660'М24В'12120'В'12145'"
+      }
+    },
+    {
+      "address": "02474",
+      "name": "APPLY",
+      "name_source": "М8Д'APPLY'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02504",
+      "value": {
+        "raw": "6600274000002745",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "02740",
+        "payload": "00002745",
+        "source": "М39В'660'М24В'02740'В'02745'"
+      }
+    },
+    {
+      "address": "02500",
+      "name": "ARCTAN",
+      "name_source": "Д'ARCTAN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02724",
+      "value": {
+        "raw": "6600000000006765",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006765",
+        "source": "М39В'660'В'06765'"
+      }
+    },
+    {
+      "address": "02504",
+      "name": "CARRYO",
+      "name_source": "Д'CARRYO'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600715400010235",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07154",
+        "payload": "00010235",
+        "source": "М39В'660'М24В'07154'В'10235'"
+      }
+    },
+    {
+      "address": "02510",
+      "name": "COPYLI",
+      "name_source": "Д'COPYLI'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007131",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007131",
+        "source": "М39В'660'В'07131'"
+      }
+    },
+    {
+      "address": "02514",
+      "name": "COREUS",
+      "name_source": "Д'COREUS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010402",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010402",
+        "source": "М39В'660'В'10402'"
+      }
+    },
+    {
+      "address": "02520",
+      "name": "COS",
+      "name_source": "М24Д'COS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006763",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006763",
+        "source": "М39В'660'В'06763'"
+      }
+    },
+    {
+      "address": "02524",
+      "name": "EQUAL",
+      "name_source": "М8Д'EQUAL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "02554",
+      "value": {
+        "raw": "6601212000013526",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "12120",
+        "payload": "00013526",
+        "source": "М39В'660'М24В'12120'В'13526'"
+      }
+    },
+    {
+      "address": "02530",
+      "name": "EXP",
+      "name_source": "М24Д'EXP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006771",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006771",
+        "source": "М39В'660'В'06771'"
+      }
+    },
+    {
+      "address": "02534",
+      "name": "FNCOMP",
+      "name_source": "Д'FNCOMP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "440",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010421",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010421",
+        "source": "М39В'660'В'10421'"
+      }
+    },
+    {
+      "address": "02540",
+      "name": "LENGTH",
+      "name_source": "Д'LENGTH'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000011432",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00011432",
+        "source": "М39В'660'В'11432'"
+      }
+    },
+    {
+      "address": "02544",
+      "name": "LIBRAR",
+      "name_source": "Д'LIBRAR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000014651",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00014651",
+        "source": "М39В'660'В'14651'"
+      }
+    },
+    {
+      "address": "02550",
+      "name": "LISTRE",
+      "name_source": "Д'LISTRE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015314",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015314",
+        "source": "М39В'660'В'15314'"
+      }
+    },
+    {
+      "address": "02554",
+      "name": "LOG",
+      "name_source": "М24Д'LOG'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006767",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006767",
+        "source": "М39В'660'В'06767'"
+      }
+    },
+    {
+      "address": "02560",
+      "name": "NUMBER",
+      "name_source": "Д'NUMBER'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015354",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015354",
+        "source": "М39В'660'В'15354'"
+      }
+    },
+    {
+      "address": "02564",
+      "name": "POPTIM",
+      "name_source": "Д'POPTIM'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006476",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006476",
+        "source": "М39В'660'В'06476'"
+      }
+    },
+    {
+      "address": "02570",
+      "name": "PRBIN",
+      "name_source": "М8Д'PRBIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007620",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007620",
+        "source": "М39В'660'В'07620'"
+      }
+    },
+    {
+      "address": "02574",
+      "name": "PROCT",
+      "name_source": "М8Д'PROCT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000007622",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00007622",
+        "source": "М39В'660'В'07622'"
+      }
+    },
+    {
+      "address": "02600",
+      "name": "REV",
+      "name_source": "М24Д'REV'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600715400007337",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "07154",
+        "payload": "00007337",
+        "source": "М39В'660'М24В'07154'В'07337'"
+      }
+    },
+    {
+      "address": "02604",
+      "name": "SIN",
+      "name_source": "М24Д'SIN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006761",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006761",
+        "source": "М39В'660'В'06761'"
+      }
+    },
+    {
+      "address": "02610",
+      "name": "SQRT",
+      "name_source": "М16Д'SQRT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006757",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006757",
+        "source": "М39В'660'В'06757'"
+      }
+    },
+    {
+      "address": "02614",
+      "name": "TAN",
+      "name_source": "М24Д'TAN'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006773",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006773",
+        "source": "М39В'660'В'06773'"
+      }
+    },
+    {
+      "address": "02620",
+      "name": "VALOF",
+      "name_source": "М8Д'VALOF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600644400006451",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "06444",
+        "payload": "00006451",
+        "source": "М39В'660'М24В'06444'В'06451'"
+      }
+    },
+    {
+      "address": "02624",
+      "name": "SYNTAX",
+      "name_source": "Д'SYNTAX'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02630",
+      "name": "REAL",
+      "name_source": "М16Д'REAL'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02634",
+      "name": "INTEGE",
+      "name_source": "Д'INTEGE'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02640",
+      "name": "WORD",
+      "name_source": "М16Д'WORD'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02644",
+      "name": "STRIP",
+      "name_source": "М8Д'STRIP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02650",
+      "name": "CSTRIP",
+      "name_source": "Д'CSTRIP'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02654",
+      "name": "PAIR",
+      "name_source": "М16Д'PAIR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02660",
+      "name": "REF",
+      "name_source": "М24Д'REF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "300",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02664",
+      "name": "СЛУЖ",
+      "name_source": "М16Д'СЛУЖ'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015377",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015377",
+        "source": "М39В'660'В'15377'"
+      }
+    },
+    {
+      "address": "02670",
+      "name": "/=",
+      "name_source": "М32Д'/='",
+      "meaning_source": "М39В'650'",
+      "property_bits": "560",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000010226",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00010226",
+        "source": "М39В'660'В'10226'"
+      }
+    },
+    {
+      "address": "02674",
+      "name": "REFOF",
+      "name_source": "М8Д'REFOF'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000006457",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00006457",
+        "source": "М39В'660'В'06457'"
+      }
+    },
+    {
+      "address": "02700",
+      "name": "NTERM",
+      "name_source": "М8Д'NTERM'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6500000000000000",
+        "prefix": "650",
+        "kind": "UNDEF",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'650'"
+      }
+    },
+    {
+      "address": "02704",
+      "name": "NUMERR",
+      "name_source": "Д'NUMERR'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "010",
+      "chain": "00000",
+      "value": {
+        "raw": "6400000000000000",
+        "prefix": "640",
+        "kind": "integer/Boolean",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'640'"
+      }
+    },
+    {
+      "address": "02710",
+      "name": "INDEC",
+      "name_source": "М8Д'INDEC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6400000000000000",
+        "prefix": "640",
+        "kind": "integer/Boolean",
+        "metadata": "00000",
+        "payload": "00000000",
+        "source": "М39В'640'"
+      }
+    },
+    {
+      "address": "02714",
+      "name": "POPDAT",
+      "name_source": "Д'POPDAT'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015667",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015667",
+        "source": "М39В'660'В'15667'"
+      }
+    },
+    {
+      "address": "02720",
+      "name": "CODIPC",
+      "name_source": "Д'CODIPC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015754",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015754",
+        "source": "М39В'660'В'15754'"
+      }
+    },
+    {
+      "address": "02724",
+      "name": "CODPIC",
+      "name_source": "Д'CODPIC'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015755",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015755",
+        "source": "М39В'660'В'15755'"
+      }
+    },
+    {
+      "address": "02730",
+      "name": "CODIPS",
+      "name_source": "Д'CODIPS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015712",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015712",
+        "source": "М39В'660'В'15712'"
+      }
+    },
+    {
+      "address": "02734",
+      "name": "CODPIS",
+      "name_source": "Д'CODPIS'",
+      "meaning_source": "М39В'650'",
+      "property_bits": "400",
+      "chain": "00000",
+      "value": {
+        "raw": "6600000000015713",
+        "prefix": "660",
+        "kind": "function",
+        "metadata": "00000",
+        "payload": "00015713",
+        "source": "М39В'660'В'15713'"
+      }
+    }
+  ],
+  "service_words": [
+    {
+      "address": "02740",
+      "raw": "4000000000000000",
+      "source": "М39В'400'",
+      "role": "APPLY metadata header"
+    },
+    {
+      "address": "02741",
+      "raw": "6500000000000000",
+      "source": "М39В'650'",
+      "role": "APPLY FNPROPS"
+    },
+    {
+      "address": "02742",
+      "raw": "6600000000002771",
+      "source": "М39В'660'В'02771'",
+      "role": "APPLY UPDATER"
+    },
+    {
+      "address": "02743",
+      "raw": "0000000000000000",
+      "source": "Ф'0'",
+      "role": "APPLY binding table field"
+    },
+    {
+      "address": "02744",
+      "raw": "0000000000000000",
+      "source": "Ф'0'",
+      "role": "APPLY constant table field"
+    }
+  ]
+}

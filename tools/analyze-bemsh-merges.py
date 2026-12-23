@@ -14,6 +14,21 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 META = {'СТАРТ', 'М', 'Б', 'ЭКВ', 'ЭКВИВ', 'ВХОДН', 'ВНЕШ', 'ВНЕШН', 'ВНЕШД', 'ФИНИШ'}
+DATA_OPS = {'СЧ', 'ЗП', 'СЧМ', 'ЗПМ', 'И', 'НТЖ', 'ИЛИ', 'СЛ', 'СЛЦ',
+            'ВЧ', 'ВЧОБ', 'ВЧАБ', 'ЗНАК', 'УМН', 'ДЕЛ', 'СБР', 'РЗБ',
+            'ЧЕД', 'НЕД', 'СЛП', 'ВЧП', 'СД', 'РЖ', 'МОД'}
+CODE_OPS = {'ПБ', 'ПО', 'ПЕ', 'ПИО', 'ПИНО'}
+ZERO_LENGTH = META | {'УПОТР', 'ОТМЕН'}
+# Shared constants/workspace are data dependencies, not module code bases.
+SHARED_DATA_ANCHORS = {
+    0o1200: 'shared dictionary buckets and word records (PDICT)',
+    0o1400: 'shared resident dictionary record array (PDICT)',
+    0o15117: 'shared POPLAN constants and workspace',
+}
+
+
+def shared_data_anchor(row):
+    return int(row.get('base_address') or '0', 8) in SHARED_DATA_ANCHORS
 
 
 def parse(line):
@@ -23,6 +38,63 @@ def parse(line):
     if line[0].isspace():
         return '', p[0], ' '.join(p[1:])
     return p[0], p[1], p[2] if len(p)>2 else ''
+
+
+def indexed_number(operand):
+    """Parse the numeric index operands emitted by the BEMSH renderer."""
+    match = re.fullmatch(r"('[0-7]+'|-?[0-9]+)?\(М([0-7]+)\)", operand)
+    if not match:
+        return None
+    number = match[1] or '0'
+    value = int(number[1:-1], 8) if number.startswith("'") else int(number, 10)
+    return value, match[2]
+
+
+def modifier_branches(modules, rows, root=ROOT):
+    """Include UTC+VZM/V1M as one reference, ignoring the tested register in EA."""
+    conventions = defaultdict(set)
+    for row in rows:
+        conventions[row['module'], row['register']].add((row['owner'], row['base'], row['base_address']))
+    result = []
+    for module in modules:
+        previous, local = None, {}
+        path = root/'bemsh'/module['file']
+        for number, line in enumerate(path.read_text().splitlines(), 1):
+            label, op, operand = parse(line)
+            if not op or op in ZERO_LENGTH:
+                continue
+            own = re.fullmatch(r'(A[0-7]{5})\(М([0-7]+)\)', operand)
+            if op == 'УИА' and own:
+                address = int(own[1][1:], 8)
+                if int(module['first'], 8) <= address < int(module['end'], 8):
+                    local[own[2]] = own[1]
+            if op in {'ПИО', 'ПИНО'} and previous and previous[1] == 'МОДА':
+                modifier_line, _, modifier, chained = previous
+                addend, branch = indexed_number(modifier), indexed_number(operand)
+                row = dict(module=module['name'], file='bemsh/'+module['file'], line=number,
+                           op=op, modifier_line=modifier_line, modifier=modifier,
+                           condition_register=branch[1] if branch else '',
+                           source=f'МОДА {modifier}; {op} {operand}',
+                           access='code', form='modifier-index-branch')
+                anchors = conventions[module['name'], addend[1]] if addend else set()
+                if addend and branch and len(anchors) == 1 and not chained:
+                    owner, base, address = next(iter(anchors))
+                    target = (int(address, 8)+addend[0]+branch[0]) & 0o77777
+                    row.update(scope='external', owner=owner, base=base,
+                               base_address=address, register=addend[1],
+                               target=f'A{target:05o}', target_address=f'{target:05o}')
+                    if shared_data_anchor(row):
+                        row['scope'] = 'shared-data'
+                else:
+                    row['scope'] = ('modifier-chain' if chained else
+                                    'local' if addend and addend[1] in local else 'dynamic')
+                result.append(row)
+            prior_modifier = previous is not None and previous[1] in {'МОДА', 'МОД'}
+            zero_prefix = (previous is not None and previous[1] == 'МОДА' and
+                           previous[2] == '' and not previous[3])
+            chained = op == 'МОДА' and prior_modifier and not zero_prefix
+            previous = number, op, operand, chained
+    return result
 
 
 def inventory():
@@ -53,22 +125,30 @@ def inventory():
                 continue
             dependencies[name].update(imp[token][1] for token in re.findall(r'\b\w+\b', operand)
                                       if token in imp)
-            match = re.fullmatch(r'(\w+)-(\w+)\(М([0-7]+)\)', operand)
-            if match and match[2] in imp:
-                target, base, reg = match.groups()
+            match = re.fullmatch(r'(\w+)(?:\+([0-9]+))?-(\w+)\(М([0-7]+)\)', operand)
+            if match and match[3] in imp:
+                target, field_offset, base, reg = match.groups()
                 owner, address = imp[base]
                 target_address = (imp[target][1] if target in imp else
                                   int(target[1:], 8) if re.fullmatch(r'A[0-7]{5}', target) else None)
+                if target_address is not None:
+                    target_address += int(field_offset or '0')
+                if field_offset:
+                    target += '+'+field_offset
+                access = ('code' if op in CODE_OPS else 'data' if op in DATA_OPS else
+                          'address' if op == 'МОДА' else 'other')
                 rows.append(dict(module=name, file='bemsh/'+m['file'], line=number, op=op,
                                  target=target, base=base, register=reg, owner=owner,
                                  base_address=f'{address:05o}',
                                  target_address=f'{target_address:05o}' if target_address is not None else '',
-                                 source=line.strip()))
-            load = re.fullmatch(r'(\w+)\(М([0-7]+)\)', operand)
+                                 source=line.strip(), access=access, form='direct',
+                                 modifier_line='', modifier='', condition_register=''))
+            load = re.fullmatch(r'(\w+)(?:\+([0-9]+))?\(М([0-7]+)\)', operand)
             if op == 'УИА' and load and load[1] in imp:
                 owner, address = imp[load[1]]
+                address += int(load[2] or '0')
                 loads.append(dict(module=name, file='bemsh/'+m['file'], line=number,
-                                  symbol=load[1], register=load[2], owner=owner,
+                                  symbol=load[1], register=load[3], owner=owner,
                                   address=f'{address:05o}'))
     # The separately built Monitor bridge is a real external client.
     monitor = json.loads((ROOT/'bemsh/dubna/modules.json').read_text())
@@ -78,6 +158,8 @@ def inventory():
         if op == 'ВНЕШ':
             for entry in re.findall(r'\bA[0-7]{5}\b', operand):
                 dependencies['PBRIDG'].add(int(entry[1:], 8))
+    rows.extend(row for row in modifier_branches(modules, rows)
+                if row['scope'] in {'external', 'shared-data'})
     return modules, dependencies, rows, loads
 
 
@@ -97,6 +179,8 @@ def assess(modules, dependencies, names):
 
 def analyze():
     modules, dependencies, rows, loads = inventory()
+    shared_rows = [row for row in rows if shared_data_anchor(row)]
+    rows = [row for row in rows if not shared_data_anchor(row)]
     positions = {m['name']: i for i,m in enumerate(modules)}
     edges = Counter((r['module'],r['owner']) for r in rows)
     candidates = {}
@@ -113,7 +197,7 @@ def analyze():
         candidate = assess(modules, dependencies, names)
         candidate['removed_base_uses'] = sum(n for (a,b),n in edges.items() if a in names and b in names)
         candidates[tuple(candidate['modules'])] = candidate
-    return modules, dependencies, rows, loads, list(candidates.values())
+    return modules, dependencies, rows, loads, list(candidates.values()), shared_rows
 
 
 def probe(directory):
@@ -209,15 +293,26 @@ def main():
     parser.add_argument('--probe',type=Path,help='build experimental merged sources/library here')
     parser.add_argument('--directory',type=Path,default=ROOT/'docs/reports')
     args=parser.parse_args()
-    modules, dependencies, rows, loads, candidates = analyze()
+    modules, dependencies, rows, loads, candidates, shared_rows = analyze()
+    pairs = modifier_branches(modules, [r for r in rows+shared_rows if r['form'] == 'direct'])
     args.directory.mkdir(parents=True,exist_ok=True)
     hashes = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in [ROOT/'bemsh/modules.json']+[ROOT/'bemsh'/m['file'] for m in modules]}
+              for p in [ROOT/'bemsh/modules.json', ROOT/'bemsh/macros.inc']+[
+                  ROOT/'bemsh'/m['file'] for m in modules]}
+    counts = {}
+    for module in modules:
+        count = Counter(row['access'] for row in rows if row['module'] == module['name'])
+        counts[module['name']] = {kind: count[kind] for kind in ('data', 'code', 'address', 'other')}
+        counts[module['name']]['total'] = sum(count.values())
     payload=dict(source_hashes=hashes,modules=modules, dependencies={k:[f'{a:05o}' for a in sorted(v)] for k,v in dependencies.items()},
-                 external_bases=rows, external_loads=loads, candidates=candidates)
+                 external_bases=rows, external_loads=loads, candidates=candidates,
+                 counts_by_module=counts, modifier_branches=pairs,
+                 shared_data_anchor_uses=shared_rows)
     (args.directory/'bemsh-external-bases.json').write_text(json.dumps(payload,indent=2,ensure_ascii=False)+'\n')
     with (args.directory/'bemsh-external-bases.tsv').open('w') as out:
-        writer=csv.DictWriter(out,fieldnames=list(rows[0]),delimiter='\t',lineterminator='\n')
+        columns = [key for key in dict.fromkeys(key for row in rows for key in row)
+                   if key != 'source'] + ['source']
+        writer=csv.DictWriter(out,fieldnames=columns,delimiter='\t',lineterminator='\n')
         writer.writeheader();writer.writerows(rows)
     print('External based operands:',len(rows),'groups:',len({(r['module'],r['owner'],r['base']) for r in rows}))
     for c in sorted(candidates,key=lambda c:(not c['fits_entries'],len(c['modules']),c['required_count'])):

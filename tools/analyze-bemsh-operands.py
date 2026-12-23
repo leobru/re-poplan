@@ -54,7 +54,7 @@ def inventory(data, digits=3):
                 continue
             if op in {'ПВЛ', 'Э66'}:
                 address, half = address+half, 0
-            elif op == 'ПВ' or re.fullmatch(r'Э[0-7]{2}', op):
+            elif re.fullmatch(r'Э[0-7]{2}', op):
                 half = 1
             if pattern.search(line):
                 match = operand.search(line)
@@ -76,6 +76,8 @@ def inventory(data, digits=3):
                     row.update(register='', offset='', kind='pattern-only')
                 rows.append(row)
             half += 1
+            if op == 'ПВ' and half % 2:
+                half += 1  # ПАМ 0 in the call macro
             address, half = address+half//2, half % 2
         assert address+half == end, (module['file'], oct(address), half, oct(end))
     # This is a line inventory, just like grep, not a count of substrings.
@@ -392,7 +394,7 @@ def write_report(rows, traces, directory, digits=3):
               'Повторная генерация отчёта после изменения исходников изменит номера строк и статистику.', '']
     (directory/(stem+'.md')).write_text('\n'.join(lines))
     snapshot = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-                for p in sorted((ROOT/'bemsh').glob('*.be'))}
+                for p in [ROOT/'bemsh/macros.inc']+sorted((ROOT/'bemsh').glob('*.be'))}
     (directory/(stem+'-sources.json')).write_text(
         json.dumps(snapshot, indent=2)+'\n')
     print(json.dumps(dict(total=len(rows), kinds=kinds, resolutions=counts), indent=2))

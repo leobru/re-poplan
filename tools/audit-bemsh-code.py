@@ -16,6 +16,11 @@ BEMSH = runpy.run_path(str(ROOT / 'tools/bemsh-poplan.py'))
 # Image-matching raw CPU traces: coverage-expansion/nonword (07503) and
 # baseline-language-coverage (21237, 21240). See bemsh-code-recovery.md.
 OBSERVED = {0o7503, 0o21237, 0o21240}
+# Computed dispatch at 15403R has no direct edge to its table/case bodies.
+# 15475 is a function descriptor; the constant pool starts at 15573.
+REVIEWED_DISPATCH_CODE = (range(0o15404, 0o15442),
+                          range(0o15444, 0o15475),
+                          range(0o15502, 0o15573))
 
 
 def ranges(addresses):
@@ -56,10 +61,12 @@ def source_constants(directory):
                 continue
             if op in {'ПВЛ', 'Э66'}:
                 address, half = address+half, 0
-            elif op == 'ПВ' or re.fullmatch(r'Э[0-7]{2}', op):
+            elif re.fullmatch(r'Э[0-7]{2}', op):
                 half = 1
             half += 1
             address, half = address+half//2, half % 2
+            if op == 'ПВ':
+                address, half = address+half, 0  # ПАМ 0 in the call macro
         if address+half != int(module['end'], 8):
             raise ValueError(f'{path}: parsed source extent differs from the manifest')
     return constants
@@ -116,6 +123,9 @@ def analyze(image, listing, directory):
             roots[entry].append(dict(kind='semantic dispatch entry'))
     for entry in OBSERVED:
         roots[entry].append(dict(kind='image-matching raw coverage trace'))
+    for span in REVIEWED_DISPATCH_CODE:
+        for entry in span:
+            roots[entry].append(dict(kind='reviewed 15377 computed-dispatch code'))
 
     directory.mkdir(parents=True, exist_ok=True)
     discovered = defaultdict(set)

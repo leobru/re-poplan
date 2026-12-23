@@ -5,11 +5,11 @@ PBRIDG СТАРТ '33064'
  М
  Б
 PSTART ВНЕШ A01002
-PDICT ВНЕШ A01513,A01563
-PCODE ВНЕШ A05230
-READ02 ВНЕШ A07473
-FILE02 ВНЕШ A12553
-PSUP ВНЕШ A20377,A20666
+PDICT ВНЕШ A01400
+PCOD02 ВНЕШ (PCOD02,)
+P07472 ВНЕШ A07473
+P12304 ВНЕШ A12553
+P20170 ВНЕШ A20377,A20666
 RD ВНЕШД READ*
 MC ВНЕШД MONCARD*
 ST ВНЕШД STOP*
@@ -26,7 +26,8 @@ START МОДА CSTACK
  СЧ
  МОДА MONSP
  ЗП
- ПВ A05230(М15)
+ МОДА
+ ПВ PCOD02(М15)
 * Initialize CI/CUCHIN; batch also selects it as CHARIN.
  УИА CARD(М16)
  СЧИ М16
@@ -34,17 +35,17 @@ START МОДА CSTACK
  ИЛИ
  МОДА CARDVL
  ЗП
- МОДА A01563
+ МОДА A01400+115
  ЗП
  МОДА A20377
  СЧ
  ПЕ TELE
  МОДА CARDVL
  СЧ
- МОДА A01513
+ МОДА A01400+75
  ЗП
 TELE ПАМ 0
- МОДА A01513
+ МОДА A01400+75
  СЧ
  МОДА A20666
  ЗП
